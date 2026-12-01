@@ -157,10 +157,13 @@ dialog.case-modal::backdrop{background:rgba(31,24,48,.55)}
 .mclose:hover{color:var(--uv)}
 
 .kr-sub{font-size:14px;color:var(--mute);margin:18px 0 8px;font-weight:600}
-.krlist{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.krlist li{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"n o x" "t t t";gap:2px 10px;align-items:baseline;padding:10px 14px;background:#fff;font-size:14px;line-height:1.55}
+.krbox{margin-top:16px}
+.krlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.krlist li{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"n o x" "t t t";gap:2px 10px;align-items:baseline;padding:10px 14px;background:var(--lvx);font-size:14px;line-height:1.55}
 .krlist b{grid-area:n;color:var(--ink);font-size:15px}
 .krlist .o{grid-area:o;color:var(--mute);font-size:12.5px}
 .krlist .x{grid-area:x;color:var(--uv);font-size:12px;font-weight:600;white-space:nowrap}
 .krlist .t{grid-area:t;color:var(--body);font-size:13.5px}
 @media(max-width:760px){.krlist{grid-template-columns:1fr}}
+.card.krbox ul.krlist{padding:0;margin:0}
+.card.krbox ul.krlist li{margin:0}
