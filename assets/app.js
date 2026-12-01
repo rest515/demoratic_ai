@@ -9,7 +9,7 @@ const T={
   combo:{data_coop:'데이터 협동조합',data_commons:'데이터 커먼즈',platform_coop:'플랫폼 협동조합',community_sovereignty:'공동체 데이터 주권',sse_own_ai:'사회적경제 조직의 자체 AI',creator_licensing:'창작자 집단 라이선싱',civictech_infra:'시빅테크 공동 인프라(후보)',labor_governance:'노동·알고리즘 거버넌스',oversight_register:'알고리즘 감독·등록부',corporate_ethics:'기업 AI 윤리 거버넌스',participatory:'참여적 AI',open_weights:'오픈소스·오픈웨이트 모델',public_free_service:'공공 무상 AI 서비스',multistakeholder_fund:'다중이해관계자 공익 AI 기금'},
   crit:{own:'함께 갖기',open:'함께 열기',gov:'함께 정하기',dev:'함께 만들기',share:'함께 나누기',use:'함께 누리기'},
   critSub:{own:'소유·공유',open:'개방 인프라',gov:'결정·통제·안전',dev:'주체의 실재',share:'사전분배',use:'실질 도달'},
-  ui:{all:'전체',search:'사례 이름으로 찾기',crit:'여섯 틀',critHint:'해당 축이 서거나 일부 선 사례를 보여 줍니다',strict:'온전히 선 축만',verdict:'판정 유형',branch:'갈래',domain:'영역',stage:'단계',combo:'결합 유형',country:'나라',reset:'모두 지우기',count:n=>`<b>${n}</b>건`,more:'더 보기',unrev:'검토 전',filters:'필터 열기',none:'조건에 맞는 사례가 없습니다.',legend:['섬','일부','빔','미기재']},
+  ui:{all:'전체',search:'사례 이름으로 찾기',crit:'여섯 틀',critHint:'해당 축이 서거나 일부 선 사례를 보여 드립니다',strict:'온전히 선 축만',verdict:'판정 유형',branch:'갈래',domain:'영역',stage:'단계',combo:'결합 유형',country:'나라',reset:'모두 지우기',count:n=>`<b>${n}</b>건`,more:'더 보기',unrev:'검토 전',filters:'필터 열기',none:'조건에 맞는 사례가 없습니다.',legend:['섬','일부','빔','미기재']},
   countries:null
  },
  en:{
