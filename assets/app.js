@@ -1,0 +1,120 @@
+(function(){
+const LANG=document.documentElement.lang==='en'?'en':'ko';
+const T={
+ ko:{
+  branch:{'민주적 AI':'민주적 AI','디지털 민주주의':'디지털 민주주의','디지털 공공재':'디지털 공공재','생태·평화':'생태·평화'},
+  verdict:{'민주적 AI':'민주적 AI','공익 기술':'공익 기술','인접 범주':'인접 범주','경계선':'경계선','반례':'반례'},
+  stage:{'제안':'제안','시범':'시범','운영':'운영','종료':'종료','사고':'사고'},
+  axis:{'서':'섬','일부':'일부','빔':'빔','·':'미기재'},
+  combo:{data_coop:'데이터 협동조합',data_commons:'데이터 커먼즈',platform_coop:'플랫폼 협동조합',community_sovereignty:'공동체 데이터 주권',sse_own_ai:'사회적경제 조직의 자체 AI',creator_licensing:'창작자 집단 라이선싱',civictech_infra:'시빅테크 공동 인프라(후보)',labor_governance:'노동·알고리즘 거버넌스',oversight_register:'알고리즘 감독·등록부',corporate_ethics:'기업 AI 윤리 거버넌스',participatory:'참여적 AI',open_weights:'오픈소스·오픈웨이트 모델',public_free_service:'공공 무상 AI 서비스',multistakeholder_fund:'다중이해관계자 공익 AI 기금'},
+  crit:{own:'함께 갖기',open:'함께 열기',gov:'함께 정하기',dev:'함께 만들기',share:'함께 나누기',use:'함께 누리기'},
+  critSub:{own:'소유·공유',open:'개방 인프라',gov:'결정·통제·안전',dev:'주체의 실재',share:'사전분배',use:'실질 도달'},
+  ui:{all:'전체',search:'사례 이름으로 찾기',crit:'여섯 틀',critHint:'해당 축이 서거나 일부 선 사례를 보여 줍니다',strict:'온전히 선 축만',verdict:'판정 유형',branch:'갈래',domain:'영역',stage:'단계',combo:'결합 유형',country:'나라',reset:'모두 지우기',count:n=>`<b>${n}</b>건`,more:'더 보기',unrev:'검토 전',filters:'필터 열기',none:'조건에 맞는 사례가 없습니다.',legend:['섬','일부','빔','미기재']},
+  countries:null
+ },
+ en:{
+  branch:{'민주적 AI':'Democratic AI','디지털 민주주의':'Digital democracy','디지털 공공재':'Digital commons','생태·평화':'Ecology & peace'},
+  verdict:{'민주적 AI':'Democratic AI','공익 기술':'Public-interest tech','인접 범주':'Adjacent','경계선':'Borderline','반례':'Counterexample'},
+  stage:{'제안':'Proposed','시범':'Pilot','운영':'Operating','종료':'Ended','사고':'Incident'},
+  axis:{'서':'yes','일부':'partly','빔':'no','·':'n/a'},
+  combo:{data_coop:'Data cooperative',data_commons:'Data commons',platform_coop:'Platform cooperative',community_sovereignty:'Community data sovereignty',sse_own_ai:'SSE organization’s own AI',creator_licensing:'Creators’ collective licensing',civictech_infra:'Shared civic tech infrastructure (candidate)',labor_governance:'Labor & algorithmic governance',oversight_register:'Algorithmic oversight & registers',corporate_ethics:'Corporate AI ethics governance',participatory:'Participatory AI',open_weights:'Open-source / open-weight models',public_free_service:'Free public AI services',multistakeholder_fund:'Multistakeholder public-interest AI funds'},
+  crit:{own:'Ownership',open:'Openness',gov:'Governance',dev:'Development',share:'Profits',use:'Use'},
+  critSub:{own:'co-ownership',open:'open infrastructure',gov:'binding decisions & safety',dev:'real actors & capacity',share:'predistribution',use:'real reach'},
+  ui:{all:'All',search:'Search cases by name',crit:'Six frames',critHint:'Shows cases where the related axis stands fully or partly',strict:'Fully standing axes only',verdict:'Verdict type',branch:'Branch',domain:'Domain',stage:'Stage',combo:'Combination type',country:'Country',reset:'Clear all',count:n=>`<b>${n}</b> cases`,more:'Show more',unrev:'not yet reviewed',filters:'Show filters',none:'No cases match these filters.',legend:['yes','partly','no','n/a']},
+  domain:{'정책·입법':'Policy & legislation','노동·고용':'Labor & employment','농업·식량':'Agriculture & food','행정·공공 서비스':'Public administration','과학·연구':'Science & research','미디어·콘텐츠':'Media & content','의료·건강':'Health','사법·치안':'Justice & policing','평화·국방·안전':'Peace, defense & safety','교육':'Education','AI 인프라·모델':'AI infrastructure & models','주거·도시':'Housing & cities','소비·플랫폼':'Consumers & platforms','데이터센터·반도체·자원':'Data centers, chips & resources','금융·투자':'Finance & investment','돌봄':'Care','환경·기후':'Environment & climate','에너지':'Energy'},
+  countries:{'EU':'EU','NATO':'NATO','UN':'UN','국제':'International','그리스':'Greece','네덜란드':'Netherlands','뉴질랜드':'New Zealand','대만':'Taiwan','독일':'Germany','멕시코':'Mexico','미국':'United States','미상':'Unknown','바베이도스':'Barbados','벨기에':'Belgium','세르비아':'Serbia','스웨덴':'Sweden','스위스':'Switzerland','스페인':'Spain','싱가포르':'Singapore','아랍에미리트':'UAE','아르헨티나':'Argentina','아일랜드':'Ireland','아프리카':'Africa','에스토니아':'Estonia','영국':'United Kingdom','오스트리아':'Austria','유럽':'Europe','유럽평의회':'Council of Europe','이탈리아':'Italy','인도':'India','일본':'Japan','중국':'China','캐나다':'Canada','태국':'Thailand','폴란드':'Poland','프랑스':'France','핀란드':'Finland','필리핀':'Philippines','한국':'South Korea','호주':'Australia'}
+ }
+}[LANG];
+const CRIT_AXIS={own:'of',open:'of',gov:'by',dev:'by',share:'for',use:'for'};
+const ORDER={
+ branch:['민주적 AI','디지털 민주주의','디지털 공공재','생태·평화'],
+ verdict:['민주적 AI','공익 기술','인접 범주','경계선','반례'],
+ stage:['제안','시범','운영','종료','사고'],
+ crit:['own','open','gov','dev','share','use']
+};
+const splitC=c=>c.replace(/ 등$/,'').split(/[·/,]/).map(s=>s.trim().replace(/ 등$/,'')).filter(Boolean);
+const cName=c=>T.countries?(T.countries[c]||c):c;
+const dName=d=>T.domain?(T.domain[d]||d):d;
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+
+const root=document.getElementById('directory');
+if(!root)return;
+const st={q:'',crit:new Set(),strict:false,verdict:new Set(),branch:new Set(),domain:new Set(),stage:new Set(),combo:new Set(),country:'',shown:40};
+let DATA=[];
+
+function chipGroup(key,values,labelFn,counts){
+  return values.map(v=>`<button class="chip" data-k="${key}" data-v="${esc(v)}" aria-pressed="${st[key].has(v)}">${esc(labelFn(v))}${counts?`<small>${counts[v]||0}</small>`:''}</button>`).join('');
+}
+function countBy(fn){const c={};DATA.forEach(r=>[].concat(fn(r)).forEach(v=>c[v]=(c[v]||0)+1));return c}
+
+function buildPanel(){
+  const domains=Object.entries(countBy(r=>r.domain)).sort((a,b)=>b[1]-a[1]).map(x=>x[0]);
+  const combos=Object.keys(T.combo).filter(k=>DATA.some(r=>r.combo.includes(k)));
+  const ctry=Object.entries(countBy(r=>splitC(r.country))).sort((a,b)=>b[1]-a[1]);
+  const p=root.querySelector('.fpanel');
+  p.innerHTML=`
+   <div class="fgroup"><span class="lbl">${T.ui.crit}</span><p class="hint">${T.ui.critHint}</p>
+     <div class="chips">${ORDER.crit.map(k=>`<button class="chip" data-k="crit" data-v="${k}" aria-pressed="false">${T.crit[k]}<small>${T.critSub[k]}</small></button>`).join('')}</div>
+     <label class="hint" style="display:flex;gap:6px;align-items:center;margin-top:8px"><input type="checkbox" id="strict"> ${T.ui.strict}</label></div>
+   <div class="fgroup"><span class="lbl">${T.ui.verdict}</span><div class="chips">${chipGroup('verdict',ORDER.verdict,v=>T.verdict[v],countBy(r=>r.verdict))}</div></div>
+   <div class="fgroup"><span class="lbl">${T.ui.combo}</span><div class="chips">${chipGroup('combo',combos,v=>T.combo[v],countBy(r=>r.combo))}</div></div>
+   <div class="fgroup"><span class="lbl">${T.ui.branch}</span><div class="chips">${chipGroup('branch',ORDER.branch,v=>T.branch[v],countBy(r=>r.branch))}</div></div>
+   <div class="fgroup"><span class="lbl">${T.ui.domain}</span><div class="chips">${chipGroup('domain',domains,dName,countBy(r=>r.domain))}</div></div>
+   <div class="fgroup"><span class="lbl">${T.ui.stage}</span><div class="chips">${chipGroup('stage',ORDER.stage,v=>T.stage[v],countBy(r=>r.stage))}</div></div>
+   <div class="fgroup"><span class="lbl">${T.ui.country}</span><select id="country"><option value="">${T.ui.all}</option>${ctry.map(([c,n])=>`<option value="${esc(c)}">${esc(cName(c))} (${n})</option>`).join('')}</select></div>
+   <button class="reset" id="reset">${T.ui.reset}</button>`;
+  p.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k,v=b.dataset.v;st[k].has(v)?st[k].delete(v):st[k].add(v);b.setAttribute('aria-pressed',st[k].has(v));st.shown=40;render()});
+  p.querySelector('#strict').addEventListener('change',e=>{st.strict=e.target.checked;st.shown=40;render()});
+  p.querySelector('#country').addEventListener('change',e=>{st.country=e.target.value;st.shown=40;render()});
+  p.querySelector('#reset').addEventListener('click',()=>{['crit','verdict','branch','domain','stage','combo'].forEach(k=>st[k].clear());st.country='';st.q='';st.strict=false;
+    root.querySelector('.search').value='';p.querySelector('#country').value='';p.querySelector('#strict').checked=false;
+    p.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));st.shown=40;render()});
+}
+function match(r){
+  if(st.q){const q=st.q.toLowerCase();if(!(r.ko.toLowerCase().includes(q)||r.en.toLowerCase().includes(q)||r.country.includes(st.q)||cName(r.country).toLowerCase().includes(q)))return false}
+  for(const c of st.crit){const v=r[CRIT_AXIS[c]];if(st.strict?v!=='서':!(v==='서'||v==='일부'))return false}
+  if(st.verdict.size&&!st.verdict.has(r.verdict))return false;
+  if(st.branch.size&&!st.branch.has(r.branch))return false;
+  if(st.domain.size&&!st.domain.has(r.domain))return false;
+  if(st.stage.size&&!st.stage.has(r.stage))return false;
+  if(st.combo.size&&!r.combo.some(c=>st.combo.has(c)))return false;
+  if(st.country&&!splitC(r.country).includes(st.country))return false;
+  return true;
+}
+const axCls={'서':'s','일부':'p','빔':'e','·':'n'};
+function item(r){
+  const name=LANG==='en'?r.en:r.ko;
+  const vcls=r.verdict==='민주적 AI'?' v-dai':(r.verdict==='반례'?' v-counter':'');
+  const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c]));
+  const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}" title="${a}: ${T.axis[r[a]]}">${a}<i>${T.axis[r[a]]}</i></span>`).join('');
+  return `<article class="item"><h5><span class="vb${vcls}">${T.verdict[r.verdict]}</span>${esc(name)}${r.reviewed?'':`<span class="unrev">${T.ui.unrev}</span>`}</h5>
+   <div class="meta">${meta.map(m=>`<span>${esc(m)}</span>`).join('')}</div><div class="axes">${ax}</div></article>`;
+}
+function render(){
+  const res=DATA.filter(match);
+  root.querySelector('.count').innerHTML=T.ui.count(res.length);
+  const list=root.querySelector('.list');
+  list.innerHTML=res.length?res.slice(0,st.shown).map(item).join(''):`<p class="note">${T.ui.none}</p>`;
+  const more=root.querySelector('.more');
+  more.style.display=res.length>st.shown?'inline-block':'none';
+}
+// external triggers: buttons with data-filter="combo:platform_coop" or "verdict:민주적 AI"
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-filter]');if(!b)return;
+  const [k,v]=b.dataset.filter.split(':');
+  ['crit','verdict','branch','domain','stage','combo'].forEach(x=>st[x].clear());
+  st[k].add(v);st.shown=40;
+  root.querySelectorAll('.fpanel .chip').forEach(c=>c.setAttribute('aria-pressed',st[c.dataset.k].has(c.dataset.v)));
+  render();root.querySelector('.fpanel').scrollTop=0;window.scrollTo({top:document.getElementById('cases').offsetTop-64,behavior:'smooth'});
+});
+root.querySelector('.search').addEventListener('input',e=>{st.q=e.target.value.trim();st.shown=40;render()});
+root.querySelector('.more').addEventListener('click',()=>{st.shown+=60;render()});
+root.querySelector('.ftoggle').addEventListener('click',()=>root.querySelector('.fpanel').classList.toggle('open'));
+root.querySelector('.legend').innerHTML=['s','p','e','n'].map((c,i)=>`<span><i class="ax ${c}" style="width:12px;padding:0"></i>${T.ui.legend[i]}</span>`).join('');
+const base=document.documentElement.dataset.base||'';
+fetch(base+'data/cases.json').then(r=>r.json()).then(d=>{
+  DATA=d.sort((a,b)=>ORDER.verdict.indexOf(a.verdict)-ORDER.verdict.indexOf(b.verdict)||(a.reviewed===b.reviewed?0:a.reviewed?-1:1));
+  document.querySelectorAll('[data-stat]').forEach(el=>{const k=el.dataset.stat;el.textContent=k==='total'?DATA.length:k==='dai'?DATA.filter(r=>r.verdict==='민주적 AI').length:k==='countries'?new Set(DATA.flatMap(r=>splitC(r.country)).filter(c=>!['국제','미상','EU','UN','NATO','유럽','아프리카','유럽평의회'].includes(c))).size:new Set(DATA.map(r=>r.domain)).size});
+  buildPanel();render();
+});
+})();
