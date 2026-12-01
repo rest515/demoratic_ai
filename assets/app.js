@@ -118,7 +118,7 @@ function openCase(id){
   const name=LANG==='ko'?r.ko:r.en;
   const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c])).concat((r.layer||[]).map(l=>T.layer[l])).filter(Boolean);
   const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}">${a}<i>${T.axis[r[a]]}</i></span>`).join('');
-  const d=txt(r,'desc'),n=txt(r,'note');
+  const d=txt(r,'desc'),n=LANG==='ko'?txt(r,'note'):'';
   const src=r.source&&/^https?:\/\//.test(r.source)?`<p class="msrc"><a href="${esc(r.source)}" target="_blank" rel="noopener">${T.ui.source} ↗</a></p>`:'';
   dlg.setAttribute('aria-labelledby','mtitle');
   dlg.innerHTML=`<div class="mbox"><button class="mclose" type="button" aria-label="${T.ui.close}">×</button>
