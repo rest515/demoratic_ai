@@ -129,6 +129,10 @@ def static_cases(lang):
     return "".join(items)
 
 
+LAYER_N = __import__("collections").Counter(l for r in json.load(open(ROOT / "data/cases.json", encoding="utf-8")) for l in r.get("layer", []))
+UPD_LABEL = {"ko": "최종 업데이트", "en": "Last updated", "ja": "最終更新"}
+
+
 def main():
     en_src = (ROOT / LANGS["en"]["path"]).read_text(encoding="utf-8")
     lists = re.findall(r'<ul class="rlist">.*?</ul>', en_src.split('id="writing"')[1].split("</section>")[0], re.S)
@@ -140,7 +144,9 @@ def main():
         t = region(t, "LANGS", langs_nav(lang))
         t = region(t, "FOOTLANGS", foot_langs(lang))
         t = region(t, "CASES", static_cases(lang))
+        t = region(t, "UPDATED", f'{UPD_LABEL[lang]} <time datetime="{TODAY}">{TODAY}</time>')
         t = re.sub(r'data-stat="total">\d+', f'data-stat="total">{N}', t)
+        t = re.sub(r'(data-filter="layer:(\w+)">)([^<]*?)\d+', lambda m: m.group(1) + m.group(3) + str(LAYER_N[m.group(2)]), t)
         if lang == "ja":
             t = region(t, "WRITING_LIST", writing)
             t = region(t, "PRESS_LIST", press)
