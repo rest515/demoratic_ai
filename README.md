@@ -24,4 +24,5 @@ GitHub Pages: Settings → Pages → Deploy from branch `main` / root.
 
 - 사례 목록의 정본은 서재 「피스테크 사례 색인」이다. 이 저장소의 `data/cases.json`은 그 색인과 같은 목록을 담고, 층 태그(`layer`)와 언어별 설명(`desc`)은 이 저장소가 정본이다.
 - 주간 의제 조사(토 · 수)가 서재에 새 사례 카드와 색인 행을 넣으면, 같은 실행에서 `tools/add_cases.py`로 그 사례를 덧붙이고 `tools/build.py`를 돌려 커밋 · 푸시한다.
+- 판정 범위 — AI의 한 층(데이터 · 모델 · 컴퓨트 · AI 서비스 · AI 규율)을 직접 다루는 사례만 세 축으로 판정한다. 그렇지 않은 사례는 `verdict`를 「기반 사례」, `scope`를 `base`로 넣는다. AI를 도구로 쓰는 공론 플랫폼은 서비스 층(`layer` 맨 앞 `service`)에서 판정한다.
 - 사례를 빼거나 판정을 바꾸는 일은 대화에서 서재와 함께 고친다.
