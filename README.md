@@ -20,6 +20,10 @@ data/cases.json   사례 목록
 
 GitHub Pages: Settings → Pages → Deploy from branch `main` / root.
 
+## 관련 글과 발표
+
+- 「글」과 「언론」 목록은 `data/writing.json`이 정본이다. 한 줄에 날짜 · 주소 · 한 · 영 · 일 제목 · 매체(세 언어)를 넣고 `tools/build.py`를 돌리면 세 언어 페이지가 함께 바뀐다. 영 · 일 페이지는 번역 제목을 보이고 원제는 마우스를 올리면 뜬다.
+
 ## 주간 갱신 (서재 · 주간 의제 조사와 맞추기)
 
 - 사례 목록의 정본은 서재 「피스테크 사례 색인」이다. 이 저장소의 `data/cases.json`은 그 색인과 같은 목록을 담고, 층 태그(`layer`)와 언어별 설명(`desc`)은 이 저장소가 정본이다.

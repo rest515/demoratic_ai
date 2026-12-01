@@ -137,9 +137,14 @@ UPD_LABEL = {"ko": "최종 업데이트", "en": "Last updated", "ja": "最終更
 
 
 def main():
-    en_src = (ROOT / LANGS["en"]["path"]).read_text(encoding="utf-8")
-    lists = re.findall(r'<ul class="rlist">.*?</ul>', en_src.split('id="writing"')[1].split("</section>")[0], re.S)
-    writing, press = lists[0], lists[-1]
+    W = json.load(open(ROOT / "data/writing.json", encoding="utf-8"))
+
+    def rlist(rows, lang):
+        def li(r):
+            tip = f' title="{html.escape(r["ko"])}"' if lang != "ko" else ""
+            return (f'<li><span class="d">{r["d"]}</span><a href="{html.escape(r["u"])}" target="_blank" rel="noopener" hreflang="ko"{tip}>'
+                    f'{html.escape(r[lang], quote=False)}</a><span class="v">{html.escape(r["v"][lang], quote=False)}</span></li>')
+        return '<ul class="rlist">\n        ' + "\n        ".join(li(r) for r in rows) + '\n      </ul>'
     for lang, L in LANGS.items():
         p = ROOT / L["path"]
         t = p.read_text(encoding="utf-8")
@@ -150,9 +155,8 @@ def main():
         t = region(t, "UPDATED", f'{UPD_LABEL[lang]} <time datetime="{TODAY}">{TODAY}</time>')
         t = re.sub(r'data-stat="total">\d+', f'data-stat="total">{N}', t)
         t = re.sub(r'(data-filter="layer:(\w+)">)([^<]*?)\d+', lambda m: m.group(1) + m.group(3) + str(LAYER_N[m.group(2)]), t)
-        if lang == "ja":
-            t = region(t, "WRITING_LIST", writing)
-            t = region(t, "PRESS_LIST", press)
+        t = region(t, "WRITING_LIST", rlist(W["writing"], lang))
+        t = region(t, "PRESS_LIST", rlist(W["press"], lang))
         p.write_text(t, encoding="utf-8")
     urls = "".join(
         f"<url><loc>{v['url']}</loc><lastmod>{TODAY}</lastmod>"
