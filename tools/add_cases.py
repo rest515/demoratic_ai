@@ -47,7 +47,7 @@ def main():
         if e:
             print("REJECT", r.get("ko"), e); continue
         row = {k: r[k] for k in ("ko", "en", "country", "branch", "domain", "verdict", "stage", "of", "by", "for")}
-        row.update(overlap=r.get("overlap", []), combo=r.get("combo", []), reviewed=False, id=nid,
+        row.update(overlap=r.get("overlap", []), combo=r.get("combo", []), reviewed=False, id=nid, scope="base" if r["verdict"] == "기반 사례" else "ai",
                    layer=r["layer"], desc=r["desc"])
         if r.get("source"): row["source"] = r["source"]
         if r.get("note"): row["note"] = r["note"]
