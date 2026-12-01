@@ -30,9 +30,9 @@ LANGS = {
 
 cases = json.loads((ROOT / "data/cases.json").read_text(encoding="utf-8"))
 N = len(cases)
-VERDICT = {"ko": {}, "en": {"민주적 AI": "Democratic AI", "공익 기술": "Public-interest tech", "인접 범주": "Adjacent", "경계선": "Borderline", "반례": "Counterexample"},
-           "ja": {"민주적 AI": "民主的AI", "공익 기술": "公益テクノロジー", "인접 범주": "隣接カテゴリー", "경계선": "境界線", "반례": "反例"}}
-ORDER = ["민주적 AI", "공익 기술", "인접 범주", "경계선", "반례"]
+VERDICT = {"ko": {}, "en": {"민주적 AI": "Democratic AI", "공익 기술": "Public-interest tech", "인접 범주": "Adjacent", "경계선": "Borderline", "반례": "Counterexample", "기반 사례": "Groundwork"},
+           "ja": {"민주적 AI": "民主的AI", "공익 기술": "公益テクノロジー", "인접 범주": "隣接カテゴリー", "경계선": "境界線", "반례": "反例", "기반 사례": "基盤事例"}}
+ORDER = ["민주적 AI", "공익 기술", "인접 범주", "경계선", "반례", "기반 사례"]
 
 
 def region(text, name, content):
@@ -127,8 +127,8 @@ def static_cases(lang):
     for r in rows:
         name = r["ko"] if lang == "ko" else r["en"]
         v = VERDICT[lang].get(r["verdict"], r["verdict"])
-        items.append(f'<article class="item"><h5><span class="vb">{html.escape(v)}</span>{html.escape(name)}</h5>'
-                     f'<div class="meta"><span>of {AXE[r["of"]]} · by {AXE[r["by"]]} · for {AXE[r["for"]]}</span></div></article>')
+        items.append(f'<article class="item"><h5><span class="vb">{html.escape(v)}</span>{html.escape(name)}</h5>' +
+                     (f'<div class="meta"><span>of {AXE[r["of"]]} · by {AXE[r["by"]]} · for {AXE[r["for"]]}</span></div></article>' if r["verdict"] != "기반 사례" else '</article>'))
     return "".join(items)
 
 

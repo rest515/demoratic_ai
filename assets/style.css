@@ -170,3 +170,5 @@ dialog.case-modal::backdrop{background:rgba(31,24,48,.55)}
 .card.krbox ul.krlist li{margin:0}
 
 .legend span{font-variant-emoji:text}.legend .g{color:var(--uv);font-size:15px;margin-right:2px;font-family:'Segoe UI Symbol','DejaVu Sans',sans-serif;font-weight:400}
+.axbase{font-size:12px;color:var(--mute);padding:6px 10px;background:#fff;white-space:nowrap}
+.vb.v-base{background:#ECECEC;color:#555}

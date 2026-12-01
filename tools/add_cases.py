@@ -13,7 +13,7 @@ import json, sys, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 P = ROOT / "data/cases.json"
 BRANCH = {"민주적 AI", "디지털 민주주의", "디지털 공공재", "생태·평화"}
-VERDICT = {"민주적 AI", "공익 기술", "인접 범주", "경계선", "반례"}
+VERDICT = {"민주적 AI", "공익 기술", "인접 범주", "경계선", "반례", "기반 사례"}
 STAGE = {"운영", "시범", "제안", "종료", "사고"}
 AXIS = {"서", "일부", "빔", "·"}
 LAYER = {"earth", "infra", "data", "dev", "labor", "service", "user", "gov"}
