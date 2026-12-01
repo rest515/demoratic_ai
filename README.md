@@ -19,3 +19,9 @@ data/cases.json   사례 목록
 `ko` `en` 이름 · `country` · `branch` 갈래 · `domain` 영역 · `verdict` 판정 · `stage` 단계 · `of` `by` `for` (서/일부/빔/·) · `overlap` 겹친 갈래 · `combo` 결합 유형 · `reviewed` 검토 여부
 
 GitHub Pages: Settings → Pages → Deploy from branch `main` / root.
+
+## 주간 갱신 (서재 · 주간 의제 조사와 맞추기)
+
+- 사례 목록의 정본은 서재 「피스테크 사례 색인」이다. 이 저장소의 `data/cases.json`은 그 색인과 같은 목록을 담고, 층 태그(`layer`)와 언어별 설명(`desc`)은 이 저장소가 정본이다.
+- 주간 의제 조사(토 · 수)가 서재에 새 사례 카드와 색인 행을 넣으면, 같은 실행에서 `tools/add_cases.py`로 그 사례를 덧붙이고 `tools/build.py`를 돌려 커밋 · 푸시한다.
+- 사례를 빼거나 판정을 바꾸는 일은 대화에서 서재와 함께 고친다.
