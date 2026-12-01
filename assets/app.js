@@ -100,7 +100,7 @@ function match(r){
   return true;
 }
 const axCls={'서':'s','일부':'p','빔':'e','·':'n'};
-const AXE={'서':'🟣','일부':'🌓','빔':'⚪','·':'➖'};
+const AXE={'서':'●','일부':'◐','빔':'○','·':'–'};
 function item(r){
   const name=LANG==='ko'?r.ko:r.en;
   const vcls=r.verdict==='민주적 AI'?' v-dai':(r.verdict==='반례'?' v-counter':'');
@@ -153,7 +153,7 @@ document.addEventListener('click',e=>{
 root.querySelector('.search').addEventListener('input',e=>{st.q=e.target.value.trim();st.shown=40;render()});
 root.querySelector('.more').addEventListener('click',()=>{st.shown+=60;render()});
 root.querySelector('.ftoggle').addEventListener('click',()=>root.querySelector('.fpanel').classList.toggle('open'));
-root.querySelector('.legend').innerHTML=['서','일부','빔','·'].map((c,i)=>`<span>${AXE[c]} ${T.ui.legend[i]}</span>`).join('');
+root.querySelector('.legend').innerHTML=['서','일부','빔','·'].map((c,i)=>`<span><b class="g">${AXE[c]}</b> ${T.ui.legend[i]}</span>`).join('');
 const base=document.documentElement.dataset.base||'';
 fetch(base+'data/cases.json').then(r=>r.json()).then(d=>{
   DATA=d.sort((a,b)=>ORDER.verdict.indexOf(a.verdict)-ORDER.verdict.indexOf(b.verdict)||(a.reviewed===b.reviewed?0:a.reviewed?-1:1));

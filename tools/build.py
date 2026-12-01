@@ -117,7 +117,7 @@ def foot_langs(lang):
                    for k, v in LANGS.items() if k != lang)
 
 
-AXE = {'서': '🟣', '일부': '🌓', '빔': '⚪', '·': '➖'}
+AXE = {'서': '●', '일부': '◐', '빔': '○', '·': '–'}
 
 
 def static_cases(lang):
