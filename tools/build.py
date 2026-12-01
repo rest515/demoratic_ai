@@ -117,6 +117,9 @@ def foot_langs(lang):
                    for k, v in LANGS.items() if k != lang)
 
 
+AXE = {'서': '🟣', '일부': '🌓', '빔': '⚪', '·': '➖'}
+
+
 def static_cases(lang):
     """Plain list for crawlers and no-JS readers; app.js replaces it on load."""
     rows = sorted(cases, key=lambda r: (ORDER.index(r["verdict"]), not r["reviewed"]))
@@ -125,7 +128,7 @@ def static_cases(lang):
         name = r["ko"] if lang == "ko" else r["en"]
         v = VERDICT[lang].get(r["verdict"], r["verdict"])
         items.append(f'<article class="item"><h5><span class="vb">{html.escape(v)}</span>{html.escape(name)}</h5>'
-                     f'<div class="meta"><span>of {r["of"]} · by {r["by"]} · for {r["for"]}</span></div></article>')
+                     f'<div class="meta"><span>of {AXE[r["of"]]} · by {AXE[r["by"]]} · for {AXE[r["for"]]}</span></div></article>')
     return "".join(items)
 
 

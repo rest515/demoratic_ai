@@ -100,11 +100,12 @@ function match(r){
   return true;
 }
 const axCls={'서':'s','일부':'p','빔':'e','·':'n'};
+const AXE={'서':'🟣','일부':'🌓','빔':'⚪','·':'➖'};
 function item(r){
   const name=LANG==='ko'?r.ko:r.en;
   const vcls=r.verdict==='민주적 AI'?' v-dai':(r.verdict==='반례'?' v-counter':'');
   const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c])).concat((r.layer||[]).map(l=>T.layer[l]));
-  const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}" title="${a}: ${T.axis[r[a]]}">${a}<i>${T.axis[r[a]]}</i></span>`).join('');
+  const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}" title="${a}: ${T.axis[r[a]]}" aria-label="${a} ${T.axis[r[a]]}">${a}<i aria-hidden="true">${AXE[r[a]]}</i></span>`).join('');
   return `<article class="item" data-id="${r.id}" role="button" tabindex="0" aria-label="${esc(name)} — ${T.ui.open}"><h5><span class="vb${vcls}">${T.verdict[r.verdict]}</span>${esc(name)}${r.reviewed?'':`<span class="unrev">${T.ui.unrev}</span>`}</h5>
    <div class="meta">${meta.map(m=>`<span>${esc(m)}</span>`).join('')}</div><div class="axes">${ax}</div></article>`;
 }
@@ -117,7 +118,7 @@ function openCase(id){
     dlg.addEventListener('close',()=>{if(lastFocus)lastFocus.focus()});}
   const name=LANG==='ko'?r.ko:r.en;
   const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c])).concat((r.layer||[]).map(l=>T.layer[l])).filter(Boolean);
-  const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}">${a}<i>${T.axis[r[a]]}</i></span>`).join('');
+  const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}" title="${a}: ${T.axis[r[a]]}">${a}<i>${AXE[r[a]]} ${T.axis[r[a]]}</i></span>`).join('');
   const d=txt(r,'desc'),n=LANG==='ko'?txt(r,'note'):'';
   const src=r.source&&/^https?:\/\//.test(r.source)?`<p class="msrc"><a href="${esc(r.source)}" target="_blank" rel="noopener">${T.ui.source} ↗</a></p>`:'';
   dlg.setAttribute('aria-labelledby','mtitle');
@@ -152,7 +153,7 @@ document.addEventListener('click',e=>{
 root.querySelector('.search').addEventListener('input',e=>{st.q=e.target.value.trim();st.shown=40;render()});
 root.querySelector('.more').addEventListener('click',()=>{st.shown+=60;render()});
 root.querySelector('.ftoggle').addEventListener('click',()=>root.querySelector('.fpanel').classList.toggle('open'));
-root.querySelector('.legend').innerHTML=['s','p','e','n'].map((c,i)=>`<span><i class="ax ${c}" style="width:12px;padding:0"></i>${T.ui.legend[i]}</span>`).join('');
+root.querySelector('.legend').innerHTML=['서','일부','빔','·'].map((c,i)=>`<span>${AXE[c]} ${T.ui.legend[i]}</span>`).join('');
 const base=document.documentElement.dataset.base||'';
 fetch(base+'data/cases.json').then(r=>r.json()).then(d=>{
   DATA=d.sort((a,b)=>ORDER.verdict.indexOf(a.verdict)-ORDER.verdict.indexOf(b.verdict)||(a.reviewed===b.reviewed?0:a.reviewed?-1:1));
