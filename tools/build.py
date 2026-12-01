@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Fill shared regions of the three language pages (idempotent).
+
+Regions are marked <!--NAME--> ... <!--/NAME--> after the first run.
+Run from the repository root:  python3 tools/build.py
+"""
+import json, re, html, datetime, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SITE = "https://democratic-ai.peacecode.net"
+TODAY = datetime.date.today().isoformat()
+
+LANGS = {
+    "ko": dict(path="index.html", url=f"{SITE}/", base="", label="한국어", locale="ko_KR",
+               title="민주적 AI 관측소 — Democratic AI Observatory",
+               desc="AI의 소유·결정·이익을 시민이 함께 갖는 실천을 지켜보는 관측소입니다. 누구의 것인가, 누가 결정하는가, 누구를 위한 것인가 — of·by·for 세 물음과 여섯 틀로 전 세계 민주적 AI 사례 {n}건을 읽고 모읍니다.",
+               keywords="민주적 AI, 민주적 기술, AI 거버넌스, 데이터 협동조합, 플랫폼 협동조합, 공공 AI, 디지털 공공재, 사회연대경제, AI 민주주의, 피스코드",
+               site_name="민주적 AI 관측소", author="권오현 (PeaceCode)"),
+    "en": dict(path="en/index.html", url=f"{SITE}/en/", base="../", label="English", locale="en_US",
+               title="Democratic AI Observatory — who owns, decides and benefits from AI",
+               desc="An observatory of practices in which citizens share the ownership, governance and benefits of AI. {n} democratic AI cases worldwide, read through three questions — of, by and for — and six frames.",
+               keywords="democratic AI, democratic technology, AI governance, data cooperative, platform cooperative, public AI, digital commons, social solidarity economy, AI ownership",
+               site_name="Democratic AI Observatory", author="Ohyeon Kweon (PeaceCode)"),
+    "ja": dict(path="ja/index.html", url=f"{SITE}/ja/", base="../", label="日本語", locale="ja_JP",
+               title="民主的AIオブザーバトリー — AIは誰のもので、誰が決めるのか",
+               desc="AIの所有・決定・利益を市民がともに持つ実践を見守るオブザーバトリーです。of・by・forの三つの問いと六つの枠組みで、世界の民主的AIの事例{n}件を読み解き、集めます。",
+               keywords="民主的AI, 民主的テクノロジー, AIガバナンス, データ協同組合, プラットフォーム協同組合, 公共AI, デジタル公共財, 社会連帯経済",
+               site_name="民主的AIオブザーバトリー", author="権五鉉（PeaceCode）"),
+}
+
+cases = json.loads((ROOT / "data/cases.json").read_text(encoding="utf-8"))
+N = len(cases)
+VERDICT = {"ko": {}, "en": {"민주적 AI": "Democratic AI", "공익 기술": "Public-interest tech", "인접 범주": "Adjacent", "경계선": "Borderline", "반례": "Counterexample"},
+           "ja": {"민주적 AI": "民主的AI", "공익 기술": "公益テクノロジー", "인접 범주": "隣接カテゴリー", "경계선": "境界線", "반례": "反例"}}
+ORDER = ["민주적 AI", "공익 기술", "인접 범주", "경계선", "반례"]
+
+
+def region(text, name, content):
+    """Replace <!--NAME-->[...<!--/NAME-->] with a fresh filled region."""
+    pat = re.compile(r"<!--%s-->.*?<!--/%s-->" % (name, name), re.S)
+    new = f"<!--{name}-->{content}<!--/{name}-->"
+    if pat.search(text):
+        return pat.sub(lambda m: new, text)
+    assert f"<!--{name}-->" in text, name
+    return text.replace(f"<!--{name}-->", new, 1)
+
+
+def head(lang):
+    L = LANGS[lang]
+    desc = L["desc"].format(n=N)
+    alts = "\n".join(f'<link rel="alternate" hreflang="{k}" href="{v["url"]}">' for k, v in LANGS.items())
+    alts += f'\n<link rel="alternate" hreflang="x-default" href="{LANGS["ko"]["url"]}">'
+    og_alt = "\n".join(f'<meta property="og:locale:alternate" content="{v["locale"]}">' for k, v in LANGS.items() if k != lang)
+    ld = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "WebSite", "@id": f"{SITE}/#website", "url": L["url"], "name": L["site_name"],
+             "alternateName": ["Democratic AI Observatory", "민주적 AI 관측소", "民主的AIオブザーバトリー"],
+             "inLanguage": lang, "description": desc,
+             "author": {"@id": f"{SITE}/#author"}},
+            {"@type": "Person", "@id": f"{SITE}/#author", "name": "Ohyeon Kweon", "alternateName": ["권오현", "權五鉉"],
+             "url": "https://peacecode.net/about-kweon-ohyeon/", "sameAs": ["https://peacecode.net", "https://linkedin.com/in/ohyeon-kweon", "https://medium.com/@rest515"]},
+            {"@type": "Dataset", "name": L["site_name"] + (" — 사례 디렉토리" if lang == "ko" else " — case directory" if lang == "en" else " — 事例ディレクトリ"),
+             "description": desc, "url": L["url"] + "#cases", "inLanguage": lang,
+             "creator": {"@id": f"{SITE}/#author"}, "dateModified": TODAY,
+             "keywords": [k.strip() for k in L["keywords"].split(",")],
+             "variableMeasured": ["of (ownership)", "by (governance)", "for (benefit)", "verdict", "domain", "country"],
+             "distribution": {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": f"{SITE}/data/cases.json"}},
+        ],
+    }
+    return f"""
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(L['title'])}</title>
+<meta name="description" content="{html.escape(desc)}">
+<meta name="keywords" content="{html.escape(L['keywords'])}">
+<meta name="author" content="{html.escape(L['author'])}">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#5F4B8B">
+<link rel="canonical" href="{L['url']}">
+{alts}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{html.escape(L['site_name'])}">
+<meta property="og:title" content="{html.escape(L['title'])}">
+<meta property="og:description" content="{html.escape(desc)}">
+<meta property="og:url" content="{L['url']}">
+<meta property="og:image" content="{SITE}/assets/og-{lang}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{L['locale']}">
+{og_alt}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{html.escape(L['title'])}">
+<meta name="twitter:description" content="{html.escape(desc)}">
+<meta name="twitter:image" content="{SITE}/assets/og-{lang}.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="{L['base']}assets/style.css">
+<link rel="icon" href="{L['base']}assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+"""
+
+
+def langs_nav(lang):
+    out = []
+    for k, v in LANGS.items():
+        href = (LANGS[lang]["base"] + ("" if k == "ko" else k + "/")) or "./"
+        if k == lang:
+            out.append(f'<span aria-current="true">{v["label"]}</span>')
+        else:
+            out.append(f'<a hreflang="{k}" href="{href}">{v["label"]}</a>')
+    return '<span class="lang">' + " · ".join(out) + "</span>"
+
+
+def foot_langs(lang):
+    return "".join(f'<p><a hreflang="{k}" href="{(LANGS[lang]["base"] + ("" if k == "ko" else k + "/")) or "./"}">{v["label"]}</a></p>'
+                   for k, v in LANGS.items() if k != lang)
+
+
+def static_cases(lang):
+    """Plain list for crawlers and no-JS readers; app.js replaces it on load."""
+    rows = sorted(cases, key=lambda r: (ORDER.index(r["verdict"]), not r["reviewed"]))
+    items = []
+    for r in rows:
+        name = r["ko"] if lang == "ko" else r["en"]
+        v = VERDICT[lang].get(r["verdict"], r["verdict"])
+        items.append(f'<article class="item"><h5><span class="vb">{html.escape(v)}</span>{html.escape(name)}</h5>'
+                     f'<div class="meta"><span>of {r["of"]} · by {r["by"]} · for {r["for"]}</span></div></article>')
+    return "".join(items)
+
+
+def main():
+    en_src = (ROOT / LANGS["en"]["path"]).read_text(encoding="utf-8")
+    lists = re.findall(r'<ul class="rlist">.*?</ul>', en_src.split('id="writing"')[1].split("</section>")[0], re.S)
+    writing, press = lists[0], lists[-1]
+    for lang, L in LANGS.items():
+        p = ROOT / L["path"]
+        t = p.read_text(encoding="utf-8")
+        t = region(t, "HEAD", head(lang))
+        t = region(t, "LANGS", langs_nav(lang))
+        t = region(t, "FOOTLANGS", foot_langs(lang))
+        t = region(t, "CASES", static_cases(lang))
+        t = re.sub(r'data-stat="total">\d+', f'data-stat="total">{N}', t)
+        if lang == "ja":
+            t = region(t, "WRITING_LIST", writing)
+            t = region(t, "PRESS_LIST", press)
+        p.write_text(t, encoding="utf-8")
+    urls = "".join(
+        f"<url><loc>{v['url']}</loc><lastmod>{TODAY}</lastmod>"
+        + "".join(f'<xhtml:link rel="alternate" hreflang="{k}" href="{w["url"]}"/>' for k, w in LANGS.items())
+        + "</url>" for v in LANGS.values())
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
+                                      + urls + "</urlset>\n", encoding="utf-8")
+    (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE}/sitemap.xml\n", encoding="utf-8")
+    print("built", N, "cases")
+
+
+if __name__ == "__main__":
+    main()

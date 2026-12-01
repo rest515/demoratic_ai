@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://democratic-ai.peacecode.net/sitemap.xml

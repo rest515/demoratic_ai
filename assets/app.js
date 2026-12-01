@@ -1,5 +1,5 @@
 (function(){
-const LANG=document.documentElement.lang==='en'?'en':'ko';
+const LANG=['en','ja'].includes(document.documentElement.lang)?document.documentElement.lang:'ko';
 const T={
  ko:{
   branch:{'민주적 AI':'민주적 AI','디지털 민주주의':'디지털 민주주의','디지털 공공재':'디지털 공공재','생태·평화':'생태·평화'},
@@ -23,6 +23,18 @@ const T={
   ui:{all:'All',search:'Search cases by name',crit:'Six frames',critHint:'Shows cases where the related axis stands fully or partly',strict:'Fully standing axes only',verdict:'Verdict type',branch:'Branch',domain:'Domain',stage:'Stage',combo:'Combination type',country:'Country',reset:'Clear all',count:n=>`<b>${n}</b> cases`,more:'Show more',unrev:'not yet reviewed',filters:'Show filters',none:'No cases match these filters.',legend:['yes','partly','no','n/a']},
   domain:{'정책·입법':'Policy & legislation','노동·고용':'Labor & employment','농업·식량':'Agriculture & food','행정·공공 서비스':'Public administration','과학·연구':'Science & research','미디어·콘텐츠':'Media & content','의료·건강':'Health','사법·치안':'Justice & policing','평화·국방·안전':'Peace, defense & safety','교육':'Education','AI 인프라·모델':'AI infrastructure & models','주거·도시':'Housing & cities','소비·플랫폼':'Consumers & platforms','데이터센터·반도체·자원':'Data centers, chips & resources','금융·투자':'Finance & investment','돌봄':'Care','환경·기후':'Environment & climate','에너지':'Energy'},
   countries:{'EU':'EU','NATO':'NATO','UN':'UN','국제':'International','그리스':'Greece','네덜란드':'Netherlands','뉴질랜드':'New Zealand','대만':'Taiwan','독일':'Germany','멕시코':'Mexico','미국':'United States','미상':'Unknown','바베이도스':'Barbados','벨기에':'Belgium','세르비아':'Serbia','스웨덴':'Sweden','스위스':'Switzerland','스페인':'Spain','싱가포르':'Singapore','아랍에미리트':'UAE','아르헨티나':'Argentina','아일랜드':'Ireland','아프리카':'Africa','에스토니아':'Estonia','영국':'United Kingdom','오스트리아':'Austria','유럽':'Europe','유럽평의회':'Council of Europe','이탈리아':'Italy','인도':'India','일본':'Japan','중국':'China','캐나다':'Canada','태국':'Thailand','폴란드':'Poland','프랑스':'France','핀란드':'Finland','필리핀':'Philippines','한국':'South Korea','호주':'Australia'}
+ },
+ ja:{
+  branch:{'민주적 AI':'民主的AI','디지털 민주주의':'デジタル民主主義','디지털 공공재':'デジタル公共財','생태·평화':'生態・平和'},
+  verdict:{'민주적 AI':'民主的AI','공익 기술':'公益テクノロジー','인접 범주':'隣接カテゴリー','경계선':'境界線','반례':'反例'},
+  stage:{'제안':'提案','시범':'試行','운영':'運用中','종료':'終了','사고':'事故'},
+  axis:{'서':'立つ','일부':'一部','빔':'空白','·':'未記載'},
+  combo:{data_coop:'データ協同組合',data_commons:'データ・コモンズ',platform_coop:'プラットフォーム協同組合',community_sovereignty:'コミュニティのデータ主権',sse_own_ai:'社会的経済組織の独自AI',creator_licensing:'クリエイターの集団ライセンス',civictech_infra:'シビックテック共同インフラ（候補）',labor_governance:'労働・アルゴリズムのガバナンス',oversight_register:'アルゴリズム監督・登録簿',corporate_ethics:'企業のAI倫理ガバナンス',participatory:'参加型AI',open_weights:'オープンソース・オープンウェイトモデル',public_free_service:'公共の無償AIサービス',multistakeholder_fund:'マルチステークホルダー公益AI基金'},
+  crit:{own:'ともに持つ',open:'ともに開く',gov:'ともに決める',dev:'ともにつくる',share:'ともに分ける',use:'ともに享受する'},
+  critSub:{own:'所有・共有',open:'開かれたインフラ',gov:'決定・統制・安全',dev:'主体の実在',share:'事前分配',use:'実質的な到達'},
+  ui:{all:'すべて',search:'事例名で検索',crit:'六つの枠組み',critHint:'該当する軸が立つ、または一部立つ事例を表示します',strict:'完全に立つ軸のみ',verdict:'判定類型',branch:'系統',domain:'分野',stage:'段階',combo:'結合類型',country:'国・地域',reset:'すべてクリア',count:n=>`<b>${n}</b>件`,more:'もっと見る',unrev:'レビュー前',filters:'フィルターを開く',none:'条件に合う事例はありません。',legend:['立つ','一部','空白','未記載']},
+  domain:{'정책·입법':'政策・立法','노동·고용':'労働・雇用','농업·식량':'農業・食料','행정·공공 서비스':'行政・公共サービス','과학·연구':'科学・研究','미디어·콘텐츠':'メディア・コンテンツ','의료·건강':'医療・健康','사법·치안':'司法・治安','평화·국방·안전':'平和・国防・安全','교육':'教育','AI 인프라·모델':'AIインフラ・モデル','주거·도시':'住まい・都市','소비·플랫폼':'消費・プラットフォーム','데이터센터·반도체·자원':'データセンター・半導体・資源','금융·투자':'金融・投資','돌봄':'ケア','환경·기후':'環境・気候','에너지':'エネルギー'},
+  countries:{'EU':'EU','NATO':'NATO','UN':'国連','국제':'国際','그리스':'ギリシャ','네덜란드':'オランダ','뉴질랜드':'ニュージーランド','대만':'台湾','독일':'ドイツ','멕시코':'メキシコ','미국':'アメリカ','미상':'不明','바베이도스':'バルバドス','벨기에':'ベルギー','세르비아':'セルビア','스웨덴':'スウェーデン','스위스':'スイス','스페인':'スペイン','싱가포르':'シンガポール','아랍에미리트':'アラブ首長国連邦','아르헨티나':'アルゼンチン','아일랜드':'アイルランド','아프리카':'アフリカ','에스토니아':'エストニア','영국':'イギリス','오스트리아':'オーストリア','유럽':'ヨーロッパ','유럽평의회':'欧州評議会','이탈리아':'イタリア','인도':'インド','일본':'日本','중국':'中国','캐나다':'カナダ','태국':'タイ','폴란드':'ポーランド','프랑스':'フランス','핀란드':'フィンランド','필리핀':'フィリピン','한국':'韓国','호주':'オーストラリア'}
  }
 }[LANG];
 const CRIT_AXIS={own:'of',open:'of',gov:'by',dev:'by',share:'for',use:'for'};
@@ -83,7 +95,7 @@ function match(r){
 }
 const axCls={'서':'s','일부':'p','빔':'e','·':'n'};
 function item(r){
-  const name=LANG==='en'?r.en:r.ko;
+  const name=LANG==='ko'?r.ko:r.en;
   const vcls=r.verdict==='민주적 AI'?' v-dai':(r.verdict==='반례'?' v-counter':'');
   const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c]));
   const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}" title="${a}: ${T.axis[r[a]]}">${a}<i>${T.axis[r[a]]}</i></span>`).join('');
