@@ -119,7 +119,7 @@ function openCase(id){
     dlg.addEventListener('close',()=>{if(lastFocus)lastFocus.focus()});}
   const name=LANG==='ko'?r.ko:r.en;
   const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c])).concat((r.layer||[]).map(l=>T.layer[l])).filter(Boolean);
-  const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}" title="${a}: ${T.axis[r[a]]}">${a}<i>${AXE[r[a]]} ${T.axis[r[a]]}</i></span>`).join('');
+  const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}" title="${a}: ${T.axis[r[a]]}" aria-label="${a} ${T.axis[r[a]]}">${a}<i aria-hidden="true">${AXE[r[a]]}</i></span>`).join('');
   const axm=r.verdict==='기반 사례'?`<span class="axbase">${T.ui.baseAx}</span>`:ax;
   const d=txt(r,'desc'),n=LANG==='ko'?txt(r,'note'):'';
   const src=r.source&&/^https?:\/\//.test(r.source)?`<p class="msrc"><a href="${esc(r.source)}" target="_blank" rel="noopener">${T.ui.source} ↗</a></p>`:'';
