@@ -155,3 +155,11 @@ dialog.case-modal::backdrop{background:rgba(31,24,48,.55)}
 .msrc a{color:var(--uv);font-weight:600}
 .mclose{position:absolute;top:10px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--mute);cursor:pointer;padding:6px 10px}
 .mclose:hover{color:var(--uv)}
+
+.kr{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.kr .card{padding:14px 16px}
+.kr .card h4{font-size:15px;margin:0 0 2px}
+.kr .card .q{font-size:12px;margin:0 0 6px}
+.kr .card p{font-size:13px;line-height:1.6;margin:0 0 6px}
+.kr .card .axis{font-size:11.5px}
+.kr-sub{font-size:14px;color:var(--mute);margin:18px 0 8px;font-weight:600}
