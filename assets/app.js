@@ -163,3 +163,7 @@ fetch(base+'data/cases.json').then(r=>r.json()).then(d=>{
   buildPanel();render();
 });
 })();
+
+// Mobile: label each cell with its column head so rows can stack as cards
+document.querySelectorAll('.scroll-x table').forEach(tb=>{const hs=[...tb.querySelectorAll('thead th')].map(th=>th.textContent.trim());
+  tb.querySelectorAll('tbody tr').forEach(tr=>[...tr.children].forEach((c,i)=>{if(i>0&&hs[i])c.setAttribute('data-label',hs[i])}));tb.classList.add('stackable')});
