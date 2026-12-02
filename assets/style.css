@@ -23,7 +23,7 @@ nav.sections a:hover{color:var(--uv)}
 
 .hero{background:var(--uv);color:#fff;padding:96px 0 88px}
 .hero .eyebrow{letter-spacing:.18em;font-size:13px;font-weight:700;color:var(--lvl);text-transform:uppercase}
-.hero h1{font-size:clamp(40px,6vw,72px);line-height:1.1;margin:14px 0 22px;font-weight:800;letter-spacing:-.02em}
+.hero h1{font-size:clamp(40px,6vw,72px);line-height:1.1;margin:14px 0 10px;font-weight:800;letter-spacing:-.02em}
 .hero p.lead{font-size:clamp(18px,2.2vw,22px);max-width:760px;color:#ECE9F7;margin:0}
 .hero .bar{width:72px;height:6px;background:var(--gold);margin:32px 0 18px}
 .hero .by{font-size:15px;color:var(--lvl)}
@@ -183,3 +183,4 @@ dialog.case-modal::backdrop{background:rgba(31,24,48,.55)}
   table.stackable td[data-label]::before{content:attr(data-label);display:block;font-size:12px;color:var(--mute);font-weight:600;margin-bottom:2px}
   .scroll-x{overflow-x:visible}
 }
+.hero p.sub{font-size:clamp(20px,2.8vw,28px);font-weight:700;color:#fff;margin:0 0 22px;letter-spacing:-.01em}
