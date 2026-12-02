@@ -6832,5 +6832,32 @@
   },
   "source": "https://byline.network/2025/05/8-340-2/",
   "note": "of 빔 — 기업 소유 / by 빔 — 이용자 · 돌봄 노동자의 결정 · 문제 제기 기록 없음 / for 일부 — 공공 경로 보급, 도달 근거는 판매 대수 — 서재 4AD1C09A"
+ },
+ {
+  "ko": "Negotiating Tech — 디지털 시대 미국 노동조합 단체협약 조항 목록 (UC버클리 노동센터)",
+  "en": "Negotiating Tech — an inventory of US union contract provisions for the digital age (UC Berkeley Labor Center)",
+  "country": "미국",
+  "branch": "디지털 공공재",
+  "domain": "노동·고용",
+  "verdict": "기반 사례",
+  "stage": "운영",
+  "of": "·",
+  "by": "·",
+  "for": "·",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 249,
+  "scope": "base",
+  "layer": [
+   "labor"
+  ],
+  "desc": {
+   "ko": "UC버클리 노동센터 기술과 일 프로그램(리사 크레스기)이 계약 500여 건을 검토해, 175건 넘는 협약에서 기술 관련 단체협약 조항을 모은 목록입니다. 기술 정의, 기본적인 기술 권리, 기술 도입 때 사용자의 책무, 업무용 기술의 거버넌스, 기술 거버넌스 참여 등 여섯 부분으로 나뉘어 있습니다. 노동조합이 AI와 디지털 기술을 교섭 의제로 삼을 때 참고할 문안 자료로 쓰입니다.",
+   "en": "An inventory of technology-related collective bargaining provisions drawn from more than 175 agreements, after a review of over 500 contracts, compiled by the UC Berkeley Labor Center's Technology and Work Program (Lisa Kresge). It is organised in six parts, including definitions of technology, basic technology rights, employer duties when introducing technology, governance of workplace technology and participation in technology governance. Unions can draw on it for contract language when they bring AI and digital technology to the bargaining table.",
+   "ja": "UCバークレー労働センターの「技術と仕事プログラム」（リサ・クレスギ）が500件余りの契約を検討し、175件を超える協約から技術に関する団体協約条項を集めた目録です。技術の定義、基本的な技術の権利、技術導入時の使用者の責務、業務用技術のガバナンス、技術ガバナンスへの参加など六つの部分からなります。労働組合がAIやデジタル技術を交渉の議題にするとき、条文の参考資料として使えます。"
+  },
+  "source": "https://laborcenter.berkeley.edu/negotiating-tech/",
+  "note": "이슈밋업 시즌2 6강 자료 — 서재 EC7FD54E. 기반 사례(2026-12-02 시스) — AI를 직접 다루는 사례가 아니라 노동조합의 기술 단협 조항을 모은 연구 자료라 세 축을 판정하지 않습니다."
  }
 ]
