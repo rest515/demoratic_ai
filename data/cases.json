@@ -6859,5 +6859,172 @@
   },
   "source": "https://laborcenter.berkeley.edu/negotiating-tech/",
   "note": "이슈밋업 시즌2 6강 자료 — 서재 EC7FD54E. 기반 사례(2026-12-02 시스) — AI를 직접 다루는 사례가 아니라 노동조합의 기술 단협 조항을 모은 연구 자료라 세 축을 판정하지 않습니다."
+ },
+ {
+  "ko": "지자체 AI 정책 자문기구 — 광진구 AI 정책협의체 · 전남광주 AI도시전략위원회 (한국, 2026)",
+  "en": "Local AI policy advisory bodies — Gwangjin District AI Policy Council · Jeonnam-Gwangju AI City Strategy Committee (Korea, 2026)",
+  "country": "한국",
+  "branch": "민주적 AI",
+  "domain": "행정·공공 서비스",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "overlap": [
+   "디지털 민주주의"
+  ],
+  "combo": [],
+  "reviewed": false,
+  "id": 250,
+  "scope": "ai",
+  "layer": [
+   "gov"
+  ],
+  "desc": {
+   "ko": "2026년 11월 두 지자체가 AI 정책 자문기구를 세운 것으로 알려져 있습니다. 서울 광진구의 AI 정책협의체(23명)는 AI 전문가와 함께 주민 대표를 위원으로 넣었고, 전남광주통합특별시의 AI도시전략위원회(38명)는 학계 · 기업 · 연구기관 · 시의회 위원으로 출범했습니다. 둘 다 자문 기구이며, 결정 권한과 근거 조례는 보도에서 확인되지 않습니다.",
+   "en": "Two Korean local governments reportedly set up AI policy advisory bodies in November 2026. Seoul's Gwangjin District AI Policy Council (23 members) includes resident representatives alongside AI experts, while the Jeonnam-Gwangju AI City Strategy Committee (38 members) was launched with members from academia, business, research institutes and the city council. Both are advisory; their decision-making powers and legal basis were not confirmed in press reports.",
+   "ja": "2026年11月、韓国の二つの自治体がAI政策の諮問機関を設けたと報じられています。ソウル・広津区の「AI政策協議体」(23人)はAI専門家とともに住民代表を委員に加え、全南光州統合特別市の「AI都市戦略委員会」(38人)は学界・企業・研究機関・市議会の委員で発足しました。どちらも諮問機関で、決定権限と根拠条例は報道では確認できません。"
+  },
+  "source": "https://news.mtn.co.kr/article/2026113017505880129",
+  "note": "of 빔 — 자문기구는 데이터 · 모델 · 인프라 소유를 바꾸지 않음 / by 일부 — 광진구는 주민 대표 위원, 전남광주는 전문가 · 산업 중심, 둘 다 자문 / for 일부 — 주민 · 시민 체감 서비스를 내세우나 혜택 자료 없음 (서재 A71F7D48)"
+ },
+ {
+  "ko": "캘리포니아 안전망 의료기관의 AI 의료 통역 — Via Care · 로스앤젤레스 아동병원 (미국, 2026)",
+  "en": "AI medical interpretation at California safety-net providers — Via Care · Children's Hospital Los Angeles (US, 2026)",
+  "country": "미국",
+  "branch": "민주적 AI",
+  "domain": "의료·건강",
+  "verdict": "공익 기술",
+  "stage": "운영",
+  "of": "빔",
+  "by": "일부",
+  "for": "서",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 251,
+  "scope": "ai",
+  "layer": [
+   "service"
+  ],
+  "desc": {
+   "ko": "로스앤젤레스의 지역보건센터 Via Care와 로스앤젤레스 아동병원은 AI 통역 · 번역 도구로 스페인어 환자의 대기 시간을 줄인 것으로 알려져 있습니다. 아동병원은 통역사가 AI 번역 초안을 모두 검토하고 2주마다 표본을 감사합니다. 도구는 민간 기업 소유이며, 정신건강 진료처럼 AI 통역을 피하는 영역도 현장에 남아 있습니다.",
+   "en": "Via Care, a community health center in Los Angeles, and Children's Hospital Los Angeles have reportedly cut waiting times for Spanish-speaking patients with AI interpretation and translation tools. At the children's hospital, interpreters review every AI-translated draft and audit samples every two weeks. The tools are owned by private companies, and some areas such as mental health care still avoid AI interpretation.",
+   "ja": "ロサンゼルスの地域保健センターVia Careとロサンゼルス小児病院は、AI通訳・翻訳ツールでスペイン語話者の患者の待ち時間を短くしたと報じられています。小児病院では通訳者がAI翻訳の草案をすべて確認し、2週間ごとに標本を監査しています。ツールは民間企業の所有で、メンタルヘルス診療のようにAI通訳を避ける領域も現場に残っています。"
+  },
+  "source": "https://www.chcf.org/blog/2026/12/03/ai-tools-ease-language-barriers-safety-net/",
+  "note": "of 빔 — 통역 모델 · 플랫폼은 민간 기업 소유 / by 일부 — 의료기관이 도입을 정하고 통역사가 검토 · 감사, 환자 · 언어 공동체의 기준 결정 절차 없음 / for 서 — 언어 소수 환자의 대기 시간 단축 진술 (서재 C2E96B22)"
+ },
+ {
+  "ko": "Frontier for All — OpenAI 재단의 비영리 단체 AI 구축 지원 1억 달러 (미국 · 국제, 2026)",
+  "en": "Frontier for All — OpenAI Foundation's USD 100 million support for nonprofits building AI (US · international, 2026)",
+  "country": "미국 · 국제",
+  "branch": "민주적 AI",
+  "domain": "금융·투자",
+  "verdict": "공익 기술",
+  "stage": "시범",
+  "of": "·",
+  "by": "빔",
+  "for": "서",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 252,
+  "scope": "ai",
+  "layer": [
+   "dev"
+  ],
+  "desc": {
+   "ko": "OpenAI 재단이 2026-12-03 발표한 비영리 단체 AI 구축 지원 사업입니다. 보도에 따르면 1억 달러 규모로, 교육 · 보건 · 농업 · 경제적 이동성 · 사법 분야 비영리 단체에 AI 엔지니어를 2년간 파견하고 기술 지원금을 줍니다. 단체가 만든 도구와 데이터의 소유 조건은 확인되지 않았습니다.",
+   "en": "A programme announced by the OpenAI Foundation on 2026-12-03 to help nonprofits build AI tools. According to press reports it is worth USD 100 million and places AI engineers with nonprofits in education, health, agriculture, economic mobility and justice for two years, along with technical grants. Ownership terms for the tools and data the groups build have not been confirmed.",
+   "ja": "OpenAI財団が2026-12-03に発表した、非営利団体のAI構築を支援する事業です。報道によれば1億ドル規模で、教育・保健・農業・経済的流動性・司法分野の非営利団体にAIエンジニアを2年間派遣し、技術助成金を出します。団体が作ったツールとデータの所有条件は確認されていません。"
+  },
+  "source": "https://cryptobriefing.com/openai-foundation-100m-frontier-for-all",
+  "note": "of · — 피지원 단체가 만든 도구의 소유 미확인 / by 빔 — 사업 설계와 코호트 선정은 재단 / for 서 — 공익 분야 비영리 단체에 무상 지원, 도달은 첫 코호트 뒤 확인 (서재 68741D57)"
+ },
+ {
+  "ko": "남아프리카공화국 의회 전자청원 시스템 e-Petitions (남아프리카공화국, 2026)",
+  "en": "Parliament of South Africa e-Petitions system (South Africa, 2026)",
+  "country": "남아프리카공화국",
+  "branch": "디지털 민주주의",
+  "domain": "정책·입법",
+  "verdict": "기반 사례",
+  "stage": "운영",
+  "of": "빔",
+  "by": "일부",
+  "for": "서",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 253,
+  "scope": "base",
+  "layer": [
+   "gov"
+  ],
+  "desc": {
+   "ko": "남아프리카공화국 의회가 2026-11-30 누리집에 연 전자청원 시스템입니다. 시민이 의원을 거치지 않고 온라인으로 청원을 내고 처리 경과를 추적할 수 있으며, 요건을 갖춘 청원은 위원회로 회부될 수 있습니다. 서명 기준과 답변 기한은 발표문에 없습니다.",
+   "en": "An e-petition system that the Parliament of South Africa opened on its website on 2026-11-30. Citizens can submit petitions online without going through a member of parliament and track their progress, and petitions that meet the requirements can be referred to a committee. The announcement gives no signature threshold or response deadline.",
+   "ja": "南アフリカ議会が2026-11-30にウェブサイトで始めた電子請願システムです。市民は議員を通さずにオンラインで請願を出し、処理の経過を追うことができ、要件を満たした請願は委員会に付託されることがあります。署名の基準と回答期限は発表文にありません。"
+  },
+  "source": "https://www.parliament.gov.za/press-releases/media-statement-parliament-introduces-online-petition-system",
+  "note": "기반 사례(2026-12-06) — AI를 직접 다루지 않는 시빅테크 사례라 세 축을 판정하지 않음. 이전 판정(서재 색인): 인접 범주, of 빔 · by 일부 · for 서 (서재 5A7E0C31)"
+ },
+ {
+  "ko": "테네시 농지 데이터센터 금지 법안 HB 24 (Protect Agriculture Over AI Act, 미국, 2026)",
+  "en": "Tennessee HB 24 banning data centers on farmland (Protect Agriculture Over AI Act, US, 2026)",
+  "country": "미국",
+  "branch": "생태·평화",
+  "domain": "데이터센터·반도체·자원",
+  "verdict": "인접 범주",
+  "stage": "제안",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 254,
+  "scope": "ai",
+  "layer": [
+   "earth",
+   "infra"
+  ],
+  "desc": {
+   "ko": "테네시주 하원의원 저스틴 존스가 2026-11-30 주 전역의 농지에 데이터센터 개발을 금하는 HB 24를 낸 것으로 알려져 있습니다. 발의자는 농지가 빠르게 사라지고 데이터센터 개발자가 높은 값을 제시해 농민을 밀어낸다는 보도를 근거로 들었습니다. 금지 대상의 규모 기준과 농지 정의는 보도에 없습니다.",
+   "en": "Tennessee state representative Justin Jones reportedly introduced HB 24 on 2026-11-30, which would ban data center development on farmland across the state. The sponsor cited reports that farmland is disappearing quickly and that data center developers push farmers out with high offers. Press reports do not give the size threshold or the definition of farmland.",
+   "ja": "テネシー州下院議員ジャスティン・ジョーンズが2026-11-30、州内全域の農地でのデータセンター開発を禁じるHB 24を提出したと報じられています。提出者は、農地が急速に失われ、データセンター開発業者が高値を示して農家を追い出しているという報道を根拠に挙げました。禁止対象の規模基準と農地の定義は報道にありません。"
+  },
+  "source": "https://www.wsmv.com/2026/12/01/tennessee-lawmaker-proposes-ban-data-centers-farmland/",
+  "note": "of 빔 — 토지 용도 제한, 소유 구조는 다루지 않음 / by 일부 — 주 의회가 입지 규칙을 다루며 주민 참여 절차는 보도에 없음 / for 일부 — 농지 · 농업 공동체 보호 목적 (서재 DB284882)"
+ },
+ {
+  "ko": "핵무기금지조약 제1차 검토회의 — 핵무기 인간 통제 촉구와 핵 지휘통제 AI 경고 (국제, 2026)",
+  "en": "First Review Conference of the Treaty on the Prohibition of Nuclear Weapons — call for human control and warning on AI in nuclear command and control (2026)",
+  "country": "국제",
+  "branch": "생태·평화",
+  "domain": "평화·국방·안전",
+  "verdict": "인접 범주",
+  "stage": "제안",
+  "of": "빔",
+  "by": "일부",
+  "for": "·",
+  "overlap": [
+   "민주적 AI"
+  ],
+  "combo": [],
+  "reviewed": false,
+  "id": 255,
+  "scope": "ai",
+  "layer": [
+   "gov"
+  ],
+  "desc": {
+   "ko": "핵무기금지조약(TPNW) 제1차 검토회의가 2026-11-30~12-04 뉴욕에서 열렸습니다. 보도에 따르면 당사국들은 선언에서 핵보유국에 무기를 인간 통제 아래 두라고 촉구하고, 핵 지휘통제 · 조기경보 체계에 AI를 들이면 위험이 커질 수 있다고 경고했습니다. 핵보유 9개국은 불참했습니다.",
+   "en": "The First Review Conference of the Treaty on the Prohibition of Nuclear Weapons (TPNW) met in New York from 30 November to 4 December 2026. According to press reports, states parties urged nuclear-armed states in a declaration to keep weapons under human control and warned that bringing AI into nuclear command, control and early-warning systems could raise risks. The nine nuclear-armed states did not attend.",
+   "ja": "核兵器禁止条約(TPNW)の第1回再検討会議が2026-11-30〜12-04にニューヨークで開かれました。報道によれば、締約国は宣言で核保有国に兵器を人間の管理下に置くよう求め、核の指揮統制・早期警戒システムにAIを入れると危険が高まりうると警告しました。核保有9か国は参加しませんでした。"
+  },
+  "source": "https://www.cp24.com/news/world/2026/12/04/un-conference-urges-nuclear-nations-to-ensure-human-control-of-all-weapons-warning-of-ai-use/",
+  "note": "of 빔 — 핵무기와 지휘통제 체계는 국가 독점 / by 일부 — 비보유국 다수가 다자 회의에서 인간 통제 규범을 요구, 보유국 불참 / for · — 규범 선언, 측정할 혜택 없음 (서재 C224F88D)"
  }
 ]
