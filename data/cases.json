@@ -7057,5 +7057,126 @@
   },
   "source": "https://www.cp24.com/news/world/2026/12/04/un-conference-urges-nuclear-nations-to-ensure-human-control-of-all-weapons-warning-of-ai-use/",
   "note": "of 빔 — 핵무기와 지휘통제 체계는 국가 독점 / by 일부 — 비보유국 다수가 다자 회의에서 인간 통제 규범을 요구, 보유국 불참 / for · — 규범 선언, 측정할 혜택 없음 (서재 C224F88D)"
+ },
+ {
+  "ko": "별별대화 · 은하투표 — 빠띠의 AI 매칭 공론화 도구 (한국)",
+  "en": "Star-to-Star Dialogue and Galaxy Voting — Parti's AI-matched deliberation tools (Korea)",
+  "country": "한국",
+  "branch": "디지털 민주주의",
+  "domain": "행정·공공 서비스",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "일부",
+  "by": "일부",
+  "for": "서",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 256,
+  "scope": "ai",
+  "layer": [
+   "service"
+  ],
+  "desc": {
+   "ko": "사회적협동조합 빠띠가 만든 한 쌍의 공론화 도구입니다. 은하투표는 설문 응답 패턴으로 참여자를 관점 유형(별무리)으로 묶어 지도로 보여 주고, 별별대화는 가장 다른 의견을 가진 시민을 짝지어 대화하게 합니다. 응답으로부터 의견 그룹을 유추하고 대화 상대를 매칭하는 과정에 머신러닝과 LLM을 결합해 운영합니다.",
+   "en": "A pair of deliberation tools built by Parti, a Korean social cooperative. Galaxy Voting groups participants into viewpoint types from their survey answers and maps them, and Star-to-Star Dialogue pairs citizens who hold the most different views for conversation. Machine learning and LLMs are combined to infer opinion groups from answers and to match conversation partners.",
+   "ja": "韓国の社会的協同組合パルティがつくった一対の公論化ツールです。「銀河投票」はアンケートの回答パターンから参加者を視点のタイプ(星団)にまとめて地図で示し、「星々の対話」は最も異なる意見をもつ市民どうしを組み合わせて対話させます。回答から意見グループを推定し対話相手をマッチングする過程に、機械学習とLLMを組み合わせて運用しています。"
+  },
+  "source": "https://100-democracy.parti.coop/ko/02-dialogue.html",
+  "note": "of 일부 — 도구는 사회적협동조합 빠띠, 바탕 모델은 외부 기업 / by 일부 — 매칭은 AI, 대화와 판단은 시민, 결과 활용은 주최 기관 / for 서 — 공공 공론장에서 무료 (서재 F05D84D1)",
+  "mark": [
+   "ai4d"
+  ]
+ },
+ {
+  "ko": "코러스 — 빠띠의 AI 기반 대규모 시민 의견 분석 (한국)",
+  "en": "Chorus — Parti's AI-based large-scale citizen opinion analysis (Korea)",
+  "country": "한국",
+  "branch": "디지털 민주주의",
+  "domain": "행정·공공 서비스",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "일부",
+  "by": "일부",
+  "for": "서",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 257,
+  "scope": "ai",
+  "layer": [
+   "service"
+  ],
+  "desc": {
+   "ko": "사회적협동조합 빠띠가 운영하는 시민 의견 분석 모듈입니다. 수천~수만 건의 시민 의견을 AI로 분류 · 요약하고 분야별 패턴을 뽑아 시민이 직접 의제를 발굴하게 하며, AI 자동 분류에 사람 조정자의 판단을 더하는 5단계 휴먼인더루프로 운영합니다. 대통령 직속 국민통합위원회 「모두의 국민통합」에 처음 쓰였습니다.",
+   "en": "A citizen-opinion analysis module run by Parti, a Korean social cooperative. It uses AI to classify and summarise thousands to tens of thousands of citizen opinions and extract patterns by field so that citizens can surface the agenda themselves, in a five-step human-in-the-loop process that adds human moderators' judgement to automatic classification. It was first used for the Presidential Commission on National Cohesion's 'Cohesion for All'.",
+   "ja": "韓国の社会的協同組合パルティが運営する市民意見の分析モジュールです。数千から数万件の市民意見をAIで分類・要約し分野別のパターンを抽出して、市民が自ら議題を見つけられるようにします。AIの自動分類に人の調整者の判断を加える5段階のヒューマン・イン・ザ・ループで運用しています。大統領直属の国民統合委員会「みんなの国民統合」で初めて使われました。"
+  },
+  "source": "https://100-democracy.parti.coop/ko/11-ai-future.html",
+  "note": "of 일부 — 도구는 사회적협동조합 빠띠, 바탕 모델은 외부 기업 / by 일부 — 알고리즘은 군집, 의제 확정은 시민 · 조정자, 정책 활용은 주최 기관 / for 서 — 공공 공론장의 시민 제안을 무료 분석 (서재 3F7A2C91)",
+  "mark": [
+   "ai4d"
+  ]
+ },
+ {
+  "ko": "빠띠 팩트체크 챗봇 — 공론장 대화 중 사실 확인 (한국)",
+  "en": "Parti fact-checking chatbot — verifying claims during public dialogue (Korea)",
+  "country": "한국",
+  "branch": "디지털 민주주의",
+  "domain": "미디어·콘텐츠",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "일부",
+  "by": "일부",
+  "for": "서",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 258,
+  "scope": "ai",
+  "layer": [
+   "service"
+  ],
+  "desc": {
+   "ko": "사회적협동조합 빠띠가 운영하는 팩트체크 챗봇입니다. 공론장 대화 도중, 이미 검증 · 확보된 사실을 근거로 주장의 사실 여부를 확인해 줍니다. 근거가 되는 사실은 빠띠 팩트체크센터와 시민팩트체커가 만든 팩트체크에서 옵니다.",
+   "en": "A fact-checking chatbot run by Parti, a Korean social cooperative. During public dialogue it checks claims against facts that have already been verified. The facts it draws on come from fact-checks produced by the Parti Fact-Check Center and citizen fact-checkers.",
+   "ja": "韓国の社会的協同組合パルティが運営するファクトチェック・チャットボットです。公論の対話の途中で、すでに検証・確保された事実を根拠に主張の真偽を確かめます。根拠となる事実は、パルティ・ファクトチェックセンターと市民ファクトチェッカーがつくったファクトチェックから来ています。"
+  },
+  "source": "https://100-democracy.parti.coop/ko/11-ai-future.html",
+  "note": "of 일부 — 챗봇과 근거 데이터는 빠띠, 바탕 모델은 외부 기업 / by 일부 — 근거 사실을 시민팩트체커가 검증 / for 서 — 공론장 이용자에게 무료 (서재 6B1D0E47)",
+  "mark": [
+   "ai4d"
+  ]
+ },
+ {
+  "ko": "빠띠 혐오차별 감지 — 공론장의 AI 콘텐츠 모더레이션 (한국)",
+  "en": "Parti hate and discrimination detection — AI content moderation in public forums (Korea)",
+  "country": "한국",
+  "branch": "디지털 민주주의",
+  "domain": "미디어·콘텐츠",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "일부",
+  "by": "일부",
+  "for": "서",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 259,
+  "scope": "ai",
+  "layer": [
+   "service",
+   "user"
+  ],
+  "desc": {
+   "ko": "사회적협동조합 빠띠가 자기 공론장에서 운영하는 AI 혐오표현 · 행동강령 위반 감지 기능입니다. AI가 자동으로 감지해 작성자에게 수정을 제안하거나 운영자에게 알립니다. 기준은 이용약관과 공개된 행동강령(빠띠즌의 약속)입니다.",
+   "en": "An AI feature that Parti, a Korean social cooperative, runs on its own forums to detect hate speech and code-of-conduct violations. The AI flags content automatically and either suggests edits to the author or alerts the operators. The criteria are the terms of service and the published code of conduct.",
+   "ja": "韓国の社会的協同組合パルティが自らの公論の場で運営する、AIによるヘイト表現・行動規範違反の検知機能です。AIが自動で検知し、投稿者に修正を提案するか運営者に知らせます。基準は利用規約と公開された行動規範です。"
+  },
+  "source": "https://100-democracy.parti.coop/ko/11-ai-future.html",
+  "note": "of 일부 — 감지 기능과 공론장은 빠띠, 바탕 모델은 외부 기업 / by 일부 — 공개 행동강령 기준, AI는 제안 · 알림, 수정은 작성자 · 조치는 운영자 / for 서 — 공론장 이용자 모두 (서재 A94C5D02)",
+  "mark": [
+   "ai4d"
+  ]
  }
 ]

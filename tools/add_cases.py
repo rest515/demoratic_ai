@@ -5,7 +5,8 @@ Usage (from repo root):  python3 tools/add_cases.py new_cases.json
 new_cases.json is a list of objects with these fields:
   ko, en, country, branch, domain, verdict, stage, of, by, for   (required, values as in the 서재 색인 row)
   overlap [list], layer [1-2 of earth infra data dev labor service user gov],
-  desc {ko, en, ja}, source (http URL or omit), note (ko one line or omit)
+  desc {ko, en, ja}, source (http URL or omit), note (ko one line or omit),
+  mark (optional list: ["ai4d"] for digital democracy cases that use AI as a tool)
 Rows whose ko name already exists are skipped. id = max id + 1. reviewed is always false.
 After this, run: python3 tools/build.py
 """
@@ -51,6 +52,7 @@ def main():
                    layer=r["layer"], desc=r["desc"])
         if r.get("source"): row["source"] = r["source"]
         if r.get("note"): row["note"] = r["note"]
+        if r.get("mark"): row["mark"] = r["mark"]
         data.append(row); names.add(r["ko"]); nid += 1; added += 1
         print("added", row["id"], row["ko"])
     P.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
