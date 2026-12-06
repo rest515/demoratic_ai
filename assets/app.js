@@ -167,6 +167,9 @@ fetch(base+'data/cases.json').then(r=>r.json()).then(d=>{
   DATA=d.sort((a,b)=>ORDER.verdict.indexOf(a.verdict)-ORDER.verdict.indexOf(b.verdict)||(a.reviewed===b.reviewed?0:a.reviewed?-1:1));
   document.querySelectorAll('[data-stat]').forEach(el=>{const k=el.dataset.stat;el.textContent=k==='total'?DATA.length:k==='dai'?DATA.filter(r=>r.verdict==='민주적 AI').length:k==='countries'?new Set(DATA.flatMap(r=>splitC(r.country)).filter(c=>!['국제','미상','EU','UN','NATO','유럽','아프리카','유럽평의회'].includes(c))).size:new Set(DATA.map(r=>r.domain)).size});
   buildPanel();render();
+  // deep link: #case-<id> opens that case's modal (used by Digital Democracy 100)
+  const openHash=()=>{const m=location.hash.match(/^#case-(\d+)$/);if(m){document.getElementById('cases').scrollIntoView();openCase(m[1])}};
+  openHash();window.addEventListener('hashchange',openHash);
 });
 })();
 

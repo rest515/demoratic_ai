@@ -7060,7 +7060,7 @@
  },
  {
   "ko": "별별대화 · 은하투표 — 빠띠의 AI 매칭 공론화 도구 (한국)",
-  "en": "Star-to-Star Dialogue and Galaxy Voting — Parti's AI-matched deliberation tools (Korea)",
+  "en": "Star Talk and Galaxy Vote — Parti's AI-matched deliberation tools (Korea)",
   "country": "한국",
   "branch": "디지털 민주주의",
   "domain": "행정·공공 서비스",
@@ -7079,7 +7079,7 @@
   ],
   "desc": {
    "ko": "사회적협동조합 빠띠가 만든 한 쌍의 공론화 도구입니다. 은하투표는 설문 응답 패턴으로 참여자를 관점 유형(별무리)으로 묶어 지도로 보여 주고, 별별대화는 가장 다른 의견을 가진 시민을 짝지어 대화하게 합니다. 응답으로부터 의견 그룹을 유추하고 대화 상대를 매칭하는 과정에 머신러닝과 LLM을 결합해 운영합니다.",
-   "en": "A pair of deliberation tools built by Parti, a Korean social cooperative. Galaxy Voting groups participants into viewpoint types from their survey answers and maps them, and Star-to-Star Dialogue pairs citizens who hold the most different views for conversation. Machine learning and LLMs are combined to infer opinion groups from answers and to match conversation partners.",
+   "en": "A pair of deliberation tools built by Parti, a Korean social cooperative. Galaxy Vote groups participants into viewpoint types from their survey answers and maps them, and Star Talk pairs citizens who hold the most different views for conversation. Machine learning and LLMs are combined to infer opinion groups from answers and to match conversation partners.",
    "ja": "韓国の社会的協同組合パルティがつくった一対の公論化ツールです。「銀河投票」はアンケートの回答パターンから参加者を視点のタイプ(星団)にまとめて地図で示し、「星々の対話」は最も異なる意見をもつ市民どうしを組み合わせて対話させます。回答から意見グループを推定し対話相手をマッチングする過程に、機械学習とLLMを組み合わせて運用しています。"
   },
   "source": "https://100-democracy.parti.coop/ko/02-dialogue.html",
