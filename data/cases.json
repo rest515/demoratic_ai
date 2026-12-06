@@ -3148,7 +3148,7 @@
   "ko": "플루거빌 SAFE 기술 정책 — 주민위원회의 고위험 AI·감시 기술 검토 (미국, 2026)",
   "en": "Pflugerville SAFE technology policy — resident committee review of high-risk AI and surveillance tech (US, 2026)",
   "country": "미국",
-  "branch": "디지털 민주주의",
+  "branch": "민주적 AI",
   "domain": "행정·공공 서비스",
   "verdict": "인접 범주",
   "stage": "운영",
@@ -3156,7 +3156,7 @@
   "by": "일부",
   "for": "서",
   "overlap": [
-   "민주적 AI"
+   "디지털 민주주의"
   ],
   "reviewed": false,
   "combo": [],
@@ -3171,7 +3171,7 @@
    "ja": "テキサス州フルーガービル市議会が2026-10-27に全会一致で採択したと報じられた技術方針です。市議会が任命する住民委員会が導入予定の技術を検討して勧告し、市は高リスク技術の使用と安全措置を年次報告書で公開し、顔認識や社会的スコアリングなどは議会の承認なしには使えません。"
   },
   "source": "https://communityimpact.com/pflugerville-hutto/government/pflugerville-adopts-new-policy-for-ai-surveillance-technology-and-data-privacy/",
-  "note": "of 빔 — 도입 기술의 소유 구조는 바뀌지 않음 / by 일부 — 주민위원회 검토·권고, 고위험 기술은 의회 승인 / for 서 — 주민 정보 보호와 사용 내역 공개",
+  "note": "of 빔 — 도입 기술의 소유 구조는 바뀌지 않음 / by 일부 — 주민위원회 검토·권고, 고위험 기술은 의회 승인 / for 서 — 주민 정보 보호와 사용 내역 공개 / 갈래 이동(2026-12-06): 디지털 민주주의 → 민주적 AI — 시민이 AI를 통제하는 자리",
   "scope": "ai"
  },
  {
@@ -3454,7 +3454,10 @@
   },
   "source": "https://www.peoplepowered.org/news-content/digital-participation-case-study-taiwan",
   "note": "플랫폼(서비스) 층에서 판정(2026-12-01) — of 일부: Pol.is 오픈소스·g0v 공동체 운영, 공동 소유 제도화 없음 / by 일부: 공동체가 도구를 운영하나 정책 결정에 구속력 없음 / for 일부: 2018년 이후 정책 도달 근거 없음, 2025년 자원활동 5~7명 규모(People Powered 2025-10-20)",
-  "scope": "ai"
+  "scope": "ai",
+  "mark": [
+   "ai4d"
+  ]
  },
  {
   "ko": "Mozilla Democracy x AI 인큐베이터 (국제, 2025)",
@@ -3484,7 +3487,10 @@
    "ja": "Mozillaが2025年11月に開始したとされる24か月・100万ドル規模の支援プログラムです。情報エコシステムのレジリエンス、アルゴリズムの説明責任・透明性、コミュニティ主導のガバナンスモデルを優先して10のプロジェクトを支援しています。"
   },
   "note": "of 일부 — 지원 대상 프로젝트의 소유 구조는 원본에 없음 / by 일부 — 커뮤니티 주도 거버넌스 모델을 우선 분야로 둠 / for 서 — 공익 프로젝트 지원",
-  "scope": "ai"
+  "scope": "ai",
+  "mark": [
+   "ai4d"
+  ]
  },
  {
   "ko": "Decidim (스페인)",
@@ -3522,7 +3528,7 @@
   "ko": "서머빌 AI 시스템 감독 조례안 (Oversight of Artificial Intelligence Systems Ordinance, 미국, 2026)",
   "en": "Somerville Oversight of Artificial Intelligence Systems Ordinance (US, 2026)",
   "country": "미국",
-  "branch": "디지털 민주주의",
+  "branch": "민주적 AI",
   "domain": "정책·입법",
   "verdict": "인접 범주",
   "stage": "제안",
@@ -3530,7 +3536,7 @@
   "by": "일부",
   "for": "서",
   "overlap": [
-   "민주적 AI"
+   "디지털 민주주의"
   ],
   "reviewed": false,
   "combo": [],
@@ -3544,7 +3550,7 @@
    "ja": "米マサチューセッツ州サマービル市議会に提出され、委員会で審議中と報じられた、市政府によるAI利用を監督する条例案です。AIが自分に関する決定に影響しているかを住民が知る権利と異議申し立ての手続き、住宅支援の資格判定や警察報告書の作成にAIを使わせない条項、AI利用の年次報告を盛り込んでいます。"
   },
   "source": "https://www.thesomervilletimes.com/archives/151879",
-  "note": "of 빔 — 시 AI 시스템의 소유·조달 구조는 다루지 않음 / by 일부 — 의회가 금지 영역을 정하고 주민에게 이의 절차 / for 서 — 영향받는 주민에게 알 권리와 이의 절차",
+  "note": "of 빔 — 시 AI 시스템의 소유·조달 구조는 다루지 않음 / by 일부 — 의회가 금지 영역을 정하고 주민에게 이의 절차 / for 서 — 영향받는 주민에게 알 권리와 이의 절차 / 갈래 이동(2026-12-06): 디지털 민주주의 → 민주적 AI — 시민이 AI를 통제하는 자리",
   "scope": "ai"
  },
  {
@@ -3578,7 +3584,7 @@
   "ko": "유럽의회 AI·민주주의·기본권 결의 (A10-0280/2026, EU, 2026)",
   "en": "European Parliament resolution on AI, democracy and fundamental rights (A10-0280/2026)",
   "country": "EU",
-  "branch": "디지털 민주주의",
+  "branch": "민주적 AI",
   "domain": "정책·입법",
   "verdict": "인접 범주",
   "stage": "제안",
@@ -3586,7 +3592,7 @@
   "by": "일부",
   "for": "일부",
   "overlap": [
-   "민주적 AI"
+   "디지털 민주주의"
   ],
   "reviewed": false,
   "combo": [],
@@ -3600,7 +3606,7 @@
    "ja": "欧州議会は2026-11-12、憲法問題委員会の自主発議報告書に基づくAIと民主主義に関する決議を、賛成405・反対133・棄権60で採択しました。EU機関が使うAIを人間中心かつ人間の監督の下に置き、AIが政治的責任を代替したり、純粋に自動化された政治的決定につながったりしてはならないと表明しました。"
   },
   "source": "https://www.europarl.europa.eu/news/en/press-room/20261110IPR48745/",
-  "note": "of 빔 — 소유를 다루지 않음 / by 일부 — 선출 의회가 기관 AI의 규칙과 감독 장치에 대한 입장 표명 / for 일부 — 기본권 확장과 선거 보호, 비구속",
+  "note": "of 빔 — 소유를 다루지 않음 / by 일부 — 선출 의회가 기관 AI의 규칙과 감독 장치에 대한 입장 표명 / for 일부 — 기본권 확장과 선거 보호, 비구속 / 갈래 이동(2026-12-06): 디지털 민주주의 → 민주적 AI — 시민이 AI를 통제하는 자리",
   "scope": "ai"
  },
  {
@@ -3631,7 +3637,10 @@
   },
   "source": "https://udn.com/news/story/6656/9869488",
   "note": "of 해당 없음 — 에이전트의 소유 비공개 / by 일부 — 시민이 토론하되 사회 규칙은 주최 측과 설계자가 정함 / for 일부 — 토론 진행·정리를 돕는 시연",
-  "scope": "ai"
+  "scope": "ai",
+  "mark": [
+   "ai4d"
+  ]
  },
  {
   "ko": "포틀랜드 참여예산 헌장 개정안 Measure 26-267 (미국, 2026)",
@@ -3691,7 +3700,7 @@
   "ko": "House of the People AI 시민의회 (영국, 2026)",
   "en": "House of the People AI citizens' assembly (UK, 2026)",
   "country": "영국",
-  "branch": "디지털 민주주의",
+  "branch": "민주적 AI",
   "domain": "정책·입법",
   "verdict": "인접 범주",
   "stage": "운영",
@@ -3699,7 +3708,7 @@
   "by": "일부",
   "for": "서",
   "overlap": [
-   "민주적 AI"
+   "디지털 민주주의"
   ],
   "reviewed": false,
   "combo": [],
@@ -3713,7 +3722,7 @@
    "ja": "英国の常設の草の根市民議会House of the Peopleが、民主主義団体Assemble、AIリスク研究機関Odyssean Instituteとともに開いたAIガバナンスに関する市民議会です。抽選で選ばれた市民100人が2026年9〜11月に英国のAIをどう統治するかを熟議し、最終報告書をすべての下院議員に届けます。"
   },
   "source": "https://www.houseofthepeople.uk/press-release-worlds-first-grassroots-citizens-assembly-on-ai-launches",
-  "note": "of 일부 — 시민사회 단체들이 열고 운영, 재원 비공개 / by 일부 — 추첨 시민이 숙의하고 권고, 정책 결정에 묶이지 않음 / for 서 — 일반 시민의 판단을 공론에 올리고 모든 하원의원에게 보고",
+  "note": "of 일부 — 시민사회 단체들이 열고 운영, 재원 비공개 / by 일부 — 추첨 시민이 숙의하고 권고, 정책 결정에 묶이지 않음 / for 서 — 일반 시민의 판단을 공론에 올리고 모든 하원의원에게 보고 / 갈래 이동(2026-12-06): 디지털 민주주의 → 민주적 AI — 시민이 AI를 통제하는 자리",
   "scope": "ai"
  },
  {
@@ -3743,7 +3752,10 @@
    "ja": "AIエンジニアの安野貴博が2025-05-08に設立した日本の国政政党で、2025年7月に参議院1議席、2026年2月に衆議院11議席を獲得しました。政治資金や国会審議を可視化するツールを自ら開発してオープンソースで公開しており、マニフェストにない領域では党議拘束をかけず自由投票とする仕組みです。"
   },
   "source": "https://team-mir.ai/",
-  "scope": "ai"
+  "scope": "ai",
+  "mark": [
+   "ai4d"
+  ]
  },
  {
   "ko": "Engaged California (캘리포니아 숙의민주주의 플랫폼)",
@@ -3771,13 +3783,16 @@
    "ja": "カリフォルニア州政府が運営する州レベルのオンライン熟議民主主義プラットフォームで、2025年のロサンゼルス山火事復興の試行を経て、2026-05-07に全住民へ拡大し、最初の議題としてAI政策を扱いました。2026年9月に署名されたAB 2103で法定プログラムとなりましたが、議員や機関に回答の義務は課していません。"
   },
   "source": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2103",
-  "scope": "ai"
+  "scope": "ai",
+  "mark": [
+   "ai4d"
+  ]
  },
  {
   "ko": "정부가 연 AI 시민패널 — 벨기에 · 프랑스 · 독일 NRW (2024)",
   "en": "Government-convened citizens' panels on AI — Belgium · France · Germany NRW (2024)",
   "country": "벨기에·프랑스·독일",
-  "branch": "디지털 민주주의",
+  "branch": "민주적 AI",
   "domain": "정책·입법",
   "verdict": "인접 범주",
   "stage": "종료",
@@ -3785,7 +3800,7 @@
   "by": "일부",
   "for": "·",
   "overlap": [
-   "민주적 AI"
+   "디지털 민주주의"
   ],
   "reviewed": true,
   "combo": [],
@@ -3798,7 +3813,7 @@
    "en": "Three cases in which governments and public bodies brought citizens chosen by lottery into AI policymaking: the Belgian EU Presidency citizens' panel (2024), an opinion from France's Economic, Social and Environmental Council with ten randomly selected citizens and 32 recommendations (2025-01-14), and a citizens' assembly of 80 people on AI in public services convened by the North Rhine-Westphalia state parliament in Germany (2026). Their powers extend only to recommendations.",
    "ja": "政府や公共機関が抽選で選んだ市民をAI政策の決定過程に招き入れた3つの事例です。ベルギーのEU議長国市民パネル(2024)、抽選市民10人が参加し32の勧告を出したフランス経済社会環境評議会の意見書(2025-01-14)、抽選の80人がAI公共サービスを扱ったドイツ・ノルトライン=ヴェストファーレン州議会の市民議会(2026)で、権限は勧告までです。"
   },
-  "note": "of 해당 없음 / by 일부 — 추첨 시민이 결정 과정에 들어왔으되 권한은 권고까지 / for 해당 없음",
+  "note": "of 해당 없음 / by 일부 — 추첨 시민이 결정 과정에 들어왔으되 권한은 권고까지 / for 해당 없음 / 갈래 이동(2026-12-06): 디지털 민주주의 → 민주적 AI — 시민이 AI를 통제하는 자리",
   "scope": "ai"
  },
  {
@@ -3881,7 +3896,10 @@
   },
   "source": "https://indicator.media/p/meta-s-election-community-notes-caught-politicians-but-weren-t-always-fact-checks",
   "note": "of 빔 — 노트 시스템과 데이터는 Meta 소유 / by 일부 — 이용자가 노트를 쓰되 규칙과 알고리즘은 Meta가 정함 / for 일부 — 정정 기능이 고르지 않음",
-  "scope": "ai"
+  "scope": "ai",
+  "mark": [
+   "ai4d"
+  ]
  },
  {
   "ko": "고루 듣기 (who-was-heard) — 「유튜브 부족주의」에서 나온 공론 진단 도구 (한국, 2026)",
@@ -3911,7 +3929,10 @@
   },
   "source": "https://github.com/fairlistening/who-was-heard",
   "note": "of 일부 — Apache-2.0으로 공개, 저작권은 개인 / by 빔 — 보관용 스냅숏으로 외부 기여·결정 경로 없음 / for 서 — 누구의 목소리가 들렸는가를 묻는 공론 진단, 발언자 보호 기본값",
-  "scope": "ai"
+  "scope": "ai",
+  "mark": [
+   "ai4d"
+  ]
  },
  {
   "ko": "X 커뮤니티 노트의 중간선거 허위 주장 미표시 — 뉴스가드 분석 (미국, 2026)",
@@ -3939,7 +3960,10 @@
   },
   "source": "https://www.newsguardrealitycheck.com/p/xs-community-notes-flunk-the-midterms",
   "note": "of 빔 — 시스템과 데이터는 X 소유 / by 일부 — 자원 기여자가 노트를 쓰되 표시 알고리즘과 규칙은 X가 정함 / for 일부 — 선거기 허위 주장 대부분에 작동하지 않음",
-  "scope": "ai"
+  "scope": "ai",
+  "mark": [
+   "ai4d"
+  ]
  },
  {
   "ko": "한 회사 밖의 공론장 — 분산형 소셜 웹과 공공의 시민 인프라 (국제)",
@@ -4048,20 +4072,25 @@
    "ja": "スイスの公共放送SRG SSRが受信料を財源に運営した全国規模の公論プラットフォームです。4つの公用語と英語の自動翻訳で言語圏を越えた討論を開き、すべてのコメントを事前に審査しました。2025年末までの試行として設計されており、2026年の存続は確認されていません。"
   },
   "note": "of 일부 — 수신료로 운영하는 공영방송 소유 / by 일부 — 시민이 언어권을 넘어 토론, 감독은 편집국장회의 / for 서",
-  "scope": "ai"
+  "scope": "ai",
+  "mark": [
+   "ai4d"
+  ]
  },
  {
   "ko": "Oakland Privacy (미국)",
   "en": "Oakland Privacy (US)",
   "country": "미국",
-  "branch": "디지털 민주주의",
+  "branch": "민주적 AI",
   "domain": "사법·치안",
   "verdict": "인접 범주",
   "stage": "운영",
   "of": "빔",
   "by": "일부",
   "for": "서",
-  "overlap": [],
+  "overlap": [
+   "디지털 민주주의"
+  ],
   "reviewed": true,
   "combo": [],
   "id": 150,
@@ -4074,14 +4103,14 @@
    "en": "Reported to be a citizen watchdog group in the San Francisco Bay Area. It drafts model ordinances, files public records lawsuits and has driven local legislation for community control over police surveillance technology (CCOPS).",
    "ja": "米サンフランシスコ・ベイエリアの市民監視団体として知られています。モデル条例を起草し、公文書法に基づく訴訟を起こし、警察の監視技術を地域社会が統制する条例(CCOPS)の立法を推進してきました。"
   },
-  "note": "of 빔 — 기술을 소유·운영하는 주체가 아님 / by 일부 — 감시기술 도입 결정에 시민이 개입하는 통로 / for 서 — 지역 주민의 프라이버시·시민권",
+  "note": "of 빔 — 기술을 소유·운영하는 주체가 아님 / by 일부 — 감시기술 도입 결정에 시민이 개입하는 통로 / for 서 — 지역 주민의 프라이버시·시민권 / 갈래 이동(2026-12-06): 디지털 민주주의 → 민주적 AI — 시민이 AI를 통제하는 자리",
   "scope": "ai"
  },
  {
   "ko": "경찰 감시기술 지역사회 통제 운동 (CCOPS, 미국, 2014)",
   "en": "Community Control Over Police Surveillance (CCOPS, US, 2014)",
   "country": "미국",
-  "branch": "디지털 민주주의",
+  "branch": "민주적 AI",
   "domain": "사법·치안",
   "verdict": "인접 범주",
   "stage": "운영",
@@ -4089,7 +4118,7 @@
   "by": "서",
   "for": "서",
   "overlap": [
-   "민주적 AI"
+   "디지털 민주주의"
   ],
   "reviewed": true,
   "combo": [
@@ -4106,7 +4135,7 @@
    "ja": "地域社会が選挙で選ばれた議員を通じて警察の監視技術の導入を承認または拒否できるようにする、米国の地域条例運動です。2016-09-21にACLUと連携団体が全国キャンペーンを開始し、使用方針・年次影響報告・公聴会を求める条例が各地で採択されています。"
   },
   "source": "https://aclu.org/community-control-over-police-surveillance",
-  "note": "of 빔 — 감시기술은 경찰·벤더 소유 / by 서 — 도입 여부를 지역사회가 선출직 입법자를 통해 정함 / for 서 — 지역사회의 시민권 보호",
+  "note": "of 빔 — 감시기술은 경찰·벤더 소유 / by 서 — 도입 여부를 지역사회가 선출직 입법자를 통해 정함 / for 서 — 지역사회의 시민권 보호 / 갈래 이동(2026-12-06): 디지털 민주주의 → 민주적 AI — 시민이 AI를 통제하는 자리",
   "scope": "ai"
  },
  {
@@ -4139,14 +4168,16 @@
   "ko": "AI 디지털교과서 도입 유보 국민동의청원 (한국, 2024)",
   "en": "National petition to postpone AI digital textbooks (Korea, 2024)",
   "country": "한국",
-  "branch": "디지털 민주주의",
+  "branch": "민주적 AI",
   "domain": "교육",
   "verdict": "인접 범주",
   "stage": "종료",
   "of": "빔",
   "by": "일부",
   "for": "서",
-  "overlap": [],
+  "overlap": [
+   "디지털 민주주의"
+  ],
   "reviewed": true,
   "combo": [],
   "id": 153,
@@ -4159,7 +4190,7 @@
    "en": "A National Assembly public consent petition, 'Postpone the introduction of AI digital textbooks', reportedly passed 50,000 signatures on 2024-06-26 and was referred to the Education Committee. Parents were concerned about students' digital overdependence, and teachers' unions continued to demand withdrawal even after the textbooks were reclassified as educational materials.",
    "ja": "国会の国民同意請願「AIデジタル教科書導入の保留」が2024-06-26に5万人を超え、教育委員会に付託されたとされる事例です。保護者は生徒のデジタル過依存を懸念し、教育資料への転換後も教員団体が撤回を求めました。"
   },
-  "note": "of 빔 — 소유를 다루지 않음 / by 일부 — 학부모·교사가 청원과 단체 요구로 도입 결정에 개입 / for 서 — 학생의 디지털 과의존 우려",
+  "note": "of 빔 — 소유를 다루지 않음 / by 일부 — 학부모·교사가 청원과 단체 요구로 도입 결정에 개입 / for 서 — 학생의 디지털 과의존 우려 / 갈래 이동(2026-12-06): 디지털 민주주의 → 민주적 AI — 시민이 AI를 통제하는 자리",
   "scope": "ai"
  },
  {

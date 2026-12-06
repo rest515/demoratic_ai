@@ -2,6 +2,7 @@
 const LANG=['en','ja'].includes(document.documentElement.lang)?document.documentElement.lang:'ko';
 const T={
  ko:{
+  mark:{ai4d:'민주주의를 위한 AI'},
   branch:{'민주적 AI':'민주적 AI','디지털 민주주의':'디지털 민주주의','디지털 공공재':'디지털 공공재','생태·평화':'생태·평화'},
   verdict:{'민주적 AI':'민주적 AI','공익 기술':'공익 기술','인접 범주':'인접 범주','경계선':'경계선','반례':'반례','기반 사례':'기반 사례'},
   stage:{'제안':'제안','시범':'시범','운영':'운영','종료':'종료','사고':'사고'},
@@ -14,6 +15,7 @@ const T={
   countries:null
  },
  en:{
+  mark:{ai4d:'AI for democracy'},
   branch:{'민주적 AI':'Democratic AI','디지털 민주주의':'Digital democracy','디지털 공공재':'Digital commons','생태·평화':'Ecology & peace'},
   verdict:{'민주적 AI':'Democratic AI','공익 기술':'Public-interest tech','인접 범주':'Adjacent','경계선':'Borderline','반례':'Counterexample','기반 사례':'Groundwork'},
   stage:{'제안':'Proposed','시범':'Pilot','운영':'Operating','종료':'Ended','사고':'Incident'},
@@ -27,6 +29,7 @@ const T={
   countries:{'EU':'EU','NATO':'NATO','UN':'UN','국제':'International','그리스':'Greece','네덜란드':'Netherlands','뉴질랜드':'New Zealand','대만':'Taiwan','독일':'Germany','멕시코':'Mexico','미국':'United States','미상':'Unknown','바베이도스':'Barbados','벨기에':'Belgium','세르비아':'Serbia','스웨덴':'Sweden','스위스':'Switzerland','스페인':'Spain','싱가포르':'Singapore','아랍에미리트':'UAE','아르헨티나':'Argentina','남아프리카공화국':'South Africa','아일랜드':'Ireland','아프리카':'Africa','에스토니아':'Estonia','영국':'United Kingdom','오스트리아':'Austria','유럽':'Europe','유럽평의회':'Council of Europe','이탈리아':'Italy','인도':'India','일본':'Japan','중국':'China','캐나다':'Canada','태국':'Thailand','폴란드':'Poland','프랑스':'France','핀란드':'Finland','필리핀':'Philippines','한국':'South Korea','호주':'Australia'}
  },
  ja:{
+  mark:{ai4d:'民主主義のためのAI'},
   branch:{'민주적 AI':'民主的AI','디지털 민주주의':'デジタル民主主義','디지털 공공재':'デジタル公共財','생태·평화':'生態・平和'},
   verdict:{'민주적 AI':'民主的AI','공익 기술':'公益テクノロジー','인접 범주':'隣接カテゴリー','경계선':'境界線','반례':'反例','기반 사례':'基盤事例'},
   stage:{'제안':'提案','시범':'試行','운영':'運用中','종료':'終了','사고':'事故'},
@@ -54,7 +57,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 
 const root=document.getElementById('directory');
 if(!root)return;
-const st={q:'',crit:new Set(),strict:false,verdict:new Set(),branch:new Set(),domain:new Set(),stage:new Set(),combo:new Set(),layer:new Set(),country:'',shown:40};
+const st={q:'',crit:new Set(),strict:false,verdict:new Set(),branch:new Set(),domain:new Set(),stage:new Set(),combo:new Set(),layer:new Set(),mark:new Set(),country:'',shown:40};
 let DATA=[];
 
 function chipGroup(key,values,labelFn,counts){
@@ -75,7 +78,7 @@ function buildPanel(){
    <div class="fgroup"><span class="lbl">${T.ui.layerLbl}</span><p class="hint">${T.ui.layerHint}</p><div class="chips">${chipGroup('layer',LAYERS,v=>T.layer[v],countBy(r=>r.layer||[]))}</div></div>
    <div class="fgroup"><span class="lbl">${T.ui.verdict}</span><div class="chips">${chipGroup('verdict',ORDER.verdict,v=>T.verdict[v],countBy(r=>r.verdict))}</div></div>
    <div class="fgroup"><span class="lbl">${T.ui.combo}</span><div class="chips">${chipGroup('combo',combos,v=>T.combo[v],countBy(r=>r.combo))}</div></div>
-   <div class="fgroup"><span class="lbl">${T.ui.branch}</span><div class="chips">${chipGroup('branch',ORDER.branch,v=>T.branch[v],countBy(r=>r.branch))}</div></div>
+   <div class="fgroup"><span class="lbl">${T.ui.branch}</span><div class="chips">${chipGroup('branch',ORDER.branch,v=>T.branch[v],countBy(r=>r.branch))}${chipGroup('mark',['ai4d'],v=>T.mark[v],countBy(r=>r.mark||[]))}</div></div>
    <div class="fgroup"><span class="lbl">${T.ui.domain}</span><div class="chips">${chipGroup('domain',domains,dName,countBy(r=>r.domain))}</div></div>
    <div class="fgroup"><span class="lbl">${T.ui.stage}</span><div class="chips">${chipGroup('stage',ORDER.stage,v=>T.stage[v],countBy(r=>r.stage))}</div></div>
    <div class="fgroup"><span class="lbl">${T.ui.country}</span><select id="country"><option value="">${T.ui.all}</option>${ctry.map(([c,n])=>`<option value="${esc(c)}">${esc(cName(c))} (${n})</option>`).join('')}</select></div>
@@ -83,7 +86,7 @@ function buildPanel(){
   p.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const k=b.dataset.k,v=b.dataset.v;st[k].has(v)?st[k].delete(v):st[k].add(v);b.setAttribute('aria-pressed',st[k].has(v));st.shown=40;render()});
   p.querySelector('#strict').addEventListener('change',e=>{st.strict=e.target.checked;st.shown=40;render()});
   p.querySelector('#country').addEventListener('change',e=>{st.country=e.target.value;st.shown=40;render()});
-  p.querySelector('#reset').addEventListener('click',()=>{['crit','verdict','branch','domain','stage','combo','layer'].forEach(k=>st[k].clear());st.country='';st.q='';st.strict=false;
+  p.querySelector('#reset').addEventListener('click',()=>{['crit','verdict','branch','domain','stage','combo','layer','mark'].forEach(k=>st[k].clear());st.country='';st.q='';st.strict=false;
     root.querySelector('.search').value='';p.querySelector('#country').value='';p.querySelector('#strict').checked=false;
     p.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed','false'));st.shown=40;render()});
 }
@@ -96,6 +99,7 @@ function match(r){
   if(st.stage.size&&!st.stage.has(r.stage))return false;
   if(st.combo.size&&!r.combo.some(c=>st.combo.has(c)))return false;
   if(st.layer.size&&!(r.layer||[]).some(l=>st.layer.has(l)))return false;
+  if(st.mark.size&&!(r.mark||[]).some(m=>st.mark.has(m)))return false;
   if(st.country&&!splitC(r.country).includes(st.country))return false;
   return true;
 }
@@ -104,7 +108,7 @@ const AXE={'서':'●','일부':'◐','빔':'○','·':'–'};
 function item(r){
   const name=LANG==='ko'?r.ko:r.en;
   const vcls=r.verdict==='민주적 AI'?' v-dai':(r.verdict==='반례'?' v-counter':(r.verdict==='기반 사례'?' v-base':''));
-  const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c])).concat((r.layer||[]).map(l=>T.layer[l]));
+  const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c])).concat((r.mark||[]).map(m=>T.mark[m])).concat((r.layer||[]).map(l=>T.layer[l]));
   const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}" title="${a}: ${T.axis[r[a]]}" aria-label="${a} ${T.axis[r[a]]}">${a}<i aria-hidden="true">${AXE[r[a]]}</i></span>`).join('');
   const axb=r.verdict==='기반 사례'?`<span class="axbase">${T.ui.baseAx}</span>`:ax;
   return `<article class="item" data-id="${r.id}" role="button" tabindex="0" aria-label="${esc(name)} — ${T.ui.open}"><h5><span class="vb${vcls}">${T.verdict[r.verdict]}</span>${esc(name)}${r.reviewed?'':`<span class="unrev">${T.ui.unrev}</span>`}</h5>
@@ -118,7 +122,7 @@ function openCase(id){
     dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('.mclose'))dlg.close()});
     dlg.addEventListener('close',()=>{if(lastFocus)lastFocus.focus()});}
   const name=LANG==='ko'?r.ko:r.en;
-  const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c])).concat((r.layer||[]).map(l=>T.layer[l])).filter(Boolean);
+  const meta=[splitC(r.country).map(cName).join(' · '),dName(r.domain),T.branch[r.branch],T.stage[r.stage]].concat(r.combo.map(c=>T.combo[c])).concat((r.mark||[]).map(m=>T.mark[m])).concat((r.layer||[]).map(l=>T.layer[l])).filter(Boolean);
   const ax=['of','by','for'].map(a=>`<span class="ax ${axCls[r[a]]}" title="${a}: ${T.axis[r[a]]}" aria-label="${a} ${T.axis[r[a]]}">${a}<i aria-hidden="true">${AXE[r[a]]}</i></span>`).join('');
   const axm=r.verdict==='기반 사례'?`<span class="axbase">${T.ui.baseAx}</span>`:ax;
   const d=txt(r,'desc'),n=LANG==='ko'?txt(r,'note'):'';
@@ -149,7 +153,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-case]');if
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-filter]');if(!b)return;
   const [k,v]=b.dataset.filter.split(':');
-  ['crit','verdict','branch','domain','stage','combo','layer'].forEach(x=>st[x].clear());
+  ['crit','verdict','branch','domain','stage','combo','layer','mark'].forEach(x=>st[x].clear());
   st[k].add(v);st.shown=40;
   root.querySelectorAll('.fpanel .chip').forEach(c=>c.setAttribute('aria-pressed',st[c.dataset.k].has(c.dataset.v)));
   render();root.querySelector('.fpanel').scrollTop=0;window.scrollTo({top:document.getElementById('cases').offsetTop-64,behavior:'smooth'});
