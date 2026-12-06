@@ -143,6 +143,8 @@ function render(){
   const more=root.querySelector('.more');
   more.style.display=res.length>st.shown?'inline-block':'none';
 }
+// case names outside the directory (e.g. the eight-layer table): data-case="id" opens the modal
+document.addEventListener('click',e=>{const b=e.target.closest('[data-case]');if(b)openCase(b.dataset.case)});
 // external triggers: buttons with data-filter="combo:platform_coop" or "verdict:민주적 AI"
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-filter]');if(!b)return;

@@ -66,6 +66,9 @@ table.frame td span.c{display:block;margin-top:6px}
 .types tbody tr:nth-child(odd){background:#fff}
 section.block:not(.alt) .types tbody tr:nth-child(odd){background:var(--lvx)}
 .types td:first-child{font-weight:700;color:var(--ink)}
+.types .lx{display:block;font-size:13px;line-height:1.6;color:var(--mute);margin-bottom:6px}
+.types .lx button.ex{font-size:13px}
+.types .lxm{font-style:normal;font-size:11px;color:var(--mute);border:1px solid var(--line,#ccc);border-radius:3px;padding:0 4px;white-space:nowrap}
 button.ex{background:none;border:0;padding:0;color:var(--uv);cursor:pointer;font:inherit;text-decoration:underline;text-underline-offset:3px}
 .scroll-x{overflow-x:auto}
 
