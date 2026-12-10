@@ -987,11 +987,11 @@
    "service"
   ],
   "desc": {
-   "ko": "농기계의 부품, 임베디드 소프트웨어, 진단도구를 소유자와 독립수리업자에게 열게 한 미국의 두 경로입니다. 콜로라도 수리권법(HB23-1011)이 있고, FTC와 주정부가 Deere를 제소해 2026-07-08 화해명령으로 10년간 딜러와 같은 수준의 수리 자원 제공 의무를 이끌어 냈습니다.",
-   "en": "Two US routes to opening farm machinery parts, embedded software and diagnostic tools to owners and independent repairers: Colorado's right-to-repair law (HB23-1011), and the FTC and states' lawsuit against Deere, which led to a 2026-07-08 settlement order obliging Deere for ten years to provide repair resources equivalent to those it gives dealers.",
-   "ja": "農機の部品、組み込みソフトウェア、診断ツールを所有者と独立系修理業者に開放させた米国の2つの経路です。コロラド州の修理権法(HB23-1011)があり、FTCと州政府によるDeere提訴は2026-07-08の和解命令によって、10年間ディーラーと同水準の修理資源を提供する義務を引き出しました。"
+   "ko": "농기계의 부품, 임베디드 소프트웨어, 진단도구를 소유자와 독립수리업자에게 열게 한 미국의 두 경로입니다. 콜로라도 수리권법(HB23-1011)이 있고, FTC와 주정부가 Deere를 제소해 2026-07-08 화해명령으로 10년간 딜러와 같은 수준의 수리 자원 제공 의무를 이끌어 냈습니다. 앞서 2026년 4월에는 농민 집단소송에서 Deere가 9,900만 달러를 내고 10년간 디지털 수리 도구를 제공하는 합의가 있었습니다.",
+   "en": "Two US routes to opening farm machinery parts, embedded software and diagnostic tools to owners and independent repairers: Colorado's right-to-repair law (HB23-1011), and the FTC and states' lawsuit against Deere, which led to a 2026-07-08 settlement order obliging Deere for ten years to provide repair resources equivalent to those it gives dealers. Earlier, in April 2026, Deere agreed in a farmers' class action to pay USD 99 million and provide digital repair tools for ten years.",
+   "ja": "農機の部品、組み込みソフトウェア、診断ツールを所有者と独立系修理業者に開放させた米国の2つの経路です。コロラド州の修理権法(HB23-1011)があり、FTCと州政府によるDeere提訴は2026-07-08の和解命令によって、10年間ディーラーと同水準の修理資源を提供する義務を引き出しました。それに先立つ2026年4月には、農家の集団訴訟でDeereが9,900万ドルを支払い、10年間デジタル修理ツールを提供する和解がありました。"
   },
-  "source": "https://www.wisdoj.gov/PressReleases/press-release-John-Deere.pdf",
+  "source": "https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-states-secure-settlement-deere-company-advancing-farmers-right-repair",
   "note": "기반 사례(2026-12-01) — AI의 층을 직접 다루지 않아 세 축 판정에서 뺐습니다. 이전 판정: 인접 범주 · of 일부 · by 빔 · for 서 / of 일부 — 소유자가 자기 기계의 소프트웨어·진단에 접근할 권리 / by 빔 — 농민의 결정 참여 구조는 없음 / for 서 — 농민·독립수리업자",
   "scope": "base"
  },
@@ -1040,12 +1040,13 @@
    "service"
   ],
   "desc": {
-   "ko": "소농을 위한 무료 AI 도구 두 가지입니다. 펜실베이니아주립대가 2018년 내놓은 Nuru는 오프라인에서 카사바 병해를 진단하는 앱이고, Digital Green의 Farmer.Chat은 소농 대상 생성형 AI 상담 서비스로 알려져 있습니다.",
-   "en": "Two free AI tools for smallholder farmers. Nuru, released by Penn State University in 2018, is an app that diagnoses cassava diseases offline, and Digital Green's Farmer.Chat is reported to be a generative AI advisory service for smallholders.",
-   "ja": "小規模農家のための無料AIツール2つです。ペンシルベニア州立大学が2018年に公開したNuruはオフラインでキャッサバの病害を診断するアプリで、Digital GreenのFarmer.Chatは小規模農家向けの生成AI相談サービスとして知られています。"
+   "ko": "소농을 위한 무료 AI 도구 두 가지입니다. 펜실베이니아주립대가 2018년 내놓은 Nuru는 오프라인에서 카사바 병해를 진단하는 앱입니다. Digital Green의 Farmer.Chat은 케냐·인도·에티오피아·나이지리아에서 농민 1만 5천여 명이 쓰고 30만 건이 넘는 질문에 답한 생성형 AI 상담 서비스로, Apache 2.0으로 공개된 디지털 공공재입니다(2024 논문 기준).",
+   "en": "Two free AI tools for smallholder farmers. Nuru, released by Penn State University in 2018, is an app that diagnoses cassava diseases offline. Digital Green's Farmer.Chat is a generative AI advisory service used by over 15,000 farmers in Kenya, India, Ethiopia and Nigeria, which has answered more than 300,000 queries; it is released under Apache 2.0 as a digital public good (per a 2024 paper).",
+   "ja": "小規模農家のための無料AIツール2つです。ペンシルベニア州立大学が2018年に公開したNuruはオフラインでキャッサバの病害を診断するアプリです。Digital GreenのFarmer.Chatはケニア・インド・エチオピア・ナイジェリアで1万5千人余りの農家が使い、30万件を超える質問に答えた生成AI相談サービスで、Apache 2.0で公開されたデジタル公共財です(2024年の論文による)。"
   },
-  "note": "of 빔 — 대학·NGO가 만들고 운영 / by 빔 — 농민의 결정 참여는 원본에 없음 / for 서 — 소농 무료 지원, 질문 데이터셋 공개",
-  "scope": "ai"
+  "note": "of 빔 — 대학·NGO가 만들고 운영(코드는 Apache 2.0 공개) / by 빔 — 농민의 결정 참여는 원본에 없음 / for 서 — 소농 무료 지원, 4개국 1만 5천여 농민 도달(Farmer.Chat 2024 논문)",
+  "scope": "ai",
+  "source": "https://arxiv.org/html/2409.08916v2"
  },
  {
   "ko": "PescaData — 소규모 어업 협동조합의 데이터 플랫폼 (멕시코, 2022)",
@@ -1126,12 +1127,13 @@
    "service"
   ],
   "desc": {
-   "ko": "2012년 인가된 미국 텍사스의 농민 소유·농민 운영 데이터 협동조합으로 알려져 있습니다. 회원이 데이터 소유권을 갖고 AgXchange에서 데이터 접근 주체를 직접 지정합니다.",
-   "en": "Reported to be a farmer-owned, farmer-run data cooperative in Texas, chartered in 2012. Members hold ownership of their data and designate directly, through AgXchange, who may access it.",
-   "ja": "2012年に認可された米国テキサス州の、農家が所有し運営するデータ協同組合として知られています。組合員がデータの所有権を持ち、AgXchangeでデータにアクセスできる主体を直接指定します。"
+   "ko": "2012년 인가된 미국 텍사스의 농민 소유·농민 운영 데이터 협동조합으로 알려져 있습니다. 회원이 데이터 소유권을 갖고 AgXchange에서 데이터 접근 주체를 직접 지정합니다. 2018년 보도 기준 연회비는 500달러였고, 익명화한 회원 데이터를 모아 회원끼리 비교 분석합니다.",
+   "en": "Reported to be a farmer-owned, farmer-run data cooperative in Texas, chartered in 2012. Members hold ownership of their data and designate directly, through AgXchange, who may access it. As of a 2018 report, membership cost USD 500 a year, and anonymised member data is pooled so members can benchmark against each other.",
+   "ja": "2012年に認可された米国テキサス州の、農家が所有し運営するデータ協同組合として知られています。組合員がデータの所有権を持ち、AgXchangeでデータにアクセスできる主体を直接指定します。2018年の報道時点で年会費は500ドルで、匿名化した組合員データを集めて組合員同士で比較分析します。"
   },
   "note": "of 서 — 회원 농민이 데이터 소유권을 가짐 / by 서 — 농민 운영, 회원이 접근 주체를 직접 지정 / for 서 — 회원 농민의 데이터 통제와 가치 환원",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.thenews.coop/farmer-owned-data-co-op-offers-new-insights-on-crop-yields/"
  },
  {
   "ko": "EU 농업데이터 공유 행동강령과 Ag Data Transparent (EU·미국, 2018)",
@@ -7178,5 +7180,32 @@
   "mark": [
    "ai4d"
   ]
+ },
+ {
+  "ko": "DjustConnect — 플랑드르 농업 데이터 공유 플랫폼 (벨기에)",
+  "en": "DjustConnect — Flemish agri-food data sharing platform (Belgium)",
+  "country": "벨기에",
+  "branch": "민주적 AI",
+  "domain": "농업·식량",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "일부",
+  "by": "일부",
+  "for": "서",
+  "overlap": [],
+  "reviewed": false,
+  "combo": [],
+  "id": 260,
+  "layer": [
+   "data"
+  ],
+  "desc": {
+   "ko": "벨기에 플랑드르의 농업·식품 데이터 공유 플랫폼입니다. 공공 연구기관 ILVO가 농민연맹 Boerenbond, 협동조합·농업 기업(AVEVE · CRV · DGZ · Milcobel)과 함께 열었고, 농민이 자기 데이터의 공유와 접근을 통제합니다.",
+   "en": "A data sharing platform for the agri-food chain in Flanders, Belgium. The public research institute ILVO launched it with the farmers' union Boerenbond and cooperatives and agribusinesses (AVEVE, CRV, DGZ, Milcobel), and farmers control the sharing of and access to their data.",
+   "ja": "ベルギー・フランダースの農業・食品データ共有プラットフォームです。公的研究機関ILVOが農民連盟Boerenbond、協同組合・農業企業(AVEVE・CRV・DGZ・Milcobel)とともに立ち上げ、農家が自分のデータの共有とアクセスを管理します。"
+  },
+  "note": "of 일부 — 공공 연구기관과 농민연맹·협동조합이 함께 운영, 농민 소유 구조는 확인 전 / by 일부 — 농민이 데이터별 공유와 접근을 정함, 운영 결정 참여는 확인 전 / for 서 — 농민의 데이터 통제 도구 / 출범 연도·규모 미확인(2026-12-10)",
+  "source": "https://datacollaboratives.org/cases/djustconnect.html",
+  "scope": "ai"
  }
 ]
