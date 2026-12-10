@@ -792,12 +792,13 @@
    "labor"
   ],
   "desc": {
-   "ko": "배달앱 AI 알고리즘에 의한 일감 강제배정과 노동통제 문제를 공론화해 온 국내 플랫폼 노동조합들입니다. 라이더유니온은 2021년 AI 배차 알고리즘을 현장 측정으로 검증했고, 배달플랫폼노동조합은 2026년 6월 우아한청년들과 단체협약을 맺어 스케줄 제도를 폐지했습니다.",
-   "en": "Korean platform workers' unions that have brought to public attention the forced allocation of work and labour control by delivery apps' AI algorithms. Rider Union tested an AI dispatch algorithm through field measurements in 2021, and the Delivery Platform Workers' Union signed a collective agreement with Woowa Youths in June 2026 that abolished the schedule system.",
-   "ja": "配達アプリのAIアルゴリズムによる仕事の強制割り当てと労働統制の問題を社会に提起してきた韓国のプラットフォーム労働組合です。ライダーユニオンは2021年にAI配車アルゴリズムを現場計測で検証し、配達プラットフォーム労働組合は2026年6月にウアハン・チョンニョンドゥルと労働協約を結んでスケジュール制度を廃止しました。"
+   "ko": "배달앱 AI 알고리즘에 의한 일감 강제배정과 노동통제 문제를 공론화해 온 국내 플랫폼 노동조합들입니다. 라이더유니온은 2021년 AI 배차 알고리즘을 현장 측정으로 검증했습니다. 배달플랫폼노동조합은 2025년 8월 우아한청년들(배달의민족 물류 자회사)과 단체교섭을 시작했고, 2026년 4월 교섭에서 시범 배차 앱 「로드러너」의 사전 스케줄 신청 기능을 폐지하기로 합의했습니다. 신규 라이더 앱은 실시간 운행 기반으로만 배차합니다.",
+   "en": "Korean platform workers' unions that have publicised forced task allocation and labour control by delivery-app AI algorithms. Riders Union tested an AI dispatch algorithm through field measurement in 2021. The Delivery Platform Workers Union began collective bargaining with Woowa Youths (Baemin's logistics subsidiary) in August 2025, and in April 2026 the two sides agreed to scrap the advance-schedule function of the pilot dispatch app 'Roadrunner'; the new rider app dispatches on real-time availability only.",
+   "ja": "配達アプリのAIアルゴリズムによる仕事の強制割り当てと労働統制を社会問題化してきた韓国のプラットフォーム労働組合です。ライダーユニオンは2021年にAI配車アルゴリズムを現場測定で検証しました。配達プラットフォーム労働組合は2025年8月にウアハン青年たち(配達の民族の物流子会社)と団体交渉を始め、2026年4月の交渉で試験配車アプリ「ロードランナー」の事前スケジュール申請機能の廃止に合意しました。新しいライダーアプリはリアルタイム運行に基づいてのみ配車します。"
   },
-  "note": "of 빔 — 배달앱 알고리즘은 플랫폼 기업 소유 / by 일부 — 배차 조건을 단체협약으로 정함, 알고리즘 검증 실험 / for 일부 — 노동자 보호",
-  "scope": "ai"
+  "note": "of 빔 — 배달앱 알고리즘은 플랫폼 기업 소유 / by 일부 — 교섭으로 배차 앱 기능(사전 스케줄)을 바꿈, 알고리즘 검증 실험 / for 일부 — 라이더 자율성 보호 / 2026-06 단체협약 잠정합의 보도는 1차 자료 미확인(2026-12-10)",
+  "scope": "ai",
+  "source": "https://www.ceoscoredaily.com/page/view/2026040810300230582"
  },
  {
   "ko": "RooLLM — Hypha Worker Co-operative (캐나다)",
@@ -822,12 +823,13 @@
    "dev"
   ],
   "desc": {
-   "ko": "토론토의 Hypha 노동자협동조합이 개발한 오픈소스(AGPL) LLM 기반 조직 비서로 알려져 있습니다. 회의·문서·의사결정 기록 같은 협동조합 워크플로에 통합되며, 조합원이 집합적으로 거버넌스합니다.",
-   "en": "Reported to be an open-source (AGPL) LLM-based organisational assistant developed by Hypha Worker Co-operative in Toronto. It is integrated into co-op workflows such as meetings, documents and decision records, and is collectively governed by the members.",
-   "ja": "トロントのHypha労働者協同組合が開発したオープンソース(AGPL)のLLMベースの組織アシスタントとして知られています。会議・文書・意思決定記録といった協同組合のワークフローに統合され、組合員が集合的にガバナンスしています。"
+   "ko": "토론토의 Hypha 노동자협동조합이 개발한 오픈소스(AGPL) LLM 기반 조직 비서로 알려져 있습니다. 회의·문서·의사결정 기록 같은 협동조합 워크플로에 통합되며, 조합원이 집합적으로 거버넌스합니다. Hypha는 이 도구를 1년 넘게 내부에서 쓰며 키웠고, 내부 IT 부서가 없는 조직에 맞춰 배포하는 「Rook」으로도 내놓았습니다.",
+   "en": "Reported to be an open-source (AGPL) LLM-based organisational assistant developed by Hypha Worker Co-operative in Toronto. It is integrated into co-op workflows such as meetings, documents and decision records, and is collectively governed by the members. Hypha used and developed the tool internally for over a year and now also offers it as 'Rook', customised and deployed for organisations without in-house IT.",
+   "ja": "トロントのHypha労働者協同組合が開発したオープンソース(AGPL)のLLMベースの組織アシスタントとして知られています。会議・文書・意思決定記録といった協同組合のワークフローに統合され、組合員が集合的にガバナンスしています。Hyphaはこのツールを1年以上社内で使いながら育て、社内IT部門のない組織向けに導入する「Rook」としても提供しています。"
   },
   "note": "of 서 — 노동자협동조합 소유, AGPL 오픈소스 / by 서 — 조합원 집합 거버넌스 / for 서 — 조합 워크플로에 복무, AGPL로 공개",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://hypha.coop/dripline/introducing-rook-sovereign-intelligence/"
  },
  {
   "ko": "ICDE AI Labor Council for Healthcare (미국·멕시코)",
@@ -836,7 +838,7 @@
   "branch": "민주적 AI",
   "domain": "노동·고용",
   "verdict": "인접 범주",
-  "stage": "시범",
+  "stage": "제안",
   "of": "빔",
   "by": "일부",
   "for": "일부",
@@ -848,12 +850,13 @@
    "labor"
   ],
   "desc": {
-   "ko": "Platform Cooperativism Consortium/ICDE의 연구·시범 프로젝트로 알려져 있습니다. 노동자가 AI가 노동에 미치는 영향을 평가하고, 노동자 주도의 AI 설계·도입·거버넌스를 구상하도록 돕는 「AI 노동평의회」 프레임워크입니다.",
-   "en": "Reported to be a research and pilot project of the Platform Cooperativism Consortium/ICDE. It is an 'AI Labor Council' framework that helps workers assess the impact of AI on their work and envision worker-led AI design, adoption and governance.",
-   "ja": "Platform Cooperativism Consortium/ICDEの研究・試行プロジェクトとして知られています。労働者がAIの労働への影響を評価し、労働者主導のAIの設計・導入・ガバナンスを構想できるよう支える「AI労働評議会」のフレームワークです。"
+   "ko": "Platform Cooperativism Consortium의 연구 거점 ICDE(뉴스쿨)의 2025/2026 펠로 프로젝트입니다. 미국 의료 현장의 기술자·의료인·직원 10~15명을 모아, AI가 노동에 미치는 영향을 함께 따지고 노동자 주도의 AI 거버넌스를 시험하는 「AI 노동평의회」를 시범 운영하겠다는 구상입니다(2025년 3월 발표).",
+   "en": "A 2025/2026 fellowship project at ICDE (The New School), the research hub of the Platform Cooperativism Consortium. It proposes to pilot an 'AI Labor Council' that brings together 10–15 technologists, care providers and staff in US healthcare to examine AI's impact on their work and test worker-led AI governance (announced March 2025).",
+   "ja": "Platform Cooperativism Consortiumの研究拠点ICDE(ニュースクール)の2025/2026年フェロープロジェクトです。米国医療現場の技術者・医療者・職員10〜15人を集め、AIが労働に与える影響をともに検討し、労働者主導のAIガバナンスを試す「AI労働評議会」を試行する構想です(2025年3月発表)。"
   },
-  "note": "of 빔 — 소유 구조는 원본에 없음 / by 일부 — 노동자 주도 설계·도입·거버넌스를 지향하는 평의회 프레임워크 / for 일부 — 의료 노동자에게 미치는 영향 평가",
-  "scope": "ai"
+  "note": "of 빔 — 소유 구조는 원본에 없음 / by 일부 — 노동자 주도 설계·도입·거버넌스를 지향하는 평의회 프레임워크 / for 일부 — 의료 노동자에게 미치는 영향 평가 / 실제 평의회 구성·운영 결과는 확인 전(2026-12-10)",
+  "scope": "ai",
+  "source": "https://platform.coop/blog/16684/"
  },
  {
   "ko": "할리우드 WGA · SAG-AFTRA AI 단체협약 (미국, 2023)",
@@ -877,12 +880,13 @@
    "gov"
   ],
   "desc": {
-   "ko": "2023년 작가조합(WGA)과 배우조합(SAG-AFTRA)의 동시 파업 끝에 AI 사용에 관한 단체교섭 조항을 확보한 것으로 알려져 있습니다. 배우의 디지털 복제에 대한 사전 동의·보상·고지 의무를 담아, 노동자가 AI 도입을 집단적으로 규율한 선례로 꼽힙니다.",
-   "en": "Following the simultaneous 2023 strikes by the Writers Guild (WGA) and the actors' union SAG-AFTRA, the unions are reported to have won collective bargaining clauses on the use of AI. Including consent, compensation and notice requirements for actors' digital replicas, it is cited as a precedent of workers collectively regulating the adoption of AI.",
-   "ja": "2023年の脚本家組合(WGA)と俳優組合(SAG-AFTRA)の同時ストライキの末に、AI利用に関する団体交渉条項を獲得したとされています。俳優のデジタル複製に対する事前同意・報酬・告知の義務を盛り込み、労働者がAIの導入を集団的に規律した先例とされます。"
+   "ko": "2023년 작가조합(WGA)과 배우조합(SAG-AFTRA)의 동시 파업 끝에 AI 사용에 관한 단체교섭 조항을 확보한 것으로 알려져 있습니다. 배우의 디지털 복제에 대한 사전 동의·보상·고지 의무를 담아, 노동자가 AI 도입을 집단적으로 규율한 선례로 꼽힙니다. SAG-AFTRA는 118일 파업 끝에 2023년 12월 5일 조합원 투표 78.33%(투표율 38.15%)로 협약을 비준했고, 협약은 2026년 6월 30일까지 유효합니다. 출연자의 공연을 AI 학습에 쓰는 일을 막는 조항은 협약에 없다는 지적도 있습니다.",
+   "en": "Following the simultaneous 2023 strikes by the Writers Guild (WGA) and the actors' union SAG-AFTRA, the unions are reported to have won collective bargaining clauses on the use of AI. Including consent, compensation and notice requirements for actors' digital replicas, it is cited as a precedent of workers collectively regulating the adoption of AI. SAG-AFTRA ratified the deal on 5 December 2023 after a 118-day strike, with 78.33% voting yes on 38.15% turnout; the contract runs to 30 June 2026. Commentators note that it contains no clause barring the use of performances to train AI.",
+   "ja": "2023年の脚本家組合(WGA)と俳優組合(SAG-AFTRA)の同時ストライキの末に、AI利用に関する団体交渉条項を獲得したとされています。俳優のデジタル複製に対する事前同意・報酬・告知の義務を盛り込み、労働者がAIの導入を集団的に規律した先例とされます。SAG-AFTRAは118日間のストライキの末、2023年12月5日に組合員投票78.33%(投票率38.15%)で協約を批准し、協約は2026年6月30日まで有効です。出演者の演技をAI学習に使うことを禁じる条項は協約にないという指摘もあります。"
   },
   "note": "of 빔 — AI 시스템은 제작사 소유 / by 일부 — 도입 조건을 단체교섭으로 규율 / for 일부 — 작가·배우의 동의·보상·고지 보호",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://sagaftra.org/sag-aftra-members-approve-2023-tvtheatrical-contracts-tentative-agreement"
  },
  {
   "ko": "EU 플랫폼노동지침 (Directive (EU) 2024/2831) (EU, 2024)",
@@ -908,7 +912,8 @@
    "ja": "プラットフォーム労働者にまで及ぶアルゴリズム管理の規律を定めたEU指令で、2024-11-11に官報に掲載され、加盟国の国内法化期限は2026-12-02です。自動化された監視・意思決定システムに関する労働者の情報権、アカウント停止決定の書面による理由、感情・心理状態のデータ処理の禁止を定めています。"
   },
   "note": "of 빔 — 시스템은 플랫폼 소유 / by 일부 — 노동자와 대표의 정보권, 시스템 영향 점검 / for 서 — 플랫폼 노동자 보호 규율",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://eur-lex.europa.eu/eli/dir/2024/2831/oj"
  },
  {
   "ko": "Driver's Seat Cooperative (미국)",
@@ -934,12 +939,13 @@
    "labor"
   ],
   "desc": {
-   "ko": "운전자들이 자신의 주행 데이터를 협동조합 형태로 보유·분석해 도시정부 등에 판매하고 그 가치를 운전자에게 환원한 노동자 데이터 협동조합입니다. 앱과 데이터 도구는 프린스턴대 Workers Algorithm Observatory(WAO)로 옮겨졌고, 조합 자체는 정리 국면에 있습니다.",
-   "en": "A worker data cooperative in which drivers held and analysed their own driving data as a co-op, sold it to city governments and others, and returned the value to drivers. Its app and data tools have moved to Princeton University's Workers Algorithm Observatory (WAO), and the cooperative itself is winding down.",
-   "ja": "運転手が自らの走行データを協同組合の形で保有・分析して都市政府などに販売し、その価値を運転手に還元した労働者データ協同組合です。アプリとデータツールはプリンストン大学のWorkers Algorithm Observatory(WAO)に移管され、組合自体は整理の段階にあります。"
+   "ko": "운전자들이 자신의 주행 데이터를 협동조합 형태로 보유·분석해 도시정부 등에 판매하고 그 가치를 운전자에게 환원한 노동자 데이터 협동조합입니다. 앱과 데이터 도구는 프린스턴대 Workers Algorithm Observatory(WAO)로 옮겨졌고, 조합 자체는 정리 국면에 있습니다. 포틀랜드에 본부를 둔 협동조합으로, 모질라 재단 Data Futures Lab의 지원을 받았습니다.",
+   "en": "A worker data cooperative in which drivers held and analysed their own driving data as a co-op, sold it to city governments and others, and returned the value to drivers. Its app and data tools have moved to Princeton University's Workers Algorithm Observatory (WAO), and the cooperative itself is winding down. Based in Portland, it was supported by the Mozilla Foundation's Data Futures Lab.",
+   "ja": "運転手が自らの走行データを協同組合の形で保有・分析して都市政府などに販売し、その価値を運転手に還元した労働者データ協同組合です。アプリとデータツールはプリンストン大学のWorkers Algorithm Observatory(WAO)に移管され、組合自体は整理の段階にあります。ポートランドに本拠を置く協同組合で、Mozilla財団のData Futures Labの支援を受けました。"
   },
   "note": "of 서 — 운전자가 데이터를 협동조합으로 보유 / by 일부 — 협동조합 형태, 거버넌스 세부는 원본에 없음 / for 일부 — 데이터 가치를 운전자에게 환원",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://arxiv.org/html/2409.00737v1"
  },
  {
   "ko": "농협 N-Hub와 스마트팜 데이터마트 — 한국 농업 데이터 거버넌스 (한국, 2023)",
@@ -2825,12 +2831,13 @@
    "gov"
   ],
   "desc": {
-   "ko": "임대료 산정 알고리즘의 담합과 불투명성을 경쟁 당국과 주 입법이 함께 다룬 사례입니다. 2024년 8월 미 법무부가 8개 주와 함께 RealPage를 제소했고, 뉴욕주는 임대료 알고리즘 조정 기능 금지법을 시행한 것으로 알려져 있습니다.",
-   "en": "A case in which competition authorities and state legislation together tackled collusion and opacity in rent-setting algorithms. The US Department of Justice sued RealPage together with eight states in August 2024, and New York State is reported to have put into force a law banning rent algorithms' coordinating functions.",
-   "ja": "家賃算定アルゴリズムによる談合と不透明性に、競争当局と州の立法がともに取り組んだ事例です。2024年8月に米司法省が8州とともにRealPageを提訴し、ニューヨーク州は家賃アルゴリズムの調整機能を禁止する法律を施行したとされています。"
+   "ko": "임대료 산정 알고리즘의 담합과 불투명성을 경쟁 당국과 주 입법이 함께 다룬 사례입니다. 2024년 8월 미 법무부가 8개 주와 함께 RealPage를 제소했고, 2025년 11월 합의에서 RealPage는 실시간 비공개 데이터로 임대료를 권고하지 않고 1년 넘은 비공개 데이터만 학습에 쓰기로 했습니다(손해배상 없음, 법원 승인 전, 10개 주는 소송 계속). 뉴욕주는 2025년 알고리즘 임대료 담합을 막는 법을 제정했고, RealPage는 이 법에 위헌 소송을 냈습니다.",
+   "en": "A case where competition authorities and state legislation together tackled collusion and opacity in rent-setting algorithms. In August 2024 the US Justice Department and eight states sued RealPage; under a November 2025 settlement RealPage agreed to stop using real-time non-public data for price recommendations and to train only on non-public data at least a year old (no damages, pending court approval; ten states continue the case). New York enacted a law against algorithmic rent-setting in 2025, which RealPage has challenged in court as unconstitutional.",
+   "ja": "家賃算定アルゴリズムの談合と不透明性を競争当局と州の立法がともに扱った事例です。2024年8月に米司法省が8州とともにRealPageを提訴し、2025年11月の和解でRealPageはリアルタイムの非公開データで家賃を推奨せず、1年以上前の非公開データのみを学習に使うことになりました(損害賠償なし、裁判所承認前、10州は訴訟継続)。ニューヨーク州は2025年にアルゴリズムによる家賃談合を防ぐ法律を制定し、RealPageはこの法律に違憲訴訟を起こしました。"
   },
-  "note": "of 빔 — 알고리즘은 민간 기업 소유 / by 일부 — 경쟁 당국과 입법이 사용 조건을 정함 / for 서 — 세입자를 담합 가격에서 보호",
-  "scope": "ai"
+  "note": "of 빔 — 알고리즘은 민간 기업 소유 / by 일부 — 경쟁 당국 합의와 주 입법이 사용 조건을 정함 / for 서 — 세입자를 담합 가격에서 보호 / 합의는 손해배상 없음, 법원 승인 여부 확인 전(2026-12-10)",
+  "scope": "ai",
+  "source": "https://www.npr.org/2025/11/25/g-s1-99331/realpage-rent-algorithm-limits-settlement"
  },
  {
   "ko": "Housing Data Coalition과 JustFix 「Who Owns What」 (미국)",
@@ -2851,12 +2858,13 @@
    "data"
   ],
   "desc": {
-   "ko": "뉴욕의 공공 주거 데이터를 세입자 단체와 연구자가 공동으로 관리·가공하는 연합체 Housing Data Coalition과, 세입자가 건물주의 포트폴리오를 추적하는 오픈소스 도구 JustFix 「Who Owns What」을 묶은 사례로 알려져 있습니다.",
-   "en": "Reported to combine the Housing Data Coalition, through which tenant groups and researchers jointly manage and process New York's public housing data, and JustFix's 'Who Owns What', an open-source tool that lets tenants track landlords' portfolios.",
-   "ja": "ニューヨークの公共住宅データを借家人団体と研究者が共同で管理・加工する連合体Housing Data Coalitionと、借家人が家主の保有物件を追跡できるオープンソースツールJustFix「Who Owns What」をまとめた事例として知られています。"
+   "ko": "뉴욕의 공공 주거 데이터를 세입자 단체와 연구자가 공동으로 관리·가공하는 연합체 Housing Data Coalition과, 세입자가 건물주의 포트폴리오를 추적하는 오픈소스 도구 JustFix 「Who Owns What」을 묶은 사례로 알려져 있습니다. Who Owns What은 2018년 12월 공개되어 뉴욕시 건물 20만여 동의 등록 자료에서 이름과 주소를 맞대어 건물주 포트폴리오를 지도로 보여 주며, 코드는 GPL-3.0으로 공개되어 있습니다.",
+   "en": "Reported to combine the Housing Data Coalition, through which tenant groups and researchers jointly manage and process New York's public housing data, and JustFix's 'Who Owns What', an open-source tool that lets tenants track landlords' portfolios. Launched in December 2018, Who Owns What matches names and addresses across registrations for over 200,000 NYC buildings to map landlord portfolios; its code is released under GPL-3.0.",
+   "ja": "ニューヨークの公共住宅データを借家人団体と研究者が共同で管理・加工する連合体Housing Data Coalitionと、借家人が家主の保有物件を追跡できるオープンソースツールJustFix「Who Owns What」をまとめた事例として知られています。Who Owns Whatは2018年12月に公開され、ニューヨーク市の建物20万棟余りの登録資料で名前と住所を照合して家主のポートフォリオを地図で示し、コードはGPL-3.0で公開されています。"
   },
   "note": "of 일부 — 공공 데이터를 세입자 단체·연구자가 공동 관리 / by 일부 — 세입자 단체가 가공·활용을 함께 정함 / for 서 — 세입자의 정보 비대칭을 줄임",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://whoownswhat.justfix.org/en/about"
  },
  {
   "ko": "바르셀로나 기술 주권 전략과 CityOS (2016~2019)",
@@ -5500,7 +5508,8 @@
    "ja": "2021年5月に発足したとされる、ニューヨークの運転手が共同で所有する配車協同組合です。運転手1人が1株・1票を持ち、利益を配当として還元する仕組みですが、2024年の報道で最低収入保証と財務の持続可能性をめぐる運営上の困難が明らかになり、所有構造だけでは成功が保証されないことを示しています。"
   },
   "note": "기반 사례(2026-12-01) — AI의 층을 직접 다루지 않아 세 축 판정에서 뺐습니다. 이전 판정: 인접 범주 · of 서 · by 서 · for 일부 / of 서 — 운전자 공동 소유(1인 1주) / by 서 — 1주 1표, 운전자 자문위원회 / for 일부 — 이익을 배당으로 환원하나 최저소득 보장에 운영난",
-  "scope": "base"
+  "scope": "base",
+  "source": "https://documentedny.com/2024/10/07/forman-nyc-driver-cooperative-taxi-ride-share/"
  },
  {
   "ko": "FACTTIC 아르헨티나 기술노동협동조합 연합 (아르헨티나, 2012)",
@@ -5523,12 +5532,13 @@
    "labor"
   ],
   "desc": {
-   "ko": "2012년 결성된 것으로 알려진 아르헨티나의 노동자 소유 기술협동조합 30여 곳의 연합입니다. 1인 1표 거버넌스로 소프트웨어와 자유소프트웨어를 개발하며, 오픈소스 배달 플랫폼 CoopCycle을 현지화하고 16개국 50여 협동조합의 국제 커뮤니티를 공동 설립했습니다.",
-   "en": "Reported to be a federation of some 30 worker-owned technology cooperatives in Argentina, formed in 2012. It develops software and free software under one-member-one-vote governance, localised the open-source delivery platform CoopCycle, and co-founded an international community of about 50 cooperatives in 16 countries.",
-   "ja": "2012年に結成されたとされる、アルゼンチンの労働者所有の技術協同組合約30団体の連合です。1人1票のガバナンスでソフトウェアとフリーソフトウェアを開発し、オープンソースの配達プラットフォームCoopCycleを現地化したほか、16か国約50の協同組合による国際コミュニティを共同で設立しました。"
+   "ko": "2011~2012년 결성된 것으로 알려진(자료마다 연도가 다름) 아르헨티나의 노동자 소유 기술협동조합 연합입니다. 2022년 아르헨티나 관보 기준 7개 주의 협동조합 30곳, 600여 명이 참여합니다. 1인 1표 거버넌스로 소프트웨어와 자유소프트웨어를 개발하며, 오픈소스 배달 플랫폼 CoopCycle을 현지화하고 16개국 50여 협동조합의 국제 커뮤니티를 공동 설립했습니다.",
+   "en": "A federation of Argentina's worker-owned technology cooperatives, reportedly founded in 2011–2012 (sources differ). According to Argentina's Official Gazette in 2022, it brings together 30 cooperatives in seven provinces with over 600 people. It develops software and free software under one-member-one-vote governance, localised the open-source delivery platform CoopCycle and co-founded its international community of some 50 cooperatives in 16 countries.",
+   "ja": "2011〜2012年に結成されたとされる(資料によって年が異なる)アルゼンチンの労働者所有技術協同組合の連合です。2022年のアルゼンチン官報によれば、7州の協同組合30団体、600人余りが参加しています。1人1票のガバナンスでソフトウェアと自由ソフトウェアを開発し、オープンソース配達プラットフォームCoopCycleを現地化し、16か国50余りの協同組合の国際コミュニティを共同設立しました。"
   },
   "note": "기반 사례(2026-12-01) — AI의 층을 직접 다루지 않아 세 축 판정에서 뺐습니다. 이전 판정: 인접 범주 · of 서 · by 서 · for 일부 / of 서 — 노동자 소유 협동조합들의 연합 / by 서 — 1인 1표 민주적 거버넌스 / for 일부 — 자유소프트웨어·오픈소스 배달 플랫폼 현지화",
-  "scope": "base"
+  "scope": "base",
+  "source": "https://www.boletinoficial.gob.ar/detalleAviso/primera/276045/20221117"
  },
  {
   "ko": "사회적협동조합 도우누리 (한국, 2008)",
@@ -7207,5 +7217,142 @@
   "note": "of 일부 — 공공 연구기관과 농민연맹·협동조합이 함께 운영, 농민 소유 구조는 확인 전 / by 일부 — 농민이 데이터별 공유와 접근을 정함, 운영 결정 참여는 확인 전 / for 서 — 농민의 데이터 통제 도구 / 출범 연도·규모 미확인(2026-12-10)",
   "source": "https://datacollaboratives.org/cases/djustconnect.html",
   "scope": "ai"
+ },
+ {
+  "country": "미국",
+  "branch": "민주적 AI",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "overlap": [],
+  "reviewed": false,
+  "combo": [],
+  "scope": "ai",
+  "id": 261,
+  "ko": "뉴욕시 자동화 채용결정도구 규제 (Local Law 144, 미국, 2023)",
+  "en": "New York City Automated Employment Decision Tools law (Local Law 144, US, 2023)",
+  "domain": "노동·고용",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "layer": [
+   "labor"
+  ],
+  "desc": {
+   "ko": "채용·승진에 쓰는 자동화 결정 도구에 사용 전 1년 안의 편향 감사와 결과 요약 공개, 지원자 고지를 의무로 둔 뉴욕시 조례입니다. 2021년 제정되어 2023년 7월 5일부터 집행되었습니다. 2025년 12월 뉴욕주 감사원은 시 소비자·노동자보호국의 집행 체계를 「효과가 없다」고 평가했고, 한 연구는 조사한 고용주 267곳 가운데 감사 보고서를 낸 곳이 14곳(5%)에 그쳤다고 보고했습니다.",
+   "en": "A New York City law requiring employers that use automated tools in hiring or promotion to commission a bias audit within a year before use, publish a summary of the results and notify candidates. Enacted in 2021, it has been enforced since 5 July 2023. In December 2025 the New York State Comptroller judged the city's enforcement system 'ineffective', and one study found audit reports from only 14 (5%) of 267 employers examined.",
+   "ja": "採用・昇進に使う自動化意思決定ツールについて、使用前1年以内のバイアス監査と結果要約の公開、応募者への告知を義務づけたニューヨーク市の条例です。2021年に制定され、2023年7月5日から執行されています。2025年12月、ニューヨーク州会計検査官は市消費者・労働者保護局の執行体制を「効果がない」と評価し、ある研究は調査した雇用主267社のうち監査報告書を出したのは14社(5%)にとどまったと報告しました。"
+  },
+  "note": "of 빔 — 도구는 고용주와 공급 기업 소유 / by 일부 — 편향 감사 결과 공개와 고지 의무, 노동자의 결정 참여는 없음 / for 일부 — 집행 부실로 실제 보호 도달이 약함(주 감사원 2025-12, Consumer Reports 연구)",
+  "source": "https://www.osc.ny.gov/state-agencies/audits/2025/12/02/enforcement-local-law-144-automated-employment-decision-tools"
+ },
+ {
+  "country": "케냐",
+  "branch": "민주적 AI",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "overlap": [],
+  "reviewed": false,
+  "combo": [],
+  "scope": "ai",
+  "id": 262,
+  "ko": "아프리카 콘텐츠 모더레이터 노조와 데이터 라벨러 협회 (케냐, 2023~)",
+  "en": "African Content Moderators Union and Data Labelers Association (Kenya, 2023–)",
+  "domain": "노동·고용",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "layer": [
+   "labor",
+   "dev"
+  ],
+  "desc": {
+   "ko": "페이스북·틱톡·챗GPT의 AI 시스템을 떠받치는 콘텐츠 검수 노동자들이 2023년 5월 1일 나이로비에서 150여 명이 모여 결성을 결의한 아프리카 첫 콘텐츠 모더레이터 노조입니다. 메타와 하청사 사마를 상대로 한 부당해고·노조 탄압·정신건강 지원 소송이 결성의 배경입니다. 이어 케냐의 데이터 라벨링 노동자들이 공정한 임금과 정신건강 지원을 요구하며 Data Labelers Association을 세웠습니다.",
+   "en": "Africa's first union of content moderators, whose labour underpins the AI systems of Facebook, TikTok and ChatGPT: more than 150 workers met in Nairobi on 1 May 2023 and resolved to form it. Lawsuits against Meta and its contractor Sama over unfair dismissal, union-busting and inadequate mental-health support set the stage. Kenyan data-labelling workers later founded the Data Labelers Association to press for fair pay and mental-health support.",
+   "ja": "Facebook・TikTok・ChatGPTのAIシステムを支えるコンテンツ審査労働者が、2023年5月1日にナイロビで150人余り集まって結成を決議したアフリカ初のコンテンツモデレーター労組です。メタと下請けのSamaを相手取った不当解雇・組合つぶし・メンタルヘルス支援をめぐる訴訟が結成の背景です。続いてケニアのデータラベリング労働者が公正な賃金とメンタルヘルス支援を求めてData Labelers Associationを設立しました。"
+  },
+  "note": "of 빔 — AI 시스템은 플랫폼·하청 기업 소유 / by 일부 — 노조 결성과 소송으로 실제 이의 제기 기록, 단체협약은 확인 전 / for 일부 — AI 공급망 노동자 보호를 요구, 성과 자료 없음 / Data Labelers Association 결성 연도 확인 전(2026-12-10)",
+  "source": "https://time.com/6275995/chatgpt-facebook-african-workers-union"
+ },
+ {
+  "country": "미국",
+  "branch": "민주적 AI",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "overlap": [],
+  "reviewed": false,
+  "combo": [],
+  "scope": "ai",
+  "id": 263,
+  "ko": "AFL-CIO와 마이크로소프트의 AI 노동 파트너십 (미국, 2023)",
+  "en": "AFL-CIO–Microsoft tech-labor partnership on AI (US, 2023)",
+  "domain": "노동·고용",
+  "of": "빔",
+  "by": "빔",
+  "for": "일부",
+  "layer": [
+   "labor",
+   "dev"
+  ],
+  "desc": {
+   "ko": "60개 노조 1,250만 명을 대표하는 미국 노총 AFL-CIO와 마이크로소프트가 2023년 12월 11일 맺은 파트너십입니다. 노동자에게 AI 동향을 교육하고, 노동자의 의견을 AI 개발에 반영하며, 노동자 친화 정책을 함께 제안하기로 했습니다. 가맹 노조의 조직화에 대한 중립 협정 틀도 담았습니다. 세부 내용이 적다는 평가도 있습니다.",
+   "en": "A partnership announced on 11 December 2023 between Microsoft and the AFL-CIO, a federation of 60 unions representing 12.5 million workers. It commits to educating workers on AI trends, feeding worker input into AI development and jointly proposing worker-centred policy, and includes a neutrality framework for organising by affiliate unions. Critics noted that it was short on details.",
+   "ja": "60労組1,250万人を代表する米国労働総同盟AFL-CIOとマイクロソフトが2023年12月11日に結んだパートナーシップです。労働者へのAI動向の教育、労働者の意見のAI開発への反映、労働者寄りの政策の共同提案を約束し、加盟労組の組織化に関する中立協定の枠組みも盛り込みました。中身が乏しいという評価もあります。"
+  },
+  "note": "of 빔 — AI는 마이크로소프트 소유 / by 빔 — 교육·의견 반영 약속, 구속력 있는 결정권은 원본에 없음 / for 일부 — 노동자 교육·정책 제안, 도달 자료 없음",
+  "source": "https://news.microsoft.com/source/2023/12/11/afl-cio-and-microsoft-announce-new-tech-labor-partnership-on-ai-and-the-future-of-the-workforce"
+ },
+ {
+  "country": "미국",
+  "branch": "민주적 AI",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "overlap": [],
+  "reviewed": false,
+  "combo": [],
+  "scope": "ai",
+  "id": 264,
+  "ko": "GovAI Coalition — 지방정부가 함께 짓는 공공 AI 정책 (미국, 2023)",
+  "en": "GovAI Coalition — local governments building public-sector AI policy together (US, 2023)",
+  "domain": "행정·공공 서비스",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "layer": [
+   "gov"
+  ],
+  "desc": {
+   "ko": "새너제이시가 2023년 11월 만든 공공 기관 연합으로, 지방정부가 AI 정책 템플릿·AI 팩트시트·조달 기준을 함께 만들고 나눕니다. 2025년 8월 기준 850여 공공 기관, 2,500여 명이 참여했습니다. 회원 기관은 채택한 AI 정책을 공동 저장소에 올려 서로 배우고, 새너제이시 의회는 연합을 독립 비영리 조직으로 전환하기로 만장일치로 의결했습니다.",
+   "en": "A coalition of public agencies founded by the City of San José in November 2023, through which local governments jointly draft and share AI policy templates, an AI FactSheet and procurement standards. As of August 2025 it counted over 850 public agencies and more than 2,500 members. Member agencies upload the AI policies they adopt to a shared repository, and the San José City Council voted unanimously to spin the coalition out as an independent nonprofit.",
+   "ja": "サンノゼ市が2023年11月に設立した公的機関の連合で、地方政府がAI政策テンプレート・AIファクトシート・調達基準を共同で作って共有します。2025年8月時点で850余りの公的機関、2,500人余りが参加しています。会員機関は採択したAI政策を共有リポジトリに上げて互いに学び、サンノゼ市議会は連合を独立した非営利組織に移行することを全会一致で議決しました。"
+  },
+  "note": "of 빔 — AI 시스템 소유는 각 기관과 공급 기업, 공유하는 것은 정책 템플릿 / by 일부 — 정부 회원이 조달·정책 기준을 함께 정함, 시민·시민사회는 별도 회원 자격 / for 일부 — 참여 기관 850여 곳, 시민 혜택 자료 없음",
+  "source": "https://www.sanjoseca.gov/your-government/departments-offices/information-technology/ai-reviews-algorithm-register/govai-coalition"
+ },
+ {
+  "country": "한국",
+  "branch": "민주적 AI",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "overlap": [],
+  "reviewed": false,
+  "combo": [],
+  "scope": "ai",
+  "id": 265,
+  "ko": "서울특별시 인공지능 활용 윤리 지침 (한국, 2026)",
+  "en": "Seoul Metropolitan Government AI ethics guidelines (Korea, 2026)",
+  "domain": "행정·공공 서비스",
+  "of": "빔",
+  "by": "빔",
+  "for": "일부",
+  "layer": [
+   "gov"
+  ],
+  "desc": {
+   "ko": "서울시가 2026년 1월부터 공공행정 전 분야에 적용한 AI 윤리 지침입니다. 공공성·공정성·투명성·책임성·안전성 다섯 원칙을 두고, AI는 결정을 보조하며 최종 판단과 책임은 담당 공무원이 지도록 했습니다. 본청과 자치구, 투자·출연기관, 위탁·용역 수행기관까지 적용됩니다. 서울AI재단의 타당성 연구와 전문기관 협력으로 만들었고, 시민 의견 수렴과 이의제기 절차는 발표에 나오지 않습니다.",
+   "en": "AI ethics guidelines that Seoul applied across all areas of public administration from January 2026. They set five principles — public interest, fairness, transparency, accountability and safety — and keep AI in a supporting role, with final judgment and responsibility resting on the officials concerned. They cover the city government, its autonomous districts, city-funded agencies and contractors. They were drafted through a feasibility study with the Seoul AI Foundation and expert bodies; the announcement mentions no public consultation or objection procedure.",
+   "ja": "ソウル市が2026年1月から公共行政の全分野に適用したAI倫理指針です。公共性・公正性・透明性・責任性・安全性の5原則を掲げ、AIは決定を補助し、最終判断と責任は担当公務員が負うとしました。本庁と自治区、出資・出捐機関、委託・用役遂行機関まで適用されます。ソウルAI財団の妥当性研究と専門機関の協力で作られ、市民の意見聴取や異議申立て手続きは発表に出てきません。"
+  },
+  "note": "of 빔 — 행정 AI는 시와 공급 기업 소유 / by 빔 — 내부 지침, 시민 참여·이의제기 절차는 발표에 없음 / for 일부 — 시민 신뢰를 목적으로 내세움, 적용 결과 자료 없음",
+  "source": "https://news.seoul.go.kr/gov/archives/574254"
  }
 ]
