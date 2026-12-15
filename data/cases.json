@@ -2085,7 +2085,13 @@
    "data",
    "service"
   ],
-  "scope": "ai"
+  "scope": "ai",
+  "desc": {
+   "ko": "크리에이티브 커먼즈가 AI 시대의 상호성을 높이려고 개발 중인 법적 도구와 지침 규범의 틀입니다. 콘텐츠 컬렉션을 관리하는 주체가 대량 접근을 열 때 쓰는 표준 계약으로, AI 개발자가 지켜야 할 조건을 사람과 기계가 모두 읽을 수 있게 표시합니다. 2026-11-16 CC는 2027년 공개 알파 테스트를 준비 중이라고 밝혔습니다.",
+   "en": "A framework of legal tools and guiding norms that Creative Commons is developing to encourage reciprocity in how AI systems use shared knowledge. It is a standardized contract that stewards of content collections can use when offering bulk access, stating conditions AI developers must meet in a form both people and machines can read. On 2026-11-16 CC said it is preparing for public alpha testing in 2027.",
+   "ja": "クリエイティブ・コモンズが、AI時代の互恵性を促すために開発中の法的ツールと指針規範の枠組みです。コンテンツのコレクションを管理する主体が一括アクセスを開放する際に使う標準契約で、AI開発者が満たすべき条件を人にも機械にも読める形で示します。2026-11-16、CCは2027年の公開アルファテストに向けて準備中だと発表しました。"
+  },
+  "source": "https://creativecommons.org/2026/11/16/advancing-cc-signals-preparing-for-public-alpha-testing-in-2027/"
  },
  {
   "ko": "BBC 생성형 AI 원칙과 EBU·BBC AI 비서 뉴스 신뢰도 조사 (영국·유럽, 2025)",

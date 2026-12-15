@@ -55,7 +55,7 @@ def main():
         if r.get("mark"): row["mark"] = r["mark"]
         data.append(row); names.add(r["ko"]); nid += 1; added += 1
         print("added", row["id"], row["ko"])
-    P.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    P.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print("total", len(data), "added", added)
 
 if __name__ == "__main__":
