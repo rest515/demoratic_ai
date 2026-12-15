@@ -286,7 +286,8 @@
    "ja": "国連総会決議A/RES/79/325(2025-08-26)で設けられた2つの仕組みです。AIに関する独立国際科学パネルは総会が任命した専門家40人で構成され、AIガバナンスに関するグローバル対話は加盟国の会議で、2026年7月にジュネーブで初会合を開きました。"
   },
   "note": "of 해당 없음 / by 일부 — 회원국, 전문가 패널은 자문, 이해관계자 참여의 구속력 장치 없음 / for 해당 없음",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.un.org/pga/81/documents/concept-note-responsible-ai-15-december-2026/"
  },
  {
   "ko": "SEA-LION · Pair (싱가포르, 2023)",
@@ -367,7 +368,8 @@
    "ja": "米国の国家AI研究資源(National AI Research Resource)で、研究者と教育者に計算資源、データ、モデル、教育を提供します。2024年1月に試行運用を始め、NSFが資金を拠出しています。"
   },
   "note": "of 일부 — 공공·대학과 민간 기여 / by 일부 — NSF와 학술 운영센터 / for 서 — 연구 접근",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.nsf.gov/focus-areas/ai/nairr"
  },
  {
   "ko": "IndiaAI Mission · AIKosh (인도, 2024)",
@@ -1273,7 +1275,8 @@
    "ja": "行政安全部が総事業費2,857億ウォン規模の次世代地方行政共通システム構築事業に、AIコーディングを正式な開発体制として取り入れたと報じられました。開発は行政網内部の閉域網で行い、生成コードの検証責任は事業者が負い、プロンプトと知識リポジトリを成果物として納品させます。"
   },
   "note": "of 일부 — 프롬프트·지식저장소를 발주기관이 넘겨받음 / by 일부 — 발주기관이 보안·측정 조건을 계약으로 정함 / for 일부 — 전국 지자체 공통 행정 시스템의 품질·보안",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://zdnet.co.kr/view?no=20261113134630"
  },
  {
   "ko": "모바일 행복이음 AI 상담기록·현장 신청 개편 (보건복지부, 한국, 2026)",
@@ -1326,7 +1329,8 @@
    "ja": "世宗市は2026-11-13、職員が自ら作ったAIエージェント9種を市庁内部の業務に使い、災害情報伝達サービス「世宗サイレン」にAIを組み込んだと明らかにしました。2027年からは全部署の協業課題を市民サービスとして実装する「世宗AX革新プロジェクト」を推進します。"
   },
   "note": "of 일부 — 시 공무원이 만든 도구, 코드 공개·라이선스 미확인 / by 일부 — 업무를 아는 공무원이 설계에 참여, 시민 경로는 빔 / for 일부 — 재난 전파 단축과 내부 업무 효율",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "http://www.ccnnews.co.kr/news/articleView.html?idxno=417771"
  },
  {
   "ko": "AI 비서의 건보공단 대리 상담 전화와 고객센터 노동자의 응대 거부권 요구 (한국, 2026)",
@@ -1514,7 +1518,8 @@
    "en": "A Seoul Metropolitan Government programme to give young people vouchers for generative AI services. Its KRW 5.625 billion budget was cut entirely in the supplementary budget review on 2026-09-11, and it has returned in the 2027 budget proposal as the KRW 26.6 billion 'Youth AI Growth Voucher' for 500,000 young people, now under council review.",
    "ja": "ソウル市が若者に生成AIの利用券を提供しようとする事業です。2026-09-11の補正予算審査で予算56億2,500万ウォンが全額削減され、2027年度予算案に「青年AI成長権」266億ウォン(青年50万人)として再び計上され、市議会の審査を受けています。"
   },
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.newspim.com/news/view/20261021001190"
  },
  {
   "ko": "공무원 교육훈련 보고서의 AI 부적절 사용 점검과 훈련비 환수 (인사혁신처, 한국, 2026)",
@@ -1981,7 +1986,8 @@
    "ja": "KBS・MBC・SBSが2025-01-13、HyperCLOVAとHyperCLOVA Xによるニュースの無断学習をめぐってNaverを提訴し、韓国新聞協会は生成AIによるニュース利用の基準を求めて公正取引委員会に申告したとされています。米国のニューヨーク・タイムズの訴訟とあわせて見る事例です。"
   },
   "note": "of 빔 — 학습 데이터의 원천인 언론사에 소유·통제가 없음 / by 빔 — 동의 없는 학습이 쟁점 / for 빔 — 보상 없는 이용이 쟁점",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.digitaltoday.co.kr/en/view/133351/terrestrial-broadcasters-naver-ai-news-training-copyright-lawsuit-ruling-feb-2027"
  },
  {
   "ko": "Spawning AI — Have I Been Trained · Source.Plus (미국, 2023)",
@@ -2174,7 +2180,8 @@
    "ja": "韓国保健医療情報院が2021年に着手し、2023年9月に本格稼働したとされる医療マイデータの中継システムです。公共機関や医療機関が保有する本人の個人健康記録を、本人の同意に基づいて照会・保存・送信できるようにします。"
   },
   "note": "of 빔 / by 일부 — 본인 동의 기반 / for 서",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.myhealthway.go.kr/portal/"
  },
  {
   "ko": "Salus Coop (스페인, 2018)",
@@ -2540,7 +2547,8 @@
    "en": "The Cooperative AI Foundation, a UK charity reported to have been founded with an initial USD 15 million donation from Macroscopic Ventures. It supports research, benchmarks and fellowships on multi-agent cooperation between AI systems and between humans and AI; here 'cooperative AI' refers to cooperation among AI systems.",
    "ja": "Macroscopic Venturesによる当初1,500万ドルの寄付で設立されたとされる英国の慈善団体Cooperative AI Foundationです。AI同士、人間とAIの間のマルチエージェント協力に関する研究・ベンチマーク・フェローシップを支援しており、ここでの「cooperative AI」はAIシステム間の協力を意味します。"
   },
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.cooperativeai.com/"
  },
  {
   "ko": "캘리포니아 학생 데이터 생성형 AI 학습 금지법 (AB 1159, 미국, 2026)",
@@ -4432,7 +4440,8 @@
    "ja": "米国の公共放送公社(CPB)の予算取り消しで閉局の危機に陥った公共ラジオの地域局に、民間財団が共同で拠出してつなぎ資金を提供した基金です。非営利の仲介機関Public Media Coが運営し、2026年10月に支援の方向を存続資金から、連邦財源なしで持続する構造への転換へと移しました。"
   },
   "note": "기반 사례(2026-12-01) — AI의 층을 직접 다루지 않아 세 축 판정에서 뺐습니다. 이전 판정: 인접 범주 · of 일부 · by 일부 · for 서 / of 일부 — 지역국은 공공 면허 매체가 많고 기금은 민간 재단 출연 / by 일부 — 지원 기준을 중개 비영리와 출연 재단이 정함 / for 서 — 폐국 위기의 지역 공영 매체 유지",
-  "scope": "base"
+  "scope": "base",
+  "source": "https://www.news4jax.com/business/2026/10/14/public-media-cos-bridge-fund-for-nonprofit-radio-stations-turns-from-rescue-to-reinvention/"
  },
  {
   "ko": "프레시안 협동조합 (한국, 2013)",
