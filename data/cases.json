@@ -7354,5 +7354,201 @@
   },
   "note": "of 빔 — 행정 AI는 시와 공급 기업 소유 / by 빔 — 내부 지침, 시민 참여·이의제기 절차는 발표에 없음 / for 일부 — 시민 신뢰를 목적으로 내세움, 적용 결과 자료 없음",
   "source": "https://news.seoul.go.kr/gov/archives/574254"
+ },
+ {
+  "ko": "AI 펍데이터(AI PubData) — 대한출판문화협회의 AI 학습용 도서 공동 거래 플랫폼 (한국, 2026)",
+  "en": "AI PubData — the Korean Publishers Association's joint platform for licensing books to AI developers (South Korea, 2026)",
+  "country": "한국",
+  "branch": "민주적 AI",
+  "domain": "미디어·콘텐츠",
+  "verdict": "인접 범주",
+  "stage": "시범",
+  "of": "일부",
+  "by": "일부",
+  "for": "일부",
+  "overlap": [
+   "디지털 공공재"
+  ],
+  "combo": [],
+  "reviewed": false,
+  "id": 266,
+  "scope": "ai",
+  "layer": [
+   "data"
+  ],
+  "desc": {
+   "ko": "대한출판문화협회가 AI 기업에 학습용 도서를 공동으로 공급하는 플랫폼으로, 2026-12-14 시범 출범한다고 보도되었습니다. 출판사가 저자 동의를 받은 책을 올리면 AI 기업이 용도를 밝혀 요청하고 출판사와 값을 협상하며, 협회 지침가는 정가의 최소 30배입니다. 수익 배분과 운영 규칙의 의결 방식은 보도에 없습니다.",
+   "en": "A platform through which the Korean Publishers Association offers books to AI companies for training, reported to launch as a pilot on 2026-12-14. Publishers list books with author consent, AI companies state their intended use and negotiate prices with the publishers, and the association's guideline price is at least 30 times the list price. The reports do not say how revenue is shared or how operating rules are decided.",
+   "ja": "大韓出版文化協会がAI企業に学習用の書籍を共同で供給するプラットフォームで、2026-12-14に試験的に始まると報じられました。出版社が著者の同意を得た本を登録し、AI企業が用途を示して出版社と価格を交渉します。協会の指針価格は定価の最低30倍です。収益の配分や運営ルールの決め方は報道にありません。"
+  },
+  "source": "https://www.koreajoongangdaily.com/lifestyle/korea-to-put-a-price-on-books-used-for-ai-training/13010937",
+  "note": "of 일부 — 권리는 출판사·저자에 남고 공동 창구와 정제 원고는 협회가 맡음 / by 일부 — 저자 동의 필수, 거래마다 출판사가 협상, 가격 지침과 운영 규칙의 결정 주체는 미공개 / for 일부 — 권리자 보상 경로, 시범 출범 전이라 도달은 확인 전 (서재 FA3E1C07)"
+ },
+ {
+  "ko": "애틀랜타 감시기술 조례 26-O-1401 — 감시기술 검토 패널과 공개 목록 (미국, 2026)",
+  "en": "Atlanta Surveillance Technology Ordinance 26-O-1401 — review panel and public inventory (US, 2026)",
+  "country": "미국",
+  "branch": "민주적 AI",
+  "domain": "사법·치안",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "overlap": [
+   "디지털 민주주의"
+  ],
+  "combo": [],
+  "reviewed": false,
+  "id": 267,
+  "scope": "ai",
+  "layer": [
+   "gov"
+  ],
+  "desc": {
+   "ko": "애틀랜타 시의회가 2026-12-07 감시기술 조례 26-O-1401을 14대 0으로 통과시켰다고 보도되었습니다. 감시기술의 공개 목록, 영향 보고서와 사용 정책, 정기 감사를 두고, 시의원·지역사회 대표·ACLU 조지아가 지명한 기술 전문가가 검토 패널에 참여합니다. 얼굴인식과 달리 번호판 인식기는 의회 승인 절차가 없다는 지적이 있습니다.",
+   "en": "Atlanta's city council was reported to have passed surveillance technology ordinance 26-O-1401 by 14–0 on 2026-12-07. It sets up a public inventory of surveillance technologies, impact reports and use policies, and regular audits, with a review panel that includes council members, community representatives and a technology expert nominated by the ACLU of Georgia. Critics note that, unlike facial recognition, licence plate readers do not need council approval.",
+   "ja": "アトランタ市議会が2026-12-07、監視技術条例26-O-1401を14対0で可決したと報じられました。監視技術の公開リスト、影響報告書と使用方針、定期監査を設け、市議、地域代表、ACLUジョージアが指名した技術専門家が審査パネルに加わります。顔認識と違い、ナンバープレート認識装置には議会の承認手続きがないとの指摘があります。"
+  },
+  "source": "https://roughdraftatlanta.com/2026/12/07/atlanta-council-passes-surveillance-ordinance/",
+  "note": "of 빔 — 감시기술은 시와 공급 기업 소유 / by 일부 — 검토 패널에 지역사회 대표와 시민단체 지명 전문가, 도입 승인 권한은 시에 남음 / for 일부 — 공개 목록·영향 보고서·감사 공개, 집행 효과는 확인 전 (서재 A7C41E29)"
+ },
+ {
+  "ko": "세인트루이스 데이터센터 총수입 3% 수수료 조례안과 주민 에너지 기금 (미국, 2026)",
+  "en": "St. Louis proposed 3% data center gross-receipts fee and residents' energy fund (US, 2026)",
+  "country": "미국",
+  "branch": "생태·평화",
+  "domain": "데이터센터·반도체·자원",
+  "verdict": "인접 범주",
+  "stage": "제안",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "overlap": [
+   "민주적 AI"
+  ],
+  "combo": [],
+  "reviewed": false,
+  "id": 268,
+  "scope": "ai",
+  "layer": [
+   "earth",
+   "infra"
+  ],
+  "desc": {
+   "ko": "세인트루이스 시의회 의장이 데이터센터 운영 총수입에 3% 수수료를 매기는 조례안을 냈다고 보도되었습니다. 약 12곳에 적용하고 대부분을 주민의 지붕 태양광·배터리·에너지 효율 지원 기금에 넣으며, 시의회를 통과하면 2027년 4월 주민투표로 정합니다. 표결 결과와 예상 세수는 확인되지 않았습니다.",
+   "en": "The president of the St. Louis Board of Aldermen was reported to have introduced an ordinance charging a 3% fee on data center gross receipts. It would cover about a dozen facilities and direct most of the revenue to a fund for residents' rooftop solar, batteries and efficiency, and if the board passes it, voters decide in April 2027. The vote result and expected revenue are not confirmed.",
+   "ja": "セントルイス市議会議長が、データセンターの総収入に3%の手数料を課す条例案を出したと報じられました。約12施設が対象で、収入の大半は住民の屋根置き太陽光・蓄電池・省エネを支援する基金に入り、市議会を通れば2027年4月の住民投票で決まります。採決の結果と見込まれる税収は確認できていません。"
+  },
+  "source": "https://www.stlpr.org/government-politics-issues/2026-12-07/st-louis-voters-data-center-fee-solar-panels",
+  "note": "of 빔 — 데이터센터는 운영 기업 소유 / by 일부 — 시의회 발의와 주민투표 회부, 결정은 투표 전 / for 일부 — 세수를 주민 에너지 비용 완화에 돌리는 설계, 집행 전 (서재 B47D2C18)"
+ },
+ {
+  "ko": "금속산별협약의 AI 조항 — 금속노조·금속산업사용자협의회 중앙교섭 (한국, 2026)",
+  "en": "AI clause in the metal industry sectoral agreement — KMWU and the metal employers' council central bargaining (South Korea, 2026)",
+  "country": "한국",
+  "branch": "민주적 AI",
+  "domain": "노동·고용",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 269,
+  "scope": "ai",
+  "layer": [
+   "labor"
+  ],
+  "desc": {
+   "ko": "전국금속노동조합과 금속산업사용자협의회가 2026-10-27 조인한 산별협약에 AI 도입 조항이 새로 들어갔다고 보도되었습니다. 사용자는 작업공정·인사관리에 AI를 들이기 전 노조에 알리고, 고용·교육훈련·산업안전·개인정보 보호 대책을 노사 합의로 정해야 합니다. 「국내 첫 초기업 AI 단체협약」은 금속노조의 평가이며 조항 원문은 확인되지 않았습니다.",
+   "en": "The sectoral agreement signed on 2026-10-27 by the Korean Metal Workers' Union and the metal industry employers' council was reported to include a new clause on introducing AI. Employers must notify the union before bringing AI into work processes or personnel management and agree measures on employment, training, safety and personal data with the union. The union calls it the first cross-company AI collective agreement in Korea; the clause text itself has not been checked.",
+   "ja": "全国金属労働組合と金属産業使用者協議会が2026-10-27に調印した産別協約に、AI導入の条項が新しく入ったと報じられました。使用者は作業工程や人事管理にAIを入れる前に組合へ通知し、雇用・教育訓練・産業安全・個人情報の保護策を労使合意で定めなければなりません。「国内初の企業横断AI団体協約」は金属労組の評価で、条項の原文は確認できていません。"
+  },
+  "source": "https://www.mediatoday.co.kr/news/articleView.html?idxno=338034",
+  "note": "of 빔 — AI 시스템·데이터 소유는 바뀌지 않음 / by 일부 — 보호 대책을 노사 합의로 정해 노조가 도입 조건에 관여, 도입 여부 자체의 합의 여부는 확인 안 됨 / for 일부 — 보호 대상은 협약이 미치는 사업장 조합원 (서재 903A4F8C)"
+ },
+ {
+  "ko": "중국 사회보장 행정의 AI 적용 — ILO 사례 보고서 (중국, 2026)",
+  "en": "AI in China's social security administration — ILO case study report (China, 2026)",
+  "country": "중국",
+  "branch": "민주적 AI",
+  "domain": "행정·공공 서비스",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "일부",
+  "by": "빔",
+  "for": "일부",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 270,
+  "scope": "ai",
+  "layer": [
+   "gov"
+  ],
+  "desc": {
+   "ko": "ILO가 중국 인력자원사회보장부와 함께 낸 보고서(2026-11-19)가 15개 성급 지역의 사회보장 행정 AI 적용 45건을 검토했습니다. 보고서는 AI 서비스가 대면·오프라인 서비스를 보완하는 자리에 머물러야 하고, 급여 자격 같은 민감한 판단은 사람이 내려야 한다고 권고했습니다. 효율 수치는 사업 주체 측 자료이며 ILO 소개 기사를 기준으로 합니다.",
+   "en": "An ILO report prepared with China's Ministry of Human Resources and Social Security (2026-11-19) reviewed 45 cases of AI in social security administration across 15 provincial-level regions. It recommends that AI services complement rather than replace in-person and offline services, and that sensitive decisions such as benefit eligibility stay with people. The efficiency figures come from the project operators, and this entry relies on the ILO's news article.",
+   "ja": "ILOが中国の人的資源・社会保障部と共同でまとめた報告書(2026-11-19)は、15の省級地域の社会保障行政におけるAI活用45件を検討しました。報告書は、AIサービスは対面・オフラインのサービスを補う位置にとどめ、給付資格のような微妙な判断は人が下すよう勧告しています。効率の数値は事業主体側の資料で、ここではILOの紹介記事を基準にしています。"
+  },
+  "source": "https://www.ilo.org/resource/news/ai-transforming-social-security-services-china-new-ilo-report-finds",
+  "note": "of 일부 — 국가 사회보장 행정 위의 시스템, 개발·공급 주체와 모델 소유는 미확인 / by 빔 — 수급자·노동자의 설계·운영 참여 절차는 소개 자료에 없음 / for 일부 — 처리 속도·접근 편의를 내세우고 디지털 배제 위험을 짚음 (서재 C9E4A217)"
+ },
+ {
+  "ko": "시민주권회의·시민주권위원회 (한국 지자체 — 세종·춘천·순천)",
+  "en": "Citizen Sovereignty Councils and Committees (Korean local governments — Sejong, Chuncheon, Suncheon)",
+  "country": "한국",
+  "branch": "디지털 민주주의",
+  "domain": "행정·공공 서비스",
+  "verdict": "기반 사례",
+  "stage": "운영",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 271,
+  "scope": "base",
+  "layer": [
+   "gov"
+  ],
+  "desc": {
+   "ko": "세종시가 2019년부터 운영하는 심의·자문 기구로, 공개모집·추첨으로 뽑은 시민위원이 전문가·시의원과 분과별로 시정에 의견을 냅니다. 4기(2025-02 출범)는 시민위원 80명 등 151명이 10개 분과에서 활동하며, 시는 1년차에 회의 60회·안건 168건을 처리했다고 밝혔습니다. 춘천·순천도 같은 이름의 위원회를 두었으나 현행 운영은 확인하지 못했습니다.",
+   "en": "A deliberative and advisory body that Sejong City has run since 2019, in which citizen members chosen by open call and lottery give input on city policy by subcommittee alongside experts and city councillors. The fourth term (launched February 2025) has 151 members, including 80 citizen members, in 10 subcommittees, and the city reports 60 meetings and 168 agenda items in its first year. Chuncheon and Suncheon set up committees with the same name, but whether they still operate is unconfirmed.",
+   "ja": "世宗市が2019年から運営する審議・諮問機関で、公募と抽選で選ばれた市民委員が、専門家や市議とともに分科会ごとに市政へ意見を出します。第4期(2025年2月発足)は市民委員80人を含む151人が10の分科会で活動し、市は1年目に会議60回・議案168件を扱ったと発表しました。春川と順天にも同名の委員会がありましたが、現在の運営は確認できていません。"
+  },
+  "source": "https://www.yna.co.kr/view/RPR20241216002600353",
+  "note": "기반 사례(2026-12-15) — AI의 층을 직접 다루지 않아 세 축 판정에서 뺐습니다. 이전 판정(서재 색인): 인접 범주, of 빔 · by 일부 · for 일부 (서재 29CEA71D)"
+ },
+ {
+  "ko": "공론화운영위원회",
+  "en": "Public Deliberation Steering Committee (South Korea)",
+  "country": "한국",
+  "branch": "디지털 민주주의",
+  "domain": "정책·입법",
+  "verdict": "기반 사례",
+  "stage": "운영",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "overlap": [],
+  "combo": [],
+  "reviewed": false,
+  "id": 272,
+  "scope": "base",
+  "layer": [
+   "gov"
+  ],
+  "desc": {
+   "ko": "국무조정실 소관의 공공갈등 공론화운영위원회가 2026-12-04 제5차 회의에서 올해 신설한 숙의공론화 플랫폼의 2026년 의제(AI 전환 기본사회, 세대 상생·평생 일자리, 모두의 토론회)를 점검하고 2027년 「정책결정형」 공론화를 논의했다고 보도되었습니다. 시민 숙의 결과는 소관 부처에 입법을 권고하는 구상이며, 반영 의무는 보도에 없습니다.",
+   "en": "The Public Conflict Deliberation Steering Committee, under the Office for Government Policy Coordination, was reported to have reviewed the 2026 agenda of this year's new deliberation platform (AI-transition basic society, intergenerational coexistence and lifelong jobs, the Everyone's Debate forum) at its fifth meeting on 2026-12-04 and discussed 'policy-deciding' deliberation for 2027. Citizen deliberation results are meant to lead to legislative recommendations to the responsible ministries; the reports do not say whether they must be reflected.",
+   "ja": "国務調整室所管の公共葛藤公論化運営委員会が2026-12-04の第5回会議で、今年新設した熟議公論化プラットフォームの2026年の議題(AI転換の基本社会、世代共生と生涯の仕事、みんなの討論会)を点検し、2027年の「政策決定型」公論化を議論したと報じられました。市民の熟議結果は所管省庁への立法勧告につなげる構想で、反映の義務は報道にありません。"
+  },
+  "source": "https://www.news1.kr/politics/president/6376538",
+  "note": "기반 사례(2026-12-15) — AI의 층을 직접 다루지 않아 세 축 판정에서 뺐습니다. 이전 판정(서재 색인): 인접 범주, of 빔 · by 일부 · for 일부 (서재 B44FAA4F)"
  }
 ]
