@@ -234,7 +234,8 @@
    "ja": "金容範大統領府政策室長が2026-05-12にフェイスブックで示した提案で、AI・半導体好況による超過税収を国民に還元しようという構想です。課税財源の事後分配にあたり、大統領府は「個人的な意見」だと説明しました。"
   },
   "note": "of 빔 — 소유의 물음은 아직 없음 / by 빔 — 결정 구조의 물음은 아직 없음 / for 서 — 과세 재원의 사후 분배",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://v.daum.net/v/20260512103312311"
  },
  {
   "ko": "국가인공지능전략위원회 (한국, 2025)",
@@ -314,7 +315,8 @@
    "ja": "シンガポールの公共AIの2つの系統です。SEA-LIONはAI Singaporeが開発した東南アジア言語のオープンソースLLM群で、Pairは政府の技術組織OGPが作った公務員専用のAIツールであり、2026年第2四半期の月間アクティブユーザーは98,527人です。"
   },
   "note": "of 일부 — 공공 / by 일부 — 정부 / for 서 — SEA-LION은 공개 모델, Pair는 공무원 한정",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.imda.gov.sg/how-we-can-help/national-multimodal-llm-programme"
  },
  {
   "ko": "OpenAI for Greece — 학교 ChatGPT Edu (그리스, 2025)",
@@ -341,7 +343,8 @@
    "ja": "2025-09-05にギリシャ政府、オナシス財団、Endeavor Greece、OpenAIが結んだ覚書に基づき、中等学校にChatGPT Eduを普及させる事業です。初年度は後期中等学校の教員の一部を対象に試行します。"
   },
   "note": "of 빔 — 모델은 OpenAI / by 일부 — 정부 태스크포스의 이행 감독까지 / for 서 — 교육 접근",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://openai.com/global-affairs/openai-for-greece"
  },
  {
   "ko": "NAIRR — 국가 AI 연구 자원 (미국, 2024)",
@@ -424,7 +427,8 @@
    "ja": "米国の慈善財団10団体が2025-10-14に発表した5年間・5億ドル規模のイニシアティブです。「シリコンバレーの外」の人々がAIの未来に関与できるようにすることを目的とし、民主主義・教育・人文・労働・安全の5分野を支援します。"
   },
   "note": "of 빔 — 재원과 의도는 재단의 것 / by 빔 — 지원 방향은 재단이 결정 / for 서 — 공익 목적 자선 재원",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.macfound.org/press/press-releases/humanity-ai-commits-500-million-to-build-a-people-centered-future-for-ai"
  },
  {
   "ko": "EU 인공지능법 (EU AI Act, Regulation 2024/1689)",
@@ -503,7 +507,8 @@
    "ja": "インド政府が2022年7月に公開した、インドの諸言語の翻訳・音声AIの公共プラットフォームです。MeitY傘下の非営利法人Digital India CorporationのDigital India BHASHINI Divisionが運営し、300以上のモデルで月1億件以上の推論を処理しています。"
   },
   "note": "of 일부 — 정부 / by 일부 — 정부 / for 서 — 다국어 공공 언어 AI",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2093333"
  },
  {
   "ko": "American AI Sovereign Wealth Fund Act (S.4825) (미국, 2026)",
@@ -555,7 +560,8 @@
    "ja": "英国政府のAI機会行動計画(2025年1月)と2025年6月の発表です。研究者と中小企業向けの公共研究計算資源(AIRR)を2030年までに少なくとも20倍に拡大し、労働者750万人に無料のAIスキル教育を約束しました。"
   },
   "note": "of 일부 — AIRR은 공공, 교육 콘텐츠는 기업 / by 일부 — 정부(교육 과정의 조건은 기업) / for 서 — 연구 컴퓨트·기술 교육",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.gov.uk/government/publications/ai-opportunities-action-plan/ai-opportunities-action-plan"
  },
  {
   "ko": "AI Leap (TI-Hüpe) (에스토니아, 2025)",
@@ -581,7 +587,8 @@
    "ja": "エストニアが2025年9月に始めた、中等学校の生徒と教員にAI学習ツールを無料で提供する事業です。第1段階は10・11年生約2万人と教員3千人が対象で、国と民間が共同で設立した財団が運営し、OpenAIとAnthropicが協力企業です。"
   },
   "note": "of 빔 — 모델은 민간 / by 일부 — 공공·민간 재단의 협상(데이터 조건 비공개) / for 서 — 학생·교사 무료 접근",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://hm.ee/en/news/estonia-announces-groundbreaking-national-initiative-ai-leap-programme-bring-ai-tools-all"
  },
  {
   "ko": "AI Factories · AI 대륙 행동계획 (EU, 2024)",
@@ -1194,7 +1201,8 @@
    "ja": "2024-09-02に内閣で承認されたとされるインドのデジタル農業ミッションです。農民ID、デジタル作況調査、意思決定支援を束ねた公共インフラで、所有と管理は国家が握っており、農民IDを土地台帳と連動させることで小作農や土地を持たない農業労働者が排除されるおそれが指摘されています。"
   },
   "note": "of 빔 — 소유·통제가 국가 중심 / by 빔 — 농민의 결정 참여는 원본에 없음 / for 일부 — 농민 지원을 내걸지만 임차농·무토지 농업노동자 배제 위험",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2050966"
  },
  {
   "ko": "공공 AI 서비스 UI·UX 가이드라인 (행정안전부, 한국, 2026)",
@@ -1737,7 +1745,8 @@
    "ja": "市民団体が公共機関のAI面接について情報公開を請求して拒否され、2020年10月に韓国国際協力団(KOICA)と韓電KDNを相手取って起こした拒否処分取消訴訟です。一審ではいずれも原告の一部勝訴となったとされています。"
   },
   "note": "of 빔 — 용역업체 시스템, 기관도 질문을 포괄 위임 / by 빔 — 응시자도 채용 결정권자도 근거 자료를 보지 못함 / for 빔 — 오류 응시자가 미응시로 탈락",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://economist.co.kr/article/view/ecn202109010004"
  },
  {
   "ko": "소르본대 OpenAlex 전환 (프랑스, 2024)",
@@ -1907,7 +1916,8 @@
    "ja": "アフリカの諸言語のための、オープンソースで分散型の草の根NLP研究コミュニティとして知られています。アフリカの人々が研究を主導・所有し、コミュニティが自らを代表するデータを決めるという、所有権・開放性・データ主権を中核的価値に掲げています。"
   },
   "note": "of 서 — 아프리카인이 연구를 주도·소유, 공동체가 데이터의 궁극적 소유권 / by 서 — 개방형 참여모델로 공동체가 연구를 결정 / for 서 — 아프리카 언어 사용자",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://github.com/masakhane-io/masakhane-community"
  },
  {
   "ko": "Karya (인도)",
@@ -4712,7 +4722,8 @@
    "ja": "Bandcampの代替として2026-05-12に公式に発足したとされる、音楽家とレーベルが所有する音楽マーケットプレイスです。協同組合が公益法人を100%所有する二重構造で、1人1票で運営され、AI生成音楽を禁止しています。"
   },
   "note": "of 서 — 음악가·레이블 소유 협동조합이 PBC를 100% 소유 / by 서 — 1인 1표, 이사회 선출 / for 서 — 음악가·레이블",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.hypebot.com/free-bandcamp-alternative-subvert-launches-with-22k-members/"
  },
  {
   "ko": "Stocksy United (캐나다)",
@@ -4742,7 +4753,8 @@
    "ja": "カナダ・ビクトリアを拠点とするとされる、クリエイターが所有するマルチステークホルダー協同組合型のストック画像プラットフォームです。作家に50〜75%のロイヤリティと配当を還元し、2023-09-12にAI生成の画像・イラスト・動画を受け付けない方針を公式に表明しました。"
   },
   "note": "of 서 — 창작자 소유 협동조합 / by 서 — 다중이해당사자 이사회 / for 서 — 창작자 보상(50~75% 로열티+후원배당)",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://support.stocksy.com/hc/en-us/articles/8631710866708"
  },
  {
   "ko": "PublicSpaces (네덜란드, 2018)",
@@ -4932,7 +4944,8 @@
    "ja": "非営利で会員が所有するコードホスティングCodeberg e.V.の2026年7月の総会が、会員のリポジトリをLLMの学習に使わないという宣言を採択し、生成AIが大部分を書いたプロジェクトのホスティング禁止を358対144で議決したとされています。AIの学習と生成のルールを会員の投票で決めた事例です。"
   },
   "note": "of 서 — 회원 소유 비영리 / by 서 — 총회 회원 표결 / for 서 — 회원 저장소와 코드 커먼즈 보호",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://blog.codeberg.org/protecting-our-floss-commons-from-llms.html"
  },
  {
   "ko": "ARD/ZDF Streaming-OS (독일, 2024)",
@@ -6240,7 +6253,8 @@
    "ja": "コーネル大学鳥類学研究所が運営する鳥類観測の市民科学プロジェクトで、市民が観測記録を寄せ、公開データポータルとGBIFへの報告を通じて公共の研究に活用されます。2024年時点で年間2.7億件の記録が集まったとされています。"
   },
   "note": "of 빔 — 대학 연구소 운영 / by 빔 — 운영 결정에 시민 참여 구조 없음 / for 서 — 공개 데이터포털·GBIF 보고로 공공 연구에 쓰임",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://merlin.allaboutbirds.org/the-story/"
  },
  {
   "ko": "펜실베이니아 데이터센터 비밀유지협약 금지 · 공개회의 의무 법안 예고 (미국, 2026)",
