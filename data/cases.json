@@ -264,7 +264,8 @@
    "ja": "2025-09-08に発足した大統領直属のAI戦略・調整機関で、委員長は大統領です。行動計画の策定と省庁横断の履行点検を担い、2026年3月にAI民主主義分科会が新設されました。"
   },
   "note": "of 해당 없음 / by 일부 — 대통령과 위촉 위원, 시민사회의 구속력 있는 자리는 제도에 없음 / for 해당 없음",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://eiec.kdi.re.kr/policy/materialView.do?num=270794"
  },
  {
   "ko": "UN 독립 국제 AI 과학패널 · AI 거버넌스 글로벌 대화 (UN, 2025)",
@@ -537,7 +538,8 @@
    "ja": "バーニー・サンダース上院議員が2026-06-18に提出した法案で、大手AI企業の株式の50%を連邦ファンドに移し、配当を市民に分配する持分型の利益共有構想です。議決権は大統領が指名し上院が承認する7人の委員会が行使します。"
   },
   "note": "of 서 — 펀드가 지분을 가짐, 소유의 주어는 국가 / by 일부 — 대통령 지명·상원 인준 7인 위원회 / for 서 — 연 5% 배당이 시민에게",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.govinfo.gov/app/details/BILLS-119s4825is"
  },
  {
   "ko": "AI 기회 행동계획 — AIRR와 노동자 AI 기술 교육 (영국, 2025)",
@@ -2032,7 +2034,8 @@
    "ja": "アーティストのMathew DryhurstとHolly Herndonが設立したAIの「同意レイヤー」として知られています。クリエイターが学習データセットの中から自分の作品を探してオプトアウトできるようにし、同意済み・パブリックドメインの学習データのマーケットプレイスSource.Plusを運営する営利企業です。"
   },
   "note": "of 빔 — 영리·VC 투자 회사 / by 일부 — 창작자 옵트아웃 레지스트리, PD12M 커뮤니티 거버넌스 / for 일부 — 창작자 동의 보호와 공공도메인 데이터셋",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://spawning.substack.com/p/announcing-sourceplus-a-curation"
  },
  {
   "ko": "RSL Collective (미국·국제, 2025)",
@@ -2059,7 +2062,8 @@
    "ja": "2025年9月に発足したとされる、メディア・出版社による集団ライセンス機関です。RSL(Really Simple Licensing)標準により、AIクローラーによる学習・検索での利用条件と利用量に比例した報酬を集団的に定めます。"
   },
   "note": "of 일부 — 매체·출판사 집단이 콘텐츠 권리를 모음 / by 서 — 이용 조건과 보상을 집단적으로 정함 / for 일부 — 참여 매체·출판사의 보상",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://rslstandard.org/rsl"
  },
  {
   "ko": "ProRata.ai (미국)",
@@ -2086,7 +2090,8 @@
    "ja": "生成AIの回答における各出典の寄与度を測定し、収益の50%を利用量に比例してコンテンツ所有者に分配する営利の収益共有モデルとして知られています。"
   },
   "note": "of 빔 — 영리 회사 / by 빔 — 분배 규칙은 회사가 정함 / for 일부 — 콘텐츠 소유자에게 수익 50% 환류",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.businesswire.com/news/home/20241209071998/en"
  },
  {
   "ko": "cc-signals",
@@ -2141,7 +2146,8 @@
    "ja": "BBCの生成AIに関する3原則(公益の優先、人材・創作の優先、視聴者への透明性)と、EBU・BBCによるAIアシスタントのニュース回答調査をまとめた事例です。22の公共メディアが参加した調査(2025-10-22)は、4つのAIアシスタントの回答の45%に重大な問題が1つ以上あったと報告しました。"
   },
   "note": "of 일부 — 공영방송 소유 / by 일부 — 내부 운영조정그룹 감독 / for 서 — 공익 우선 원칙",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.ebu.ch/news/2025/10/ai-s-systemic-distortion-of-news-is-consistent-across-languages-and-territories-international-study-by-public-service-broadcaste"
  },
  {
   "ko": "구글 당뇨망막병증 선별 AI 라이선스 (인도 · 태국, 2024)",
@@ -2227,7 +2233,8 @@
    "ja": "2018年にバルセロナで設立されたとされる市民による健康データ協同組合です。市民が非営利の健康研究のために自らのデータを寄付できるようにしています。"
   },
   "note": "of 서 — 시민 회원 협동조합 / by 일부 — 협동조합 구조, 거버넌스 세부는 원본에 없음 / for 서 — 비영리 건강연구에 데이터 기부",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://vhir.vallhebron.com/en/society/news/vall-dhebron-and-saluscoop-sign-cooperation-agreement-carry-out-research-projects-covid-19-donating-data"
  },
  {
   "ko": "Sage Bionetworks — Synapse · Bridge · MindKind (미국, 2009)",
@@ -2254,7 +2261,8 @@
    "ja": "2009年に設立されたとされる米国の非営利の生物医学研究・技術組織です。患者をデータ提供者であり研究パートナーとみなす参加型ガバナンスと同意ツールキットを開発し、MindKind研究では若者のパネルがメンタルヘルスデータの規則を審議するよう設計しました。"
   },
   "note": "of 빔 — 비영리 조직 소유 / by 일부 — 참여형 거버넌스, 청년 패널의 데이터 규칙 심의 / for 서 — 비영리 생의학 연구",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://sagebionetworks.org/media/mindkind-launch"
  },
  {
   "ko": "MIDATA.coop (스위스, 2015)",
