@@ -1,0 +1,799 @@
+{
+ "version": 1,
+ "updated": "2026-12-17",
+ "evidence": {
+  "incident": {
+   "ko": "발생",
+   "en": "Incident",
+   "ja": "発生"
+  },
+  "study": {
+   "ko": "실증",
+   "en": "Empirical",
+   "ja": "実証"
+  },
+  "argued": {
+   "ko": "논증",
+   "en": "Argued",
+   "ja": "論証"
+  }
+ },
+ "axes": [
+  {
+   "id": "rights",
+   "ko": "인권",
+   "en": "Human rights",
+   "ja": "人権",
+   "q": {
+    "ko": "AI·디지털 기술이 누구의 권리를 좁히는가",
+    "en": "Whose rights do AI and digital technologies narrow?",
+    "ja": "AI・デジタル技術は誰の権利を狭めるのか"
+   }
+  },
+  {
+   "id": "democracy",
+   "ko": "민주주의",
+   "en": "Democracy",
+   "ja": "民主主義",
+   "q": {
+    "ko": "시민이 함께 판단하고 결정하는 일이 어떻게 흔들리는가",
+    "en": "How is citizens' shared judgment and decision-making shaken?",
+    "ja": "市民がともに判断し決定することは、どう揺らぐのか"
+   },
+   "note": {
+    "ko": "유형은 민주주의의 작동 고리 다섯(판단·신호·증거·결정·권력)을 따릅니다.",
+    "en": "Types follow five working loops of democracy: judgment, signal, evidence, decision and power.",
+    "ja": "類型は民主主義の五つの作動ループ(判断・信号・証拠・決定・権力)に従います。"
+   }
+  },
+  {
+   "id": "peace",
+   "ko": "평화·안전",
+   "en": "Peace and security",
+   "ja": "平和・安全保障",
+   "q": {
+    "ko": "AI가 폭력과 충돌의 문턱을 어떻게 낮추는가",
+    "en": "How does AI lower the threshold for violence and conflict?",
+    "ja": "AIは暴力と衝突の敷居をどう下げるのか"
+   }
+  },
+  {
+   "id": "commons",
+   "ko": "공공성",
+   "en": "Public good",
+   "ja": "公共性",
+   "q": {
+    "ko": "공동의 자산과 이익이 어떻게 소수에게 모이는가",
+    "en": "How do shared assets and benefits concentrate in a few hands?",
+    "ja": "共有の資産と利益は、どう少数に集まるのか"
+   }
+  }
+ ],
+ "types": [
+  {
+   "id": "surveil",
+   "axis": "rights",
+   "ko": "감시와 접속 통제",
+   "en": "Surveillance and access control",
+   "ja": "監視とアクセス統制"
+  },
+  {
+   "id": "autodec",
+   "axis": "rights",
+   "ko": "자동 결정의 피해와 차별",
+   "en": "Harm and bias in automated decisions",
+   "ja": "自動化された意思決定の被害と差別"
+  },
+  {
+   "id": "judge",
+   "axis": "democracy",
+   "ko": "판단 — 시민이 무엇을 믿는가",
+   "en": "Judgment — what citizens believe",
+   "ja": "判断 — 市民が何を信じるか"
+  },
+  {
+   "id": "signal",
+   "axis": "democracy",
+   "ko": "신호 — 민의를 어떻게 읽는가",
+   "en": "Signal — how public will is read",
+   "ja": "信号 — 民意をどう読むか"
+  },
+  {
+   "id": "proof",
+   "axis": "democracy",
+   "ko": "증거 — 진위를 어떻게 가리는가",
+   "en": "Evidence — how truth is told from fake",
+   "ja": "証拠 — 真偽をどう見分けるか"
+  },
+  {
+   "id": "decide",
+   "axis": "democracy",
+   "ko": "결정 — 누가 결정하고 책임지는가",
+   "en": "Decision — who decides and answers for it",
+   "ja": "決定 — 誰が決め、責任を負うか"
+  },
+  {
+   "id": "power",
+   "axis": "democracy",
+   "ko": "권력 — 누가 소유하고 누가 기대는가",
+   "en": "Power — who owns and who depends",
+   "ja": "権力 — 誰が所有し、誰が依存するか"
+  },
+  {
+   "id": "cyber",
+   "axis": "peace",
+   "ko": "AI를 매개한 사이버 범죄",
+   "en": "AI-enabled cybercrime",
+   "ja": "AIを介したサイバー犯罪"
+  },
+  {
+   "id": "arms",
+   "axis": "peace",
+   "ko": "군사 AI와 책임 우회",
+   "en": "Military AI and bypassed accountability",
+   "ja": "軍事AIと責任の迂回"
+  },
+  {
+   "id": "access",
+   "axis": "peace",
+   "ko": "AI 접근의 차단과 전략 자산화",
+   "en": "AI access as a strategic lever",
+   "ja": "AIアクセスの遮断と戦略資産化"
+  },
+  {
+   "id": "diffuse",
+   "axis": "peace",
+   "ko": "보급된 기술과 파괴 위험",
+   "en": "Diffused capability and catastrophic misuse",
+   "ja": "普及した技術と破壊リスク"
+  },
+  {
+   "id": "enclose",
+   "axis": "commons",
+   "ko": "새로운 인클로저 — 창작물·데이터의 무단 이용",
+   "en": "The new enclosure — unlicensed use of works and data",
+   "ja": "新しいエンクロージャー — 創作物・データの無断利用"
+  },
+  {
+   "id": "labor",
+   "axis": "commons",
+   "ko": "AI 뒤의 노동",
+   "en": "Labor behind AI",
+   "ja": "AIの裏側の労働"
+  },
+  {
+   "id": "burden",
+   "axis": "commons",
+   "ko": "공동 자원의 부담 전가",
+   "en": "Costs shifted onto communities",
+   "ja": "共有資源の負担転嫁"
+  }
+ ],
+ "cases": [
+  {
+   "id": "t01",
+   "type": "surveil",
+   "evidence": "study",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "Global",
+    "ja": "国際"
+   },
+   "year": 2026,
+   "ko": "2025년 인터넷 셧다운 — 액세스나우 KeepItOn 집계",
+   "en": "Internet shutdowns in 2025 — Access Now KeepItOn count",
+   "ja": "2025年のインターネット遮断 — Access Now KeepItOn集計",
+   "desc": {
+    "ko": "정부가 인터넷 접속이나 특정 플랫폼을 의도적으로 끊는 조치를 액세스나우가 이끄는 KeepItOn 연합이 매년 집계합니다. 2026년 3월 31일 보고서는 2025년을 기록상 최악의 해로 정리했습니다.",
+    "en": "Governments deliberately cut internet access or specific platforms, and the KeepItOn coalition led by Access Now counts these every year. Its report of 31 March 2026 describes 2025 as the worst year on record.",
+    "ja": "政府が意図的にインターネット接続や特定のプラットフォームを遮断する措置を、Access Now主導のKeepItOn連合が毎年集計しています。2026年3月31日の報告書は2025年を記録上最悪の年とまとめました。"
+   },
+   "source": "https://www.accessnow.org/internet-shutdowns-2025/",
+   "srckind": "1차",
+   "responses": [],
+   "card": "61065FE2",
+   "reviewed": false
+  },
+  {
+   "id": "t02",
+   "type": "surveil",
+   "evidence": "argued",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "Global",
+    "ja": "国際"
+   },
+   "year": 2021,
+   "ko": "감시 기술 수출 — 바세나르 체제와 EU 이중용도 규정",
+   "en": "Surveillance technology exports — the Wassenaar regime and the EU dual-use regulation",
+   "ja": "監視技術の輸出 — ワッセナー・アレンジメントとEUデュアルユース規則",
+   "desc": {
+    "ko": "침투 소프트웨어, 네트워크 감시, 안면인식 같은 감시 기술이 국경을 넘어 팔리면 수입국의 인권 침해에 쓰일 수 있습니다. 바세나르 체제는 2013년 12월 침투 소프트웨어와 IP 네트워크 감시 시스템을 이중용도 통제 목록에 넣었고, EU 이중용도 규정 2021/821 제5조는 목록 밖 사이버감시 품목도 인권 사유로 허가 대상에 넣습니다.",
+    "en": "Surveillance technology such as intrusion software, network monitoring and facial recognition can be used for rights abuses in the importing country once it is sold across borders. The Wassenaar regime added intrusion software and IP network surveillance systems to its dual-use control list in December 2013, and Article 5 of EU Regulation 2021/821 brings cyber-surveillance items outside the list under licensing on human-rights grounds.",
+    "ja": "侵入ソフトウェア、ネットワーク監視、顔認識などの監視技術が国境を越えて販売されると、輸入国の人権侵害に使われうる、という論点です。ワッセナー・アレンジメントは2013年12月に侵入ソフトウェアとIPネットワーク監視システムをデュアルユース規制リストに加え、EUデュアルユース規則2021/821の第5条はリスト外のサイバー監視品目も人権を理由に許可の対象としています。"
+   },
+   "source": "https://eur-lex.europa.eu/eli/reg/2021/821/oj/eng",
+   "srckind": "1차",
+   "responses": [],
+   "card": "EAE9E34B",
+   "reviewed": false
+  },
+  {
+   "id": "t03",
+   "type": "autodec",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "네덜란드",
+    "en": "Netherlands",
+    "ja": "オランダ"
+   },
+   "year": 2021,
+   "ko": "네덜란드 보육수당 사건",
+   "en": "Dutch childcare benefits affair",
+   "ja": "オランダの保育手当事件",
+   "desc": {
+    "ko": "복지 행정의 자동 선별과 환수가 시민에게 대규모 피해를 준 사건입니다. 2020년 12월 17일 보고서 「Ongekend onrecht」가 나왔고, 2021년 1월 15일 뤼터 3기 내각이 총사퇴했으며, 돈너 위원회는 제2국적 부모에 대한 제도적 편향을 지적했습니다. 피해 인원과 과징금 규모는 이 사례에서 확인하지 않았습니다.",
+    "en": "An automated selection and recovery process in welfare administration caused large-scale harm to citizens. The report 'Ongekend onrecht' appeared on 17 December 2020, the third Rutte cabinet resigned on 15 January 2021, and the Donner committee pointed to institutional bias against parents with a second nationality. The number of victims and the size of the penalties are not verified here.",
+    "ja": "福祉行政の自動選別と返還請求が、市民に大規模な被害を与えた事件です。2020年12月17日に報告書「Ongekend onrecht」が出て、2021年1月15日に第3次ルッテ内閣が総辞職し、ドナー委員会は第二国籍を持つ親への制度的な偏りを指摘しました。被害者数と課徴金の規模はここでは確認していません。"
+   },
+   "source": "https://parlement.com/kabinetscrisis-2021-kinderopvangtoeslagaffaire",
+   "srckind": "보조",
+   "responses": [
+    63,
+    109
+   ],
+   "card": "6377D365",
+   "reviewed": false
+  },
+  {
+   "id": "t04",
+   "type": "autodec",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "한국",
+    "en": "Korea",
+    "ja": "韓国"
+   },
+   "year": 2020,
+   "ko": "공공기관 AI 면접 정보공개 소송",
+   "en": "Freedom-of-information suit over AI interviews at public institutions",
+   "ja": "公共機関のAI面接をめぐる情報公開訴訟",
+   "desc": {
+    "ko": "시민단체가 공공기관 AI 면접의 정보공개를 청구했다가 거부당해 KOICA와 한전KDN을 상대로 거부처분 취소소송을 냈고, 1심에서 모두 원고 일부 승소했습니다. 평가 근거를 볼 수 없는 시민의 국내 사례입니다. 소송 제기를 다룬 보도로 확인했고 판결문은 열어 보지 않았습니다.",
+    "en": "A civil society group asked for information on AI interviews at public institutions, was refused, and sued KOICA and KEPCO KDN to cancel the refusals. It won in part in both first-instance rulings. It is a domestic example of citizens who cannot see the basis of an assessment. Checked through a report on the filing; the judgments themselves were not opened.",
+    "ja": "市民団体が公共機関のAI面接について情報公開を請求して拒否され、KOICAと韓電KDNを相手に拒否処分取消訴訟を起こし、一審ではいずれも一部勝訴しました。評価の根拠を見られない市民の国内事例です。提訴を伝える報道で確認し、判決文は開いていません。"
+   },
+   "source": "https://economist.co.kr/article/view/ecn202109010004",
+   "srckind": "보조",
+   "responses": [
+    261,
+    109
+   ],
+   "card": "3E7F7356",
+   "reviewed": false
+  },
+  {
+   "id": "t05",
+   "type": "autodec",
+   "evidence": "study",
+   "counter": false,
+   "country": {
+    "ko": "미국",
+    "en": "United States",
+    "ja": "米国"
+   },
+   "year": 2024,
+   "ko": "이미지 생성 AI의 선입견 — 블룸버그 분석과 제미나이 과잉 교정",
+   "en": "Bias in image-generating AI — Bloomberg's analysis and Gemini's over-correction",
+   "ja": "画像生成AIの偏見 — ブルームバーグの分析とGeminiの過剰修正",
+   "desc": {
+    "ko": "블룸버그는 스테이블 디퓨전이 그린 이미지 5,100장으로 직업·계층·인종의 선입견을 쟀습니다(2023). 구글은 선입견을 고치려다 역사 인물까지 바꿔 그린 제미나이의 사람 이미지 생성을 멈췄습니다(2024년 2월). 블룸버그 쪽은 2차 자료로 확인했습니다.",
+    "en": "Bloomberg measured stereotypes about occupation, class and race in 5,100 images drawn by Stable Diffusion (2023). Google paused Gemini's image generation of people after an attempt to correct such bias also altered historical figures (February 2024). The Bloomberg part was checked through a secondary source.",
+    "ja": "ブルームバーグはStable Diffusionが描いた画像5,100枚で職業・階層・人種の偏見を測りました(2023年)。Googleは偏見を直そうとして歴史上の人物まで描き換えたGeminiの人物画像生成を止めました(2024年2月)。ブルームバーグ分は二次資料で確認しました。"
+   },
+   "source": "https://blog.google/products/gemini/gemini-image-generation-issue/",
+   "srckind": "1차",
+   "responses": [],
+   "card": "72D18F73",
+   "reviewed": false
+  },
+  {
+   "id": "t06",
+   "type": "judge",
+   "evidence": "study",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "Global",
+    "ja": "国際"
+   },
+   "year": 2026,
+   "ko": "AI 작문 보조가 글쓴이의 태도를 바꾼다 — Science Advances",
+   "en": "AI writing assistants shift writers' attitudes — Science Advances",
+   "ja": "AIの文章支援が書き手の態度を変える — Science Advances",
+   "desc": {
+    "ko": "개인화된 대화와 자동완성이 한 사람의 태도 자체를 움직인다는 실증이 2025~2026년에 쌓였습니다. Williams-Ceci 외 연구(Science Advances, 2026년 3월 11일)는 AI 보조가 편향을 지켜보는 글쓴이의 태도도 바꿀 수 있다고 보고했습니다. 보도자료로 확인했고 논문 본문은 대조하지 않았습니다.",
+    "en": "Evidence accumulated in 2025–2026 that personalized dialogue and autocomplete can move a person's attitudes themselves. The study by Williams-Ceci et al. (Science Advances, 11 March 2026) reports that an AI assistant can sway the attitudes of writers who are watching for bias. Checked through the press release; the paper itself was not compared.",
+    "ja": "個人化された対話やオートコンプリートが、一人の態度そのものを動かすという実証が2025〜2026年に積み上がりました。Williams-Ceciらの研究(Science Advances、2026年3月11日)は、偏りに注意している書き手の態度もAI支援が動かしうると報告しました。プレスリリースで確認し、論文本文は照合していません。"
+   },
+   "source": "https://www.eurekalert.org/news-releases/1119239",
+   "srckind": "보조",
+   "responses": [],
+   "card": "3FBC1FC2",
+   "reviewed": false
+  },
+  {
+   "id": "t07",
+   "type": "judge",
+   "evidence": "study",
+   "counter": false,
+   "country": {
+    "ko": "미국",
+    "en": "United States",
+    "ja": "米国"
+   },
+   "year": 2024,
+   "ko": "AI 챗봇의 선거 정보 답변 평가 — 고등연구원(IAS)",
+   "en": "Evaluation of AI chatbots' answers to voter queries — Institute for Advanced Study",
+   "ja": "AIチャットボットの選挙情報への回答の評価 — 高等研究所(IAS)",
+   "desc": {
+    "ko": "유권자가 검색 대신 AI에게 묻기 시작하면 AI가 정치 정보의 관문이 됩니다. 2024년 1월 미국 실험에서 챗봇 다섯 개의 선거 정보 답변 절반이 부정확하다고 평가됐습니다.",
+    "en": "When voters start asking AI instead of searching, AI becomes the gateway to political information. In a US experiment in January 2024, half of the election-information answers from five chatbots were rated inaccurate.",
+    "ja": "有権者が検索の代わりにAIへ尋ねるようになると、AIが政治情報の入り口になります。2024年1月の米国の実験では、チャットボット5つの選挙情報への回答の半数が不正確と評価されました。"
+   },
+   "source": "https://www.ias.edu/node/284911",
+   "srckind": "1차",
+   "responses": [],
+   "card": "3D89438E",
+   "reviewed": false
+  },
+  {
+   "id": "t08",
+   "type": "judge",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "중국·미국",
+    "en": "China / US",
+    "ja": "中国・米国"
+   },
+   "year": 2023,
+   "ko": "하이에너지 — 위장 뉴스 사이트 영향력 작전",
+   "en": "HaiEnergy — an influence operation on fake news sites",
+   "ja": "HaiEnergy — 偽ニュースサイトによる影響力工作",
+   "desc": {
+    "ko": "맨디언트(구글)가 2022년 8월 처음 보고하고 2023년 7월 후속 보고한 친중 영향력 작전입니다. 상하이 홍보업체 하이쉰의 인프라에서 운영된 위장 뉴스 사이트 72개 이상이 보도자료 배포 서비스와 미국 언론사 하위 도메인을 출처로 삼아 친중 서사에 언론의 외양을 입혔습니다.",
+    "en": "A pro-PRC influence operation reported by Mandiant (Google) in August 2022 and again in July 2023. More than 72 fake news sites run from the infrastructure of the Shanghai PR firm Haixun used press-release distribution services and subdomains of US news outlets as their 'sources', giving pro-PRC narratives the look of journalism.",
+    "ja": "Mandiant(Google)が2022年8月に初めて報告し、2023年7月に追報した親中の影響力工作です。上海の広報会社Haixunのインフラで運営された偽ニュースサイト72以上が、プレスリリース配信サービスや米メディアのサブドメインを「出典」とし、親中の物語に報道の体裁を与えました。"
+   },
+   "source": "https://cloud.google.com/blog/topics/threat-intelligence/pro-prc-information-operations-campaign-haienergy/",
+   "srckind": "1차",
+   "responses": [
+    147
+   ],
+   "card": "140FA17E",
+   "reviewed": false
+  },
+  {
+   "id": "t09",
+   "type": "judge",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "대만",
+    "en": "Taiwan",
+    "ja": "台湾"
+   },
+   "year": 2026,
+   "ko": "대만 국가안전국의 중국 선거 개입 추적",
+   "en": "Taiwan's National Security Bureau tracking Chinese election interference",
+   "ja": "台湾国家安全局による中国の選挙介入の追跡",
+   "desc": {
+    "ko": "대만 국가안전국 국장이 2026년 10월 22일 입법원 보고에서 11월 28일 지방선거를 앞두고 중국의 선거 개입 의심 사건이 모두 합쳐 100건 가까이라고 밝혔고, 수법을 여섯 갈래로 정리했습니다. 대만 당국의 발표에 근거한 사례입니다.",
+    "en": "In a report to the Legislative Yuan on 22 October 2026, the head of Taiwan's National Security Bureau said suspected Chinese election-interference incidents of all kinds numbered nearly 100 ahead of the 28 November local elections, and grouped the methods into six types. The case rests on a statement by Taiwanese authorities.",
+    "ja": "台湾国家安全局の局長は2026年10月22日の立法院での報告で、11月28日の統一地方選挙を前に、中国による選挙介入の疑いのある事件が全部で100件近くあると述べ、手口を六つに整理しました。台湾当局の発表に基づく事例です。"
+   },
+   "source": "https://focustaiwan.tw/politics/202610220007",
+   "srckind": "보도",
+   "responses": [
+    147
+   ],
+   "card": "67029E68",
+   "reviewed": false
+  },
+  {
+   "id": "t10",
+   "type": "judge",
+   "evidence": "study",
+   "counter": true,
+   "country": {
+    "ko": "미국·영국·EU",
+    "en": "US / UK / EU",
+    "ja": "米国・英国・EU"
+   },
+   "year": 2024,
+   "ko": "반론 — AI 선거 위협은 과장됐는가",
+   "en": "Counterpoint — are AI election threats overstated?",
+   "ja": "反論 — AIによる選挙の脅威は誇張されているか",
+   "desc": {
+    "ko": "사이먼·알타이·메르시에(2023)는 허위정보 소비가 수요에 묶여 있어 생성형 AI의 효과가 제한적이라고 논증했습니다. 앨런 튜링 연구소 CETaS(2024)는 영국 총선, 유럽의회, 프랑스 선거에서 바이럴된 AI 허위정보 27건이 결과를 바꿨다는 증거를 찾지 못했습니다. 이 반론은 위험의 자리를 대량 설득에서 진위 혼란, 괴롭힘, 제도 신뢰 쪽으로 옮깁니다.",
+    "en": "Simon, Altay and Mercier (2023) argued that misinformation consumption is bound by demand, which limits the effect of generative AI. The Alan Turing Institute's CETaS (2024) found no evidence that 27 viral pieces of AI disinformation changed the outcome of the UK general election, the European Parliament elections or French elections. This counterpoint moves the risk from mass persuasion toward confusion over authenticity, harassment and trust in institutions.",
+    "ja": "Simon、Altay、Mercier(2023)は、偽情報の消費は需要に縛られているため生成AIの効果は限られる、と論じました。アラン・チューリング研究所CETaS(2024)は、英国総選挙、欧州議会選挙、フランスの選挙でバイラルになったAI偽情報27件が結果を変えた証拠を見つけませんでした。この反論は、リスクの所在を大量説得から、真偽の混乱、嫌がらせ、制度への信頼の側へ移します。"
+   },
+   "source": "https://doi.org/10.37016/mr-2020-127",
+   "srckind": "1차",
+   "responses": [],
+   "card": "D465A917",
+   "reviewed": false
+  },
+  {
+   "id": "t11",
+   "type": "signal",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "미국",
+    "en": "United States",
+    "ja": "米国"
+   },
+   "year": 2017,
+   "ko": "FCC 망중립성 의견수렴의 가짜 의견",
+   "en": "Fake comments in the FCC net neutrality proceeding",
+   "ja": "FCCネット中立性意見公募の偽コメント",
+   "desc": {
+    "ko": "2017년 FCC 망중립성 의견수렴에서 2,200만여 건 가운데 약 1,800만 건이 가짜였다고 뉴욕주 법무장관이 2021년 보고했습니다. 생성형 AI 이전의 일입니다. 코넬대 실험(2023)에서는 미국 주 의원 약 7,000명이 AI가 쓴 편지와 사람의 편지에 거의 같은 비율로 답했습니다. 보고서 본문은 대조하지 않았습니다.",
+    "en": "The New York Attorney General reported in 2021 that about 18 million of the more than 22 million comments in the FCC's 2017 net neutrality proceeding were fake. This predates generative AI. In a Cornell experiment (2023), about 7,000 US state legislators answered AI-written and human-written letters at almost the same rate. The report itself was not compared.",
+    "ja": "ニューヨーク州司法長官は2021年、2017年のFCCネット中立性の意見公募で2,200万件余りのうち約1,800万件が偽物だったと報告しました。生成AI以前のことです。コーネル大の実験(2023年)では、米国の州議員約7,000人がAIの書いた手紙と人間の手紙にほぼ同じ割合で返信しました。報告書本文は照合していません。"
+   },
+   "source": "https://ag.ny.gov/press-release/2021/attorney-general-james-issues-report-detailing-millions-fake-comments-revealing",
+   "srckind": "1차",
+   "responses": [
+    257
+   ],
+   "card": "7B191E54",
+   "reviewed": false
+  },
+  {
+   "id": "t12",
+   "type": "signal",
+   "evidence": "argued",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "Global",
+    "ja": "国際"
+   },
+   "year": 2026,
+   "ko": "악성 AI 스웜과 합성 합의 — Science 정책포럼",
+   "en": "Malicious AI swarms and synthetic consensus — Science policy forum",
+   "ja": "悪意あるAIスウォームと合成された合意 — Science政策フォーラム",
+   "desc": {
+    "ko": "LLM 추론과 멀티에이전트 구조로 다수의 AI 페르소나가 자율 조율하며 여론을 위조하는 정보작전 양식을 Schroeder 외가 Science 정책포럼(2026년 1월)에서 개념화했습니다. 핵심 위해는 「모두가 이렇게 말한다」는 합성 합의, 곧 사회적 증거의 위조입니다.",
+    "en": "Schroeder et al. conceptualized, in a Science policy forum (January 2026), an information-operation pattern in which many AI personas coordinate autonomously on LLM reasoning and multi-agent structures to forge public opinion. The core harm is synthetic consensus, a forged social proof that 'everyone says this'.",
+    "ja": "Schroederらはサイエンス誌の政策フォーラム(2026年1月)で、LLMの推論とマルチエージェント構造により多数のAIペルソナが自律的に連携して世論を偽造する情報工作の型を概念化しました。中心的な害は「みんながこう言っている」という合成された合意、つまり社会的証明の偽造です。"
+   },
+   "source": "https://www.science.org/doi/10.1126/science.adz1697",
+   "srckind": "1차",
+   "responses": [],
+   "card": "3D7BEE37",
+   "reviewed": false
+  },
+  {
+   "id": "t13",
+   "type": "signal",
+   "evidence": "study",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "Global",
+    "ja": "国際"
+   },
+   "year": 2024,
+   "ko": "합성 응답자와 AI 여론조사",
+   "en": "Synthetic respondents and AI polling",
+   "ja": "合成回答者とAI世論調査",
+   "desc": {
+    "ko": "사람 대신 AI 페르소나에게 묻는 「합성 응답자」가 여론조사 스타트업에서 시작해 2024~2026년에 시장이 됐습니다. 자기 보고에 근거한 LLM 에이전트로 1,052명의 개인을 시뮬레이션한 연구(arXiv 2411.10109)가 기반 연구 가운데 하나입니다. 쟁점은 정확도가 맞더라도 그 응답이 누구를 대표하고 누가 그 결과로 결정하는가입니다.",
+    "en": "'Synthetic respondents', AI personas asked in place of people, grew from polling start-ups into a market in 2024–2026. A study simulating 1,052 individuals with LLM agents grounded in self-reports (arXiv 2411.10109) is one of the underlying works. The question that remains, even where accuracy holds, is whom such answers represent and who decides on their basis.",
+    "ja": "人の代わりにAIペルソナに尋ねる「合成回答者」は、世論調査のスタートアップから始まり、2024〜2026年に市場になりました。自己報告に基づくLLMエージェントで1,052人を模擬した研究(arXiv 2411.10109)が土台の研究のひとつです。精度が合っていても、その回答が誰を代表し、誰がその結果で決めるのかが論点です。"
+   },
+   "source": "https://arxiv.org/abs/2411.10109",
+   "srckind": "1차",
+   "responses": [],
+   "card": "68277AD4",
+   "reviewed": false
+  },
+  {
+   "id": "t14",
+   "type": "proof",
+   "evidence": "study",
+   "counter": false,
+   "country": {
+    "ko": "미국",
+    "en": "United States",
+    "ja": "米国"
+   },
+   "year": 2024,
+   "ko": "거짓말쟁이의 배당 — 진짜 증거를 「가짜」라 부르는 정치",
+   "en": "The liar's dividend — calling real evidence 'fake'",
+   "ja": "嘘つきの配当 — 本物の証拠を「偽物」と呼ぶ政治",
+   "desc": {
+    "ko": "딥페이크가 흔해지면 정치인은 진짜 증거까지 「조작됐다」고 부르며 책임을 피할 수 있습니다. 시프·시프·부에노(APSR, 2024년 온라인 공개)가 미국 성인 1만 5천여 명 실험으로 측정했고, 「가짜」 주장이 정치인 지지를 높였습니다.",
+    "en": "Once deepfakes are common, politicians can call even genuine evidence 'manipulated' to escape accountability. Schiff, Schiff and Bueno (APSR, online 2024) measured this in an experiment with about 15,000 US adults, and claims of 'fake' raised support for the politician.",
+    "ja": "ディープフェイクが一般的になると、政治家は本物の証拠まで「捏造された」と呼んで責任を逃れられます。Schiff、Schiff、Bueno(APSR、2024年オンライン公開)は米国の成人約1万5千人の実験で測定し、「偽物」という主張が政治家への支持を高めました。"
+   },
+   "source": "https://doi.org/10.1017/S0003055423001454",
+   "srckind": "1차",
+   "responses": [],
+   "card": "5D3F2ECD",
+   "reviewed": false
+  },
+  {
+   "id": "t15",
+   "type": "proof",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "한국",
+    "en": "Korea",
+    "ja": "韓国"
+   },
+   "year": 2026,
+   "ko": "AI 생성 가짜 「광주일보 1980년 5월 20일자」 지면",
+   "en": "AI-generated fake front page of the 'Gwangju Ilbo' of 20 May 1980",
+   "ja": "AI生成の偽「光州日報1980年5月20日付」紙面",
+   "desc": {
+    "ko": "「5·18, 북 지령 받은 간첩들 무기고 탈취」 같은 문구를 담은 가짜 「광주일보 1980년 5월 20일자」 지면 이미지가 2026년 5월 퍼졌습니다. 보도와 재단은 생성형 AI로 만든 것으로 추정하고, 1980년에는 「광주일보」라는 제호가 없었습니다. 경찰청 국가수사본부가 작성자를 추적했고 OECD AI 사건 모니터에 올랐습니다. 수사 결과는 확인하지 못했습니다.",
+    "en": "A fake image of the 'Gwangju Ilbo' of 20 May 1980, carrying lines such as spies on North Korean orders seizing an armory during the 5·18 uprising, spread in May 2026. Press reports and the foundation presume it was made with generative AI, and no paper by that name existed in 1980. The National Office of Investigation traced the author, and the case is listed in the OECD AI incident monitor. The outcome of the investigation is not confirmed.",
+    "ja": "「5・18、北の指令を受けたスパイらが武器庫を奪取」といった文言の偽「光州日報1980年5月20日付」紙面画像が2026年5月に広まりました。報道と財団は生成AIで作られたと推定しており、1980年に「光州日報」という題字はありませんでした。警察庁国家捜査本部が作成者を追跡し、OECDのAIインシデントモニターに登録されました。捜査結果は確認できていません。"
+   },
+   "source": "https://oecd.ai/en/incidents/2026-05-22-ca85",
+   "srckind": "1차",
+   "responses": [
+    147
+   ],
+   "card": "2127A618",
+   "reviewed": false
+  },
+  {
+   "id": "t16",
+   "type": "decide",
+   "evidence": "study",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "Global",
+    "ja": "国際"
+   },
+   "year": 2022,
+   "ko": "인간 감독 요건의 한계와 알고리즘 단일경작",
+   "en": "The limits of human-oversight requirements and algorithmic monoculture",
+   "ja": "人間による監督要件の限界とアルゴリズムの単一栽培",
+   "desc": {
+    "ko": "AI 행정의 안전장치로 흔한 「사람이 최종 확인한다」는 처방을 벤 그린이 정책 41건을 검토해 평가했습니다(2022). 사람은 기대한 감독을 해내지 못하고 이 요건이 결함 있는 알고리즘 사용을 정당화한다는 결론입니다. 클라인버그·라가반(PNAS 2021)은 여러 기관이 같은 알고리즘을 쓰면 각자 더 정확해져도 전체 결정의 질이 떨어질 수 있음을 보였습니다. 초록 기준으로 확인했습니다.",
+    "en": "Ben Green reviewed 41 policies that require human oversight of government algorithms, the common safeguard of 'a person makes the final check' (2022). He concludes that people do not deliver the expected oversight and that the requirement can legitimize flawed algorithms. Kleinberg and Raghavan (PNAS 2021) showed that when many institutions use the same algorithm, overall decision quality can fall even if each becomes more accurate. Checked at abstract level.",
+    "ja": "ベン・グリーンは、行政アルゴリズムの安全装置として一般的な「人が最終確認する」という処方を、41の政策を検討して評価しました(2022年)。人は期待された監督を果たせず、この要件が欠陥あるアルゴリズムの使用を正当化する、という結論です。クラインバーグとラガヴァン(PNAS 2021)は、多くの機関が同じアルゴリズムを使うと、各機関がより正確になっても全体の決定の質が下がりうることを示しました。要旨のレベルで確認しました。"
+   },
+   "source": "https://arxiv.org/abs/2109.05067v3",
+   "srckind": "1차",
+   "responses": [
+    63
+   ],
+   "card": "63FB08DE",
+   "reviewed": false
+  },
+  {
+   "id": "t17",
+   "type": "power",
+   "evidence": "argued",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "Global",
+    "ja": "国際"
+   },
+   "year": 2025,
+   "ko": "점진적 무력화 (Gradual Disempowerment)",
+   "en": "Gradual disempowerment",
+   "ja": "漸進的な無力化(Gradual Disempowerment)",
+   "desc": {
+    "ko": "급격한 AI 탈취 없이 점진적인 AI 능력 향상만으로 인간이 경제·문화·국가 같은 사회 시스템에 대한 영향력을 비가역적으로 잃어 간다는 개념으로, Kulveit 외(2025)가 정식화했습니다.",
+    "en": "A concept formalized by Kulveit et al. (2025): without any sudden AI takeover, gradual gains in AI capability alone can make humans lose, irreversibly, their influence over social systems such as the economy, culture and the state.",
+    "ja": "急激なAIの乗っ取りがなくても、AI能力の漸進的な向上だけで、人間が経済・文化・国家といった社会システムへの影響力を不可逆的に失っていく、という概念で、Kulveitら(2025)が定式化しました。"
+   },
+   "source": "https://arxiv.org/abs/2501.16946",
+   "srckind": "1차",
+   "responses": [],
+   "card": "3A9FCF6A",
+   "reviewed": false
+  },
+  {
+   "id": "t18",
+   "type": "cyber",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "Global",
+    "ja": "国際"
+   },
+   "year": 2024,
+   "ko": "LLM재킹 — 훔친 자격증명으로 남의 AI를 쓰는 공격",
+   "en": "LLMjacking — using someone else's AI with stolen credentials",
+   "ja": "LLMジャッキング — 盗んだ認証情報で他人のAIを使う攻撃",
+   "desc": {
+    "ko": "훔친 클라우드 자격증명으로 남의 대규모 언어모델 이용 권한과 연산 자원을 무단으로 쓰는 공격입니다. 비용은 정상 계정 주인이 집니다. 시스딕이 2024년 5월 이름을 붙여 보고했고, 2026년 9월 구글 위협분석그룹 분석가가 파이낸셜타임스에 급증을 경고했습니다.",
+    "en": "An attack that uses stolen cloud credentials to run someone else's large language models and compute without authorization. The legitimate account holder pays the bill. Sysdig named and reported it in May 2024, and in September 2026 an analyst at Google's Threat Analysis Group warned the Financial Times of a surge.",
+    "ja": "盗んだクラウド認証情報で他人の大規模言語モデルの利用権限と計算資源を無断で使う攻撃です。費用は正規のアカウント所有者が負います。Sysdigが2024年5月に命名して報告し、2026年9月にはGoogleの脅威分析グループのアナリストがフィナンシャル・タイムズに急増を警告しました。"
+   },
+   "source": "https://www.sysdig.com/blog/llmjacking-stolen-cloud-credentials-used-in-new-ai-attack",
+   "srckind": "1차",
+   "responses": [],
+   "card": "00A75A3C",
+   "reviewed": false
+  },
+  {
+   "id": "t19",
+   "type": "arms",
+   "evidence": "argued",
+   "counter": false,
+   "country": {
+    "ko": "한국",
+    "en": "Korea",
+    "ja": "韓国"
+   },
+   "year": 2026,
+   "ko": "국방첨단전력사업에 관한 법률안 — 신속 배치 특례",
+   "en": "Bill on advanced defense capability projects — fast-track deployment",
+   "ja": "国防先端戦力事業に関する法律案 — 迅速配備の特例",
+   "desc": {
+    "ko": "2026년 8월 31일 국회에 공동 발의된 법안으로, 인공지능·드론·로봇 등 첨단기술을 군에 빨리 들이려고 기존 무기 획득체계와 별도의 신속 개발·배치 절차를 둡니다. 참여연대는 법정 시험평가 체계를 비껴가고 책임을 면제하는 특례법이라고 비판했습니다. 의안 원문은 대조하지 않았고, 비판은 참여연대의 입법의견서에 따릅니다.",
+    "en": "A bill jointly introduced in the National Assembly on 31 August 2026 sets up a fast-track development and deployment procedure, separate from the existing weapons acquisition system, to bring AI, drones, robots and other advanced technology into the military quickly. People's Solidarity for Participatory Democracy criticized it as a special-exemption law that bypasses statutory test and evaluation and waives responsibility. The bill text was not compared; the criticism follows the group's legislative opinion.",
+    "ja": "2026年8月31日に国会へ共同発議された法案で、AI・ドローン・ロボットなどの先端技術を軍に素早く導入するため、既存の武器取得体系とは別の迅速な開発・配備手続を設けます。参与連帯は、法定の試験評価を迂回し責任を免除する特例法だと批判しました。議案原文は照合しておらず、批判は参与連帯の立法意見書によります。"
+   },
+   "source": "https://peoplepower21.org/?p=2029382",
+   "srckind": "1차",
+   "responses": [],
+   "card": "9E4F61D3",
+   "reviewed": false
+  },
+  {
+   "id": "t20",
+   "type": "access",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "미국·국제",
+    "en": "US / Global",
+    "ja": "米国・国際"
+   },
+   "year": 2026,
+   "ko": "수출통제와 18일 글로벌 AI 접근 차단",
+   "en": "Export controls and an 18-day global shutdown of AI access",
+   "ja": "輸出管理と18日間のグローバルなAIアクセス遮断",
+   "desc": {
+    "ko": "2026년 6월 12일 미국 상무부가 앤트로픽에 최신 모델 두 개에 대한 모든 외국 국적자 접근 중단을 통보했고, 국적 필터링이 불가능했던 앤트로픽은 전 세계 전 고객의 접근을 차단했습니다. 6월 30일 해제까지 18일이 걸렸습니다. AI를 국가가 임의로 끌 수 있는 전략 자산으로 보이게 한 사건입니다. 앤트로픽의 공지 원문은 확인하지 못했고 보도로 확인했습니다.",
+    "en": "On 12 June 2026 the US Department of Commerce told Anthropic to stop all foreign-national access to two of its newest models, and because it could not filter by nationality, Anthropic cut access for all customers worldwide. The controls were lifted on 30 June, 18 days later. The episode showed AI as a strategic asset a state can switch off at will. Anthropic's own notice was not verified; checked through press reports.",
+    "ja": "2026年6月12日、米商務省はAnthropicに対し最新モデル2つへの外国籍者のアクセスをすべて止めるよう通知し、国籍による振り分けができなかったAnthropicは世界中の全顧客のアクセスを遮断しました。6月30日の解除まで18日かかりました。AIを国家が恣意的に止められる戦略資産として可視化した出来事です。Anthropicの告知原文は確認できておらず、報道で確認しました。"
+   },
+   "source": "https://www.hankookilbo.com/news/article/A2026070911000004498",
+   "srckind": "보도",
+   "responses": [],
+   "card": "7112C222",
+   "reviewed": false
+  },
+  {
+   "id": "t21",
+   "type": "diffuse",
+   "evidence": "argued",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "Global",
+    "ja": "国際"
+   },
+   "year": 2022,
+   "ko": "보급된 기술과 단일 행위자의 파괴 위험",
+   "en": "Diffused technology and the risk of a single destructive actor",
+   "ja": "普及した技術と単独行為者による破壊リスク",
+   "desc": {
+    "ko": "기술이 모두에게 보급되면 파괴를 시도하는 사람이 반드시 나온다는 논증과, 그 논증이 성립하는 조건(단독 충분성, 불가역성, 방어 열세)을 모은 이슈입니다. 인용한 연구는 초록과 요약만 읽었습니다.",
+    "en": "An issue collecting the argument that once a technology is available to everyone, someone will try to cause destruction, together with the conditions under which the argument holds: single-actor sufficiency, irreversibility and a defender's disadvantage. The cited studies were read only at abstract or summary level.",
+    "ja": "技術が誰にでも普及すれば、破壊を試みる者が必ず現れるという論証と、その論証が成り立つ条件(単独での十分性、不可逆性、防御の劣勢)を集めた論点です。引用した研究は要旨と要約しか読んでいません。"
+   },
+   "source": "https://www.gcsp.ch/publications/delay-detect-defend-preparing-future-which-thousands-can-release-new-pandemics",
+   "srckind": "1차",
+   "responses": [],
+   "card": "013C122D",
+   "reviewed": false
+  },
+  {
+   "id": "t22",
+   "type": "enclose",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "한국",
+    "en": "Korea",
+    "ja": "韓国"
+   },
+   "year": 2026,
+   "ko": "국립국어원 문어 말뭉치 전자책 무단 이용 사건",
+   "en": "Unlicensed use of e-books in the National Institute of Korean Language's written corpus",
+   "ja": "国立国語院の文語コーパスにおける電子書籍の無断利用事件",
+   "desc": {
+    "ko": "국립국어원의 AI 학습용 「문어 말뭉치」를 구축하며 용역사 웅진북센이 옛 전자책 업체의 콘텐츠로 원문을 채웠고, 출판계는 전자책 약 1만 6천 종이 저작권자 허락 없이 쓰였다고 주장했습니다. 2023년 합의가 있었고, 저작권자 78명이 낸 손해배상 소송은 2026년 7월 항소심에서도 원고 일부 승소로 끝났으며 법원은 공정이용을 인정하지 않았습니다.",
+    "en": "In building the National Institute of Korean Language's 'written corpus' for AI training, the contractor Woongjin Booksen filled the text with content from a former e-book company, and publishers claimed that about 16,000 e-book titles were used without the copyright holders' permission. A settlement followed in 2023, and the damages suit by 78 copyright holders ended in partial victory for the plaintiffs on appeal in July 2026; the court did not accept fair use.",
+    "ja": "国立国語院のAI学習用「文語コーパス」の構築で、受託企業のウンジンブックセンが旧電子書籍会社のコンテンツで原文を埋め、出版界は電子書籍約1万6千種が著作権者の許諾なしに使われたと主張しました。2023年に合意があり、著作権者78人による損害賠償訴訟は2026年7月の控訴審でも原告一部勝訴で終わり、裁判所はフェアユースを認めませんでした。"
+   },
+   "source": "https://bizhankook.com/articles/woongjin-loses-ai-copyright-lawsuit.html",
+   "srckind": "보도",
+   "responses": [
+    266,
+    69
+   ],
+   "card": "178F0849",
+   "reviewed": false
+  },
+  {
+   "id": "t23",
+   "type": "labor",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "케냐·미국",
+    "en": "Kenya / US",
+    "ja": "ケニア・米国"
+   },
+   "year": 2023,
+   "ko": "오픈AI의 케냐 노동자 활용 — 시간당 2달러 미만",
+   "en": "OpenAI's use of Kenyan workers at under $2 an hour",
+   "ja": "OpenAIによるケニア人労働者の活用 — 時給2ドル未満",
+   "desc": {
+    "ko": "TIME은 2023년 1월 18일 보도에서 오픈AI가 유해 콘텐츠를 걸러내는 일을 시간당 2달러 미만의 케냐 노동자에게 맡겼다고 전했습니다. 「자동」이라 불리는 시스템의 앞단과 뒷단에 사람의 노동이 들어 있습니다.",
+    "en": "TIME reported on 18 January 2023 that OpenAI had outsourced the filtering of harmful content to Kenyan workers paid under two dollars an hour. Human labor sits at the front and back of systems called 'automatic'.",
+    "ja": "TIMEは2023年1月18日の報道で、OpenAIが有害コンテンツを除く作業を時給2ドル未満のケニア人労働者に任せていたと伝えました。「自動」と呼ばれるシステムの前段にも後段にも、人の労働が入っています。"
+   },
+   "source": "https://time.com/6247678/openai-chatgpt-kenya-workers/",
+   "srckind": "1차",
+   "responses": [
+    262
+   ],
+   "card": "5D4593BC",
+   "reviewed": false
+  },
+  {
+   "id": "t24",
+   "type": "burden",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "한국",
+    "en": "Korea",
+    "ja": "韓国"
+   },
+   "year": 2026,
+   "ko": "수도권 주거지 인근 데이터센터 건립과 주민 반대",
+   "en": "Data center construction near homes in the Seoul area and residents' opposition",
+   "ja": "首都圏の住宅地近くのデータセンター建設と住民の反対",
+   "desc": {
+    "ko": "서울 금천구 독산동, 영등포 당산동과 문래동, 인천 도화동, 경기 과천시 주암동에서 데이터센터 건립을 둘러싼 주민 반대와 문제 제기가 이어졌고, 2026년 10월 20일 다섯 지역 주민이 입지 기준 마련을 촉구하는 공동 기자회견을 열었습니다.",
+    "en": "Residents in Doksan-dong (Geumcheon-gu), Dangsan-dong and Mullae-dong (Yeongdeungpo-gu) in Seoul, Dohwa-dong in Incheon and Juam-dong in Gwacheon, Gyeonggi, kept raising objections to data center construction, and on 20 October 2026 residents of the five areas held a joint press conference calling for siting standards.",
+    "ja": "ソウルの衿川区独山洞、永登浦区堂山洞・文来洞、仁川の道禾洞、京畿道果川市主岩洞では、データセンター建設をめぐる住民の反対と問題提起が続き、2026年10月20日には五つの地域の住民が立地基準の整備を求める共同記者会見を開きました。"
+   },
+   "source": "https://peoplepower21.org/?p=2054895",
+   "srckind": "1차",
+   "responses": [
+    236,
+    223,
+    217
+   ],
+   "card": "602D847B",
+   "reviewed": false
+  }
+ ]
+}

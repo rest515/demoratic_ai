@@ -132,6 +132,46 @@ def static_cases(lang):
     return "".join(items)
 
 
+TH = json.load(open(ROOT / "data/threats.json", encoding="utf-8"))
+CASE_NAME = {r["id"]: r for r in cases}
+TH_TXT = {
+    "ko": dict(resp="연결된 응답 사례", counter="반론", src={"1차": "1차 자료", "보도": "보도", "보조": "보조 자료"}, source="출처"),
+    "en": dict(resp="Linked responses", counter="Counterpoint", src={"1차": "Primary", "보도": "Press", "보조": "Secondary"}, source="Source"),
+    "ja": dict(resp="対応する事例", counter="反論", src={"1차": "一次資料", "보도": "報道", "보조": "補助資料"}, source="出典"),
+}
+
+
+def threats_html(lang):
+    """Static threat list: four axes, types under each, one article per case."""
+    x = TH_TXT[lang]
+    esc = lambda s: html.escape(s, quote=False)
+    out = []
+    for ax in TH["axes"]:
+        out.append(f'<div class="tax" id="threat-{ax["id"]}"><h3>{esc(ax[lang])}</h3><p class="tq">{esc(ax["q"][lang])}</p>')
+        if ax.get("note"):
+            out.append(f'<p class="tnote">{esc(ax["note"][lang])}</p>')
+        for ty in [t for t in TH["types"] if t["axis"] == ax["id"]]:
+            rows = [c for c in TH["cases"] if c["type"] == ty["id"]]
+            if not rows:
+                continue
+            out.append(f'<h4>{esc(ty[lang])}</h4><div class="tcases">')
+            for c in rows:
+                badge = f'<span class="vb v-ev-{c["evidence"]}">{esc(TH["evidence"][c["evidence"]][lang])}</span>'
+                if c.get("counter"):
+                    badge += f'<span class="vb v-counter">{x["counter"]}</span>'
+                meta = f'<span>{esc(c["country"][lang])}</span><span>{c["year"]}</span>' \
+                       f'<span><a href="{html.escape(c["source"])}" target="_blank" rel="noopener">{x["source"]} · {x["src"][c["srckind"]]}</a></span>'
+                resp = ""
+                if c["responses"]:
+                    links = "".join(f'<a href="#case-{i}">{esc(CASE_NAME[i]["ko" if lang == "ko" else "en"])}</a>' for i in c["responses"])
+                    resp = f'<div class="tresp">{x["resp"]}: {links}</div>'
+                out.append(f'<article class="item threat" id="threat-{c["id"]}"><h5>{badge}{esc(c[lang])}</h5>'
+                           f'<div class="meta">{meta}</div><p class="td">{esc(c["desc"][lang])}</p>{resp}</article>')
+            out.append('</div>')
+        out.append('</div>')
+    return "".join(out)
+
+
 LAYER_N = __import__("collections").Counter(l for r in json.load(open(ROOT / "data/cases.json", encoding="utf-8")) for l in r.get("layer", []))
 UPD_LABEL = {"ko": "최종 업데이트", "en": "Last updated", "ja": "最終更新"}
 
@@ -153,6 +193,8 @@ def main():
         t = region(t, "FOOTLANGS", foot_langs(lang))
         t = region(t, "CASES", static_cases(lang))
         t = region(t, "UPDATED", f'{UPD_LABEL[lang]} <time datetime="{TODAY}">{TODAY}</time>')
+        t = region(t, "THREATS", threats_html(lang))
+        t = re.sub(r'data-tn="threats">\d+', f'data-tn="threats">{len(TH["cases"])}', t)
         t = re.sub(r'data-stat="total">\d+', f'data-stat="total">{N}', t)
         t = re.sub(r'(data-filter="layer:(\w+)">)([^<]*?)\d+', lambda m: m.group(1) + m.group(3) + str(LAYER_N[m.group(2)]), t)
         t = region(t, "WRITING_LIST", rlist(W["writing"], lang))
