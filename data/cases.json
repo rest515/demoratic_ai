@@ -4084,9 +4084,9 @@
    "service"
   ],
   "desc": {
-   "ko": "사회적협동조합 빠띠가 운영하는 시민 참여 팩트체크 조직으로, 2026년 2월 9일 센터로 출범했습니다. 시민팩트체커가 팩트체크 콘텐츠를 직접 생산·유통하는 크라우드소싱 모델입니다. 2026년 하반기에는 공론장 토론회에서 참여자 질문을 받아 팩트체커에게 넘기고 답하는 「팩트체크 챗봇」을 운영했습니다.",
-   "en": "A citizen-participation fact-checking organisation run by the social cooperative Parti, launched as a centre on 9 February 2026. It uses a crowdsourcing model in which citizen fact-checkers produce and distribute fact-check content themselves. In the second half of 2026 it ran a \"fact-check chatbot\" at public deliberation forums, passing participants' questions to fact-checkers for answers.",
-   "ja": "社会的協同組合パティが運営する市民参加型のファクトチェック組織で、2026年2月9日にセンターとして発足しました。市民ファクトチェッカーがファクトチェックのコンテンツを自ら制作・発信するクラウドソーシング型のモデルです。2026年下半期には、公論の場となる討論会で参加者の質問を受けてファクトチェッカーにつなぎ、回答する「ファクトチェック・チャットボット」を運営しました。"
+   "ko": "사회적협동조합 빠띠가 운영하는 시민 참여 팩트체크 조직으로, 2026년 2월 9일 센터로 출범했습니다. 시민팩트체커가 팩트체크 콘텐츠를 직접 생산·유통하는 크라우드소싱 모델입니다. 2026년 하반기에는 공론장 토론회에서 「팩트체크 챗봇」을 운영했습니다. 챗봇은 답할 수 있는 범위의 질문에 직접 답하고 나머지는 팩트체커에게 넘기며, 챗봇의 답변도 팩트체커가 모두 검증합니다.",
+   "en": "A citizen-participation fact-checking organisation run by the social cooperative Parti, launched as a centre on 9 February 2026. It uses a crowdsourcing model in which citizen fact-checkers produce and distribute fact-check content themselves. In the second half of 2026 it ran a \"fact-check chatbot\" at public deliberation forums. The chatbot answers questions within its scope directly and passes the rest to fact-checkers, who also verify all of the chatbot's answers.",
+   "ja": "社会的協同組合パティが運営する市民参加型のファクトチェック組織で、2026年2月9日にセンターとして発足しました。市民ファクトチェッカーがファクトチェックのコンテンツを自ら制作・発信するクラウドソーシング型のモデルです。2026年下半期には、公論の場となる討論会で「ファクトチェック・チャットボット」を運営しました。チャットボットは答えられる範囲の質問に直接答え、残りはファクトチェッカーにつなぎます。チャットボットの回答もすべてファクトチェッカーが検証します。"
   },
   "note": "기반 사례(2026-12-01) — AI의 층을 직접 다루지 않아 세 축 판정에서 뺐습니다. 이전 판정: 인접 범주 · of 일부 · by 일부 · for 서 / of 일부 — 사회적협동조합 운영 / by 일부 — 판정 책임·게시 결정은 센터 / for 서 — 허위정보 대응과 공론장",
   "scope": "base",
