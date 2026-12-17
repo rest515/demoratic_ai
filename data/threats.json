@@ -167,6 +167,13 @@
    "ko": "공동 자원의 부담 전가",
    "en": "Costs shifted onto communities",
    "ja": "共有資源の負担転嫁"
+  },
+  {
+   "id": "maintain",
+   "axis": "commons",
+   "ko": "공동 인프라의 무급 유지",
+   "en": "Unpaid upkeep of shared infrastructure",
+   "ja": "共有インフラの無償での維持"
   }
  ],
  "cases": [
@@ -793,6 +800,89 @@
     217
    ],
    "card": "602D847B",
+   "reviewed": false
+  },
+  {
+   "id": "t25",
+   "type": "burden",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "International",
+    "ja": "国際"
+   },
+   "year": 2025,
+   "ko": "위키미디어의 AI 학습용 크롤러 트래픽 부담",
+   "en": "Crawler traffic for AI training and the load on Wikimedia",
+   "ja": "WikimediaのAI学習用クローラー・トラフィックの負担",
+   "desc": {
+    "ko": "위키미디어 재단은 2025년 4월 1일 글에서 2024년 1월 이후 멀티미디어 다운로드 대역폭이 50% 늘었고, 가장 비용이 큰 트래픽의 65%가 봇에서 왔다고 밝혔습니다. 전체 페이지뷰에서 봇의 몫은 약 35%입니다. 재단은 그 원인으로 거대 언어모델 학습 데이터를 모으는 스크레이핑 봇을 들었습니다. 재단 글을 서재 카드를 통해 확인했고, 본문을 다시 열어 대조하지는 않았습니다.",
+    "en": "In a post of 1 April 2025 the Wikimedia Foundation said bandwidth used for downloading multimedia content had grown 50% since January 2024, and that 65% of its most expensive traffic came from bots, which account for about 35% of total pageviews. It attributed this largely to scraping bots collecting training data for large language models. Checked through the archive card; the post itself was not re-opened for comparison.",
+    "ja": "Wikimedia財団は2025年4月1日の記事で、2024年1月以降マルチメディアのダウンロード帯域が50%増え、最もコストのかかるトラフィックの65%がボットによるものだと述べました。全ページビューに占めるボットの割合は約35%です。財団は主な要因として、大規模言語モデルの学習データを集めるスクレイピングボットを挙げています。書庫のカード経由で確認し、本文を開き直しての照合はしていません。"
+   },
+   "source": "https://diff.wikimedia.org/2025/04/01/how-crawlers-impact-the-operations-of-the-wikimedia-projects/",
+   "srckind": "1차",
+   "responses": [
+    77,
+    179
+   ],
+   "card": "D516988F",
+   "reviewed": false
+  },
+  {
+   "id": "t26",
+   "type": "maintain",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "국제",
+    "en": "International",
+    "ja": "国際"
+   },
+   "year": 2024,
+   "ko": "무급 유지관리자 위에 선 오픈소스 인프라 — Log4Shell과 xz",
+   "en": "Open-source infrastructure resting on unpaid maintainers — Log4Shell and xz",
+   "ja": "無償のメンテナーに支えられたオープンソース基盤 — Log4Shellとxz",
+   "desc": {
+    "ko": "널리 쓰이는 오픈소스 패키지를 소수가 유지합니다. 2021년 12월 공개된 Log4Shell(CVE-2021-44228)과 2024년 3월 공개된 xz 백도어(CVE-2024-3094)는 그 구조에서 나온 사건입니다. Apache Log4j 쪽은 2023년 12월 글에서 이 프로젝트가 대부분 무급 자원봉사자에 기대 왔다고 적었고, xz의 원 유지관리자는 2022년 메일에서 이것이 무급 취미 프로젝트라고 썼습니다. 서재 카드 기준이며 출처 본문 전체를 다시 대조하지는 않았습니다.",
+    "en": "A few people maintain many widely used open-source packages. Log4Shell (CVE-2021-44228, disclosed December 2021) and the xz backdoor (CVE-2024-3094, disclosed March 2024) both came out of that structure. In a December 2023 post the Apache Log4j team wrote that the project had relied mostly on unpaid volunteers, and xz's original maintainer wrote in a 2022 mailing-list message that it was an unpaid hobby project. Based on the archive card; the sources were not all re-read in full.",
+    "ja": "広く使われるオープンソースのパッケージの多くを、少数の人が保守しています。2021年12月に公開されたLog4Shell(CVE-2021-44228)と2024年3月に公開されたxzのバックドア(CVE-2024-3094)は、その構造から生じた事件です。Apache Log4jは2023年12月の記事で、このプロジェクトが主に無償のボランティアに支えられてきたと書き、xzの元メンテナーは2022年のメールでこれが無償の趣味のプロジェクトだと書きました。書庫のカードに基づき、出典の本文をすべて読み直して照合したわけではありません。"
+   },
+   "source": "https://logging.apache.org/blog/20231214-announcing-support-from-the-stf.html",
+   "srckind": "1차",
+   "responses": [
+    195,
+    101
+   ],
+   "card": "EF79BCCB",
+   "reviewed": false
+  },
+  {
+   "id": "t27",
+   "type": "enclose",
+   "evidence": "incident",
+   "counter": false,
+   "country": {
+    "ko": "미국",
+    "en": "United States",
+    "ja": "米国"
+   },
+   "year": 2026,
+   "ko": "AI 학습용 서적 조달과 원본 폐기 — 프로젝트 파나마와 아마존 VGT3",
+   "en": "Buying and destroying books for AI training — Project Panama and Amazon's VGT3",
+   "ja": "AI学習用の書籍調達と原本の廃棄 — プロジェクト・パナマとAmazonのVGT3",
+   "desc": {
+    "ko": "보도에 따르면 AI 기업이 헌책과 희귀본을 대량으로 사들여 책등을 자르고 스캔한 뒤 원본을 폐기하는 방식으로 학습 데이터를 모았습니다. Anthropic의 내부 프로젝트(프로젝트 파나마)는 2026년 7월 봉인 해제된 법정 문서로 알려졌고, 아마존은 404 Media가 2026년 8월 17일 에어태그로 약 1,000권 주문의 배송을 추적해 라스베이거스의 전용 구역에 닿은 것으로 보도했습니다. 아마존 대변인은 상업 경로로 책을 구매한다고만 답했습니다. 쟁점은 원본이 사라진 자리에 남는 디지털 사본을 누가 소유하고 누가 접근하는가입니다. 404 Media 본문은 구독 벽 때문에 대조하지 못했습니다. 링크한 TechCrunch 글은 아마존 건의 보도이고, 프로젝트 파나마는 Euronews(2026년 8월 5일) 등의 보도에 기댑니다.",
+    "en": "Reports say AI companies bought used and rare books in bulk, cut off the spines, scanned them and discarded the originals to gather training data. Anthropic's internal project (Project Panama) came to light through court documents unsealed in July 2026. For Amazon, 404 Media reported on 17 August 2026 that it tracked about 1,000 ordered books with an AirTag to a dedicated area in Las Vegas. An Amazon spokesperson said only that it purchases books through commercial channels. The open question is who owns and who can access the digital copies that remain once the originals are gone. The 404 Media article is behind a paywall and was not compared. The linked TechCrunch piece covers the Amazon case; Project Panama rests on reports such as Euronews (5 August 2026).",
+    "ja": "報道によると、AI企業は古書や希少本を大量に購入し、背を裁断してスキャンし、原本を廃棄する方法で学習データを集めました。Anthropicの社内プロジェクト(プロジェクト・パナマ)は2026年7月に封印が解かれた裁判文書で明らかになり、Amazonについては404 Mediaが2026年8月17日、約1,000冊の注文をAirTagで追跡してラスベガスの専用区画に届いたと報じました。Amazonの広報担当は、商業ルートで書籍を購入しているとだけ答えています。論点は、原本がなくなった後に残るデジタル複製を誰が所有し、誰がアクセスできるのかです。404 Mediaの記事は有料の壁のため照合できていません。リンクしたTechCrunchの記事はAmazonの件の報道で、プロジェクト・パナマはEuronews(2026年8月5日)などの報道に拠っています。"
+   },
+   "source": "https://techcrunch.com/2026/08/17/amazon-once-an-online-bookseller-is-destroying-rare-books-to-train-ai-models/",
+   "srckind": "보조",
+   "responses": [
+    266
+   ],
+   "card": "744B656E",
    "reviewed": false
   }
  ]
