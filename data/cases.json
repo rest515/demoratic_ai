@@ -50,7 +50,8 @@
    "ja": "米国2州のフロンティアAI安全法です。カリフォルニア州SB 53(2025-09-29署名、2026-01-01施行)とニューヨーク州RAISE Act(2025-12-19署名)が、安全フレームワークの公開と事故報告を義務づけました。"
   },
   "note": "of 일부 — CalCompute는 공공 소유의 싹 / by 일부 — 주 정부, 시민은 내부고발 보호로 간접 참여 / for 해당 없음",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.gov.ca.gov/2025/09/29/governor-newsom-signs-sb-53-advancing-californias-world-leading-artificial-intelligence-industry/"
  },
  {
   "ko": "AI기본법, 인공지능기본법",
@@ -128,7 +129,8 @@
    "ja": "英国と米国の政府によるAI安全性試験機関です。英国のAISIは2025-02-14にAI Security Instituteへ改称し、米国は2025-06-03にAISIをCAISIへ改組しました。両機関の試験は企業の自発的な協力に依拠しています。"
   },
   "note": "of 해당 없음 / by 일부 — 정부 기관, 시험은 기업의 자발적 접근 허용 위에 섬, 시민 자리 없음 / for 해당 없음",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.aisi.gov.uk/about"
  },
  {
   "ko": "모두의 AI (한국, 2026) — 전 국민 무료 AI 챗봇·공공 AI 에이전트",
@@ -208,7 +210,8 @@
    "ja": "2024-11-21に発足した各国政府のAI安全研究所間のネットワークで、評価科学を共有します。韓国を含む10の国・地域が参加しており、2025-12-09に「International Network for Advanced AI Measurement, Evaluation and Science」へ改称しました。"
   },
   "note": "of 해당 없음 / by 일부 — 정부 기관 간 네트워크 / for 해당 없음",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.nist.gov/document/international-network-ai-safety-institutes-mission-statement"
  },
  {
   "ko": "국민배당금 제안 (한국, 2026)",
@@ -1034,7 +1037,8 @@
    "ja": "農場の記録・管理のためのオープンソースアプリfarmOS(GPL-2.0)と、アグロエコロジー的管理のためのオープンソースツールとデータ慣行のエコシステムOpenTEAM(2019)です。土地管理者のデータ主権とベンダーロックインの拒否を掲げているとされています。"
   },
   "note": "of 서 — 오픈소스 라이선스로 농민이 도구와 데이터를 쥠 / by 일부 — 오픈소스 생태계의 공동 개발 / for 서 — 토지관리자의 데이터 주권",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://farmos.org/"
  },
  {
   "ko": "PlantVillage Nuru와 Farmer.Chat (국제, 2018)",
@@ -1119,7 +1123,8 @@
    "ja": "2017年に発足したオランダの非営利協同組合型の農業データプラットフォームです。農家が目的・データの種類・利用期間を定めてデータ利用の許可を直接管理し、撤回することができ、プラットフォームはデータを伝送する役割を担います。"
   },
   "note": "of 일부 — 협동조합·농민단체와 벤처 투자 조직이 설립 / by 서 — 농민이 데이터 이용 허가를 직접 관리 / for 서 — 비영리, 배당 없이 재투자",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://www.datacollaboratives.org/cases/joindata.html"
  },
  {
   "ko": "GiSC — Grower Information Services Cooperative (미국, 2012)",
@@ -1943,7 +1948,8 @@
    "ja": "農村部や低所得のインドの人々にAIデータのアノテーション作業を提供するインドの社会的企業として知られています。データセットを再販売する際に労働者へロイヤリティを支払い、データの事後的な価値を分かち合います。"
   },
   "note": "of 일부 — 로열티로 데이터의 후속가치를 노동자와 나눔 / by 빔 — 노동자의 의사결정 참여는 원본에 없음 / for 서 — 농촌·저소득 노동자의 소득",
-  "scope": "ai"
+  "scope": "ai",
+  "source": "https://karya.in/impact/"
  },
  {
   "ko": "독일 공영·민영·신문 5단체의 AI 저널리즘 이용 규칙 공동 요구 (독일, 2026)",
