@@ -664,7 +664,11 @@
    },
    "source": "https://peoplepower21.org/?p=2029382",
    "srckind": "1차",
-   "responses": [],
+   "responses": [
+    92,
+    239,
+    255
+   ],
    "card": "9E4F61D3",
    "reviewed": false
   },
@@ -883,6 +887,36 @@
     266
    ],
    "card": "744B656E",
+   "reviewed": false
+  },
+  {
+   "id": "t28",
+   "type": "surveil",
+   "evidence": "argued",
+   "counter": false,
+   "country": {
+    "ko": "미국",
+    "en": "United States",
+    "ja": "米国"
+   },
+   "year": 2026,
+   "ko": "항상 듣는 AI 웨어러블과 감청법",
+   "en": "Always-listening AI wearables and wiretap law",
+   "ja": "常時聞き取りのAIウェアラブルと盗聴法",
+   "desc": {
+    "ko": "애플은 2026년 9월 9일 애플워치의 Live Rewind(직전 15초를 텍스트로)와 Siri Recap(주변 대화 요약)을 발표했고, 오디오 파일은 만들지 않는다고 설명합니다. 블룸버그 취재에 응한 미국 변호사들은 일부 주의 감청법이 대화 내용의 취득을 기준으로 삼아서, 파일이 남지 않아도 착용자가 형사 책임에 노출될 수 있다고 봤습니다. 매사추세츠에서는 이 쟁점을 다룬 판례가 아직 없고, EFF는 주변 사람이 현실적으로 동의하거나 거부할 수 없다고 지적했습니다. 법률가 의견에 기댄 논증 단계의 사례이며, The Next Web의 전재 보도로 확인했고 CNBC 원문과 블룸버그 원문은 열지 못했습니다.",
+    "en": "On 9 September 2026 Apple announced Live Rewind (the last 15 seconds as text) and Siri Recap (a summary of nearby conversation) for Apple Watch, and says neither creates an audio file. US lawyers interviewed by Bloomberg said that some states' wiretap laws turn on acquiring the content of a conversation, not on recording it, so a wearer could face criminal exposure even when no file remains. Massachusetts has no ruling on the point, and the EFF noted that people nearby cannot realistically consent or refuse. This is an argued case resting on legal opinion; it was checked through The Next Web's syndicated report, and neither the CNBC article nor the Bloomberg original was opened.",
+    "ja": "Appleは2026年9月9日、Apple WatchのLive Rewind(直前15秒をテキスト化)とSiri Recap(周囲の会話の要約)を発表し、どちらも音声ファイルは作らないと説明しています。Bloombergの取材に応じた米国の弁護士は、一部の州の盗聴法が録音ではなく会話内容の取得を基準にしているため、ファイルが残らなくても装着者が刑事責任を負いうると見ています。マサチューセッツ州にはこの論点を扱った判例がまだなく、EFFは周囲の人が現実には同意も拒否もできないと指摘しました。法律家の意見に基づく論証段階の事例で、The Next Webの転載報道で確認し、CNBCの記事とBloombergの原文は開いていません。"
+   },
+   "source": "https://thenextweb.com/news/apple-watch-siri-recap-live-rewind-eavesdropping-laws",
+   "srckind": "보조",
+   "responses": [
+    87,
+    151,
+    267,
+    117
+   ],
+   "card": "543919F3",
    "reviewed": false
   }
  ]
