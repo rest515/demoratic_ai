@@ -193,3 +193,17 @@ dialog.case-modal::backdrop{background:rgba(31,24,48,.55)}
 .fab-join:hover{background:#4d3c73;color:#fff}
 @media (max-width:640px){.fab-join{right:14px;bottom:14px;padding:10px 16px;font-size:14px}}
 @media print{.fab-join{display:none}}
+
+/* 위협 관측소 시범 (2026-12-17) */
+#threats{border-top:1px solid var(--lvl)}
+.tax{margin-top:44px}.tax h3{margin:0 0 4px}.tq{margin:0 0 6px;color:var(--body)}
+.tnote{margin:0 0 4px;font-size:13px;color:var(--mute)}
+.tax h4{margin:26px 0 10px;font-size:15px;color:var(--uv)}
+.tcases{display:grid;gap:10px}
+.item.threat{grid-template-columns:1fr}
+.item.threat .td{margin:2px 0 0;font-size:14.5px;line-height:1.7;color:var(--body)}
+.item.threat .meta a,.tresp a{color:var(--uv)}
+.tresp{font-size:13px;color:var(--mute)}.tresp a{margin-right:12px}
+.vb.v-ev-incident{background:var(--uv);color:#fff}
+.vb.v-ev-study{background:var(--lvl);color:var(--uv)}
+.vb.v-ev-argued{background:#ECECEC;color:#555}
