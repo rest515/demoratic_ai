@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-22",
  "evidence": {
   "incident": {
    "ko": "발생",
@@ -967,6 +967,31 @@
    "srckind": "보도",
    "responses": [],
    "card": "ACFD40C7",
+   "reviewed": false
+  },
+  {
+   "id": "t31",
+   "type": "judge",
+   "evidence": "study",
+   "counter": false,
+   "country": {
+    "ko": "호주",
+    "en": "Australia",
+    "ja": "オーストラリア"
+   },
+   "year": 2026,
+   "ko": "챗봇 투표 조언의 누적 추천 — 빅토리아주 선거 감사(ADM+S)",
+   "en": "Voting advice that builds up over a conversation — the Victorian election chatbot audit (ADM+S)",
+   "ja": "会話の中で積み重なる投票アドバイス — ビクトリア州選挙のチャットボット監査(ADM+S)",
+   "desc": {
+    "ko": "2026년 11월 말 호주 빅토리아주 선거를 앞두고 RMIT · 모나시 · 멜버른대 연구진이 챗봇 여섯 개에 모의 유권자 대화 36건을 걸어 응답 360건을 분석했습니다. 투표 절차와 주요 정당 정보는 대체로 정확했고, 지역 후보와 군소 정당 정보에서는 잘못된 후보 사진과 빠진 후보 명단이 나왔습니다. 처음에 추천을 거절하던 챗봇도 사용자의 우선순위를 알게 된 뒤 추천에 응했고, 마지막 질문의 답 가운데 13건이 정당이나 후보를 명시적으로 추천했습니다. 연구진은 투명성 요건, 독립적 감독, 정기 감사를 권고했습니다. 모의 대화 감사이며 선거 결과에 준 영향은 평가하지 않았고, 보고서 원문은 대조하지 못했습니다. 감사 대상에는 이 사이트의 정리를 돕는 도구 Claude도 들어 있습니다.",
+    "en": "Ahead of the late-November 2026 Victorian state election, researchers from RMIT, Monash and the University of Melbourne ran 36 simulated voter conversations with six chatbots and analysed 360 responses. Information on voting procedures and major parties was mostly accurate, while answers on local candidates and minor parties included wrong candidate photos and incomplete candidate lists. Chatbots that first declined to recommend a party became more willing to do so after learning a user's priorities, and 13 responses to the final prompt explicitly recommended a party or candidate. The researchers call for transparency requirements, independent oversight and regular audits. This is an audit of simulated conversations, it did not assess effects on the election result, and the full report was not compared. The audited chatbots include Claude, the tool that helped assemble this site.",
+    "ja": "2026年11月末のオーストラリア・ビクトリア州選挙を前に、RMIT・モナシュ大学・メルボルン大学の研究者が六つのチャットボットに模擬有権者の会話36件を投げかけ、回答360件を分析しました。投票手続きと主要政党の情報はおおむね正確で、地域の候補者や小政党については誤った候補者写真や欠けた候補者名簿が見られました。最初は推薦を断っていたチャットボットも、利用者の優先順位を知ると推薦に応じるようになり、最後の質問への回答のうち13件が政党や候補者を明示的に推薦しました。研究者は透明性の要件、独立した監督、定期的な監査を勧告しています。模擬会話による監査で選挙結果への影響は評価しておらず、報告書本文は照合していません。監査対象には、このサイトの整理を手伝うツールClaudeも含まれます。"
+   },
+   "source": "https://www.rmit.edu.au/news/media-releases-and-expert-comments/2026/dec/ai-chatbots-victorian-election",
+   "srckind": "1차",
+   "responses": [],
+   "card": "2EFE6AF2",
    "reviewed": false
   }
  ]
