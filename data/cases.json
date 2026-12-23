@@ -7664,5 +7664,35 @@
   },
   "source": "https://www.news1.kr/politics/president/6376538",
   "note": "기반 사례(2026-12-15) — AI의 층을 직접 다루지 않아 세 축 판정에서 뺐습니다. 이전 판정(서재 색인): 인접 범주, of 빔 · by 일부 · for 일부 (서재 B44FAA4F)"
+ },
+ {
+  "ko": "EU 사회적경제 데이터 공유 행동규범 (EU Code of Conduct for Data Sharing in the Social Economy, 2024)",
+  "en": "EU Code of Conduct for Data Sharing in the Social Economy (EU, 2024)",
+  "country": "EU",
+  "branch": "디지털 공공재",
+  "domain": "정책·입법",
+  "verdict": "인접 범주",
+  "stage": "운영",
+  "of": "빔",
+  "by": "일부",
+  "for": "일부",
+  "overlap": [
+   "민주적 AI"
+  ],
+  "combo": [],
+  "reviewed": false,
+  "id": 273,
+  "scope": "ai",
+  "layer": [
+   "data",
+   "gov"
+  ],
+  "desc": {
+   "ko": "유럽 집행위원회가 후원하고 사회적경제 분야 전문가 21명이 초안을 써서 2024년 11월 공개한 자발적 행동규범입니다. 민주주의·자기결정·형평성·데이터 충분성 등 가치 여덟 가지, 데이터 관리·공유 지침과 체크리스트, 우수 사례 30곳, 보건·식품·모빌리티·에너지 분야별 데이터 공유 계약 서식을 담았습니다. 공정한 보상을 돕는 데이터 공유 방식이 필요하다고 적고 있습니다.",
+   "en": "A voluntary code of conduct published in November 2024, drafted by 21 social economy experts with support from the European Commission. It sets out eight values including democracy, self-determination, equity and data sufficiency, guidance and checklists for data management and sharing, 30 good practices, and data sharing agreement templates for health, food, mobility and energy. It calls for data sharing approaches that favour fair compensation.",
+   "ja": "欧州委員会の支援のもと、社会的経済の専門家21名が起草し、2024年11月に公開した自主的な行動規範です。民主主義・自己決定・公平性・データの充足性など八つの価値、データ管理と共有の指針とチェックリスト、30の優良事例、保健・食品・モビリティ・エネルギー分野のデータ共有契約のひな形を収めています。公正な対価を支えるデータ共有のあり方が必要だと述べています。"
+  },
+  "source": "https://social-economy-gateway.ec.europa.eu/eu-initiatives/code-conduct-data-sharing-social-economy_en",
+  "note": "of 빔 — 규범 문서, 소유 주체 없음 / by 일부 — 사회적경제 전문가 21명 초안·피드백 의장단(집행위 후원) / for 일부 — 공개·무료, 도달 근거 없음"
  }
 ]
