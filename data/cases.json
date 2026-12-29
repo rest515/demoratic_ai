@@ -7694,5 +7694,35 @@
   },
   "source": "https://social-economy-gateway.ec.europa.eu/eu-initiatives/code-conduct-data-sharing-social-economy_en",
   "note": "of 빔 — 규범 문서, 소유 주체 없음 / by 일부 — 사회적경제 전문가 21명 초안·피드백 의장단(집행위 후원) / for 일부 — 공개·무료, 도달 근거 없음"
+ },
+ {
+  "ko": "Inference Cooperative — 조합원이 운영하는 AI 추론 서비스 (2026)",
+  "en": "Inference Cooperative — a member-governed AI inference service (2026)",
+  "country": "미국",
+  "branch": "민주적 AI",
+  "domain": "AI 인프라·모델",
+  "verdict": "경계선",
+  "stage": "운영",
+  "of": "일부",
+  "by": "서",
+  "for": "일부",
+  "overlap": [
+   "디지털 공공재"
+  ],
+  "combo": [],
+  "reviewed": false,
+  "id": 274,
+  "scope": "ai",
+  "layer": [
+   "service",
+   "gov"
+  ],
+  "desc": {
+   "ko": "조합원이 소득에 따라 차등 회비를 내고, 함께 관리하는 인프라로 AI 채팅과 API를 쓰는 조합원 운영 추론 서비스입니다. 비영리단체 Metagov의 재정 후원을 받으며, 2026-10-23 조합원 투표로 헌장을 승인했습니다. 정책은 투표 조합원 60%, 헌장 개정은 75%의 지지로 정합니다. 모델은 외부 공급자의 것을 골라 씁니다.",
+   "en": "A member-governed inference service in which members pay sliding-scale dues and use AI chat and an API through jointly managed infrastructure. It is fiscally sponsored by the nonprofit Metagov and adopted its charter by member vote on 2026-10-23. Policies pass with 60% of voting members and charter changes need 75%. Models are chosen from outside providers.",
+   "ja": "組合員が所得に応じた段階制の会費を払い、共同で管理するインフラを通じてAIチャットとAPIを使う、組合員運営の推論サービスです。非営利団体Metagovの財政支援を受け、2026-10-23に組合員投票で憲章を承認しました。方針は投票した組合員の60%、憲章の改正は75%の支持で決めます。モデルは外部の提供者のものを選んで使います。"
+  },
+  "source": "https://docs.inference.coop/governance/charter/",
+  "note": "of 일부 — 서비스는 조합원 소유를 표방, 법인 형태 미공개, 모델·연산은 외부 공급자 / by 서 — 조합원 투표(정책 60%·헌장 75%) / for 일부 — 차등 회비, 이익 배분 조항 없음 / 국가는 재정 후원 Metagov 기준"
  }
 ]
