@@ -73,7 +73,9 @@ button.ex{background:none;border:0;padding:0;color:var(--uv);cursor:pointer;font
 .scroll-x{overflow-x:auto}
 
 .verdicts{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:20px}
-.verdicts .card{padding:22px}
+.verdicts .card{padding:22px;display:flex;flex-direction:column}
+.verdicts .card .q{margin-top:auto;padding-top:6px}
+.verdicts.marks{grid-template-columns:repeat(2,1fr)}
 .verdicts .card h4{font-size:18px}
 .verdicts .card p{font-size:15px}
 
